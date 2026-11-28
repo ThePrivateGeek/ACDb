@@ -3528,8 +3528,9 @@ button.stats-bar-row {
     transform: rotate(45deg);
 }
 
-/* Folded sections stack closer, as a compact list of eras */
-.reading-fold > summary .reading-section {
+/* Folded sections stack closer, as a compact list of eras (not a
+   character's family tree, a section among the page's others) */
+.reading-fold:not(.ftree-section) > summary .reading-section {
     margin-top: 1.25rem;
 }
 
@@ -4572,6 +4573,161 @@ a.reading-title {
     .game-cast.is-folded + .game-cast-more {
         display: inline-flex;
         margin-top: var(--s3);
+    }
+}
+
+/* ---- Family tree (a character's page, js/family-tree.js) ----
+   The people are a list of links placed by the script, over one SVG of
+   lines. The script works out the places from its own sizes (it has to,
+   to draw the lines); the look is here. The section folds under its
+   heading with Reading Order's .reading-fold. */
+/* As wide as its tree, never narrower than the header card above it */
+.ftree-panel {
+    width: fit-content;
+    min-width: min(760px, 100%);
+    max-width: 100%;
+    padding: var(--s5);
+    background: var(--surface-card);
+    border: 1px solid var(--line);
+    border-radius: var(--r-lg);
+    overflow-x: auto;   /* a safety net: the tree is sized to fit */
+}
+
+.ftree {
+    position: relative;
+    margin: 0 auto;
+}
+
+.ftree-lines {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+    pointer-events: none;
+}
+
+/* Solid: parent and child, and a couple. Line widths and dashes are in
+   the drawing's own px, like the script's sizes. */
+.ftree-line,
+.ftree-ring {
+    fill: none;
+    stroke: var(--line-control);
+    stroke-width: 1.5;
+    stroke-linejoin: round;
+}
+
+/* Dashed: many generations between */
+.ftree-line.is-far {
+    stroke-dasharray: 6 5;
+}
+
+/* Dotted: adopted */
+.ftree-line.is-adopted {
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-dasharray: 0.1 5;
+}
+
+.ftree-people {
+    list-style: none;
+}
+
+.ftree-person {
+    position: absolute;
+}
+
+.ftree-node {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    color: var(--text);
+    text-align: center;
+    text-decoration: none;
+    border-radius: var(--r-sm);
+}
+
+.ftree-portrait {
+    width: var(--ft-pw);
+    margin-bottom: var(--s1);
+    border: 1px solid var(--line-strong);
+    transition: var(--transition);
+}
+
+/* Wraps inside its cell; one word longer than the cell (Ratonhnhaké:ton)
+   stays whole and overhangs evenly on both sides */
+.ftree-name {
+    max-width: 100%;
+    min-width: min-content;
+    font-size: var(--fs-sm);
+    font-weight: 600;
+    line-height: 1.25;
+    transition: var(--transition);
+}
+
+.ftree-born {
+    color: var(--text-3);
+    font-size: var(--fs-xs);
+    line-height: 1.3;
+}
+
+/* The three smallest sizes (a big tree, or a phone) */
+.ftree.is-small .ftree-name {
+    font-size: var(--fs-xs);
+}
+
+.ftree.is-small .ftree-born {
+    font-size: var(--fs-label);
+}
+
+a.ftree-node:hover .ftree-portrait {
+    border-color: var(--gold-deep);
+}
+
+a.ftree-node:hover .ftree-name {
+    color: var(--gold);
+}
+
+/* The character whose page this is: selected, so gold, and not a link */
+.ftree-node.is-current .ftree-portrait {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 1px var(--gold);
+}
+
+.ftree-node.is-current .ftree-name {
+    color: var(--gold);
+}
+
+.ftree-legend {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--s2) var(--s5);
+    margin-top: var(--s5);
+    color: var(--text-3);
+    font-size: var(--fs-xs);
+}
+
+.ftree-legend span {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--s2);
+}
+
+.ftree-key {
+    flex: none;
+    width: 28px;
+    height: 8px;
+}
+
+.ftree-key-ring {
+    width: 8px;
+}
+
+@media (max-width: 768px) {
+    .ftree-panel {
+        padding: var(--s3) var(--s2);
     }
 }
 

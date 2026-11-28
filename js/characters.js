@@ -20,7 +20,8 @@
    only in database entries, and characters from the mobile, browser and
    VR games (until decided otherwise). Also in (from batch 3): the main
    characters of the novels, comics, manga and the 2016 film, with the
-   works they appear in as "stories".
+   works they appear in as "stories"; and, at the owner's request, Ezio's
+   two children from the short film Embers.
 
    The list grows in batches:
    - the pilot (2026-10-30): the Ezio saga, the Kenway saga, Desmond Miles
@@ -69,7 +70,9 @@
      Moussa, Lin, Emir and Nathan (ids 211-214);
    - the missing leads (2026-11-26): the 28 characters who lead or carry
      a comic and were not on the list, found by the comics audit below
-     (ids 215-242; the notes are under "The missing leads").
+     (ids 215-242; the notes are under "The missing leads");
+   - the owner's request (2026-11-28): Flavia and Marcello Auditore, Ezio
+     and Sofia's children, from the short film Embers (ids 243-244).
    Still to come: more allies and targets from the games.
 
    Characters (keys in this order; the list itself is in id order):
@@ -133,7 +136,10 @@
                tools/validate-catalog.py). Optional. Both sides list each
                other, so every page reads right (Jacob: Ethan Frye
                (father); Ethan: Jacob Frye (son)); the validator checks
-               it. The page shows a Family row of links
+               it. The page shows a Family row of links and, when three
+               or more of the family are here, a family tree drawn from
+               the same links (js/family-tree.js; run
+               node tools/test-family-tree.mjs after changing any)
      description  one or two spoiler-free sentences, 300 characters at
                most, written for ACDb (never copied from the wiki): who
                they are when the player meets them, not what happens to
@@ -177,7 +183,8 @@
      (Revelations).
    - Revelations: Altaïr is in (his memories run through the book); the
      people inside those memories (Abbas, Maria Thorpe, the Polos) are
-     flashback glimpses and out.
+     flashback glimpses and out. Ezio's children Flavia and Marcello are
+     in, at the owner's request (2026-11-28; see their note below).
    - Left out as cameos or unconfirmed: John Pitcairn (Forsaken), Pierre
      Bellec (Unity novel), Juhani Otso Berg (Heresy, a projection),
      Ethan Frye (The Magus Conspiracy), Ezio (the Shao Jun
@@ -719,6 +726,40 @@
      cafeteria, Nathan in the Animus chamber, brightened, as the frame is
      dark. Other candidates are in the scratchpad's stills folder (Emir
      in the garden, with nothing in his hand).
+   - Flavia and Marcello Auditore (added 2026-11-28 at the owner's
+     request; two researchers, the wiki through its accesstheanimus copy,
+     Wikipedia, the Revelations novel's text and the Encyclopedia 2.0 on
+     the Internet Archive, a transcript of Embers' French dub, Box Office
+     Mojo's credits, The Sixth Axis' review). In no game in person: both
+     are only named on the Abstergo chart in Revelations' multiplayer
+     files. They are here for the short film Embers and the closing
+     chapters of the Revelations novel, which retell it. Names as the
+     chart and Wikipedia write them; no source adds "da Firenze". Born
+     1513 and 1514 on the novel alone ("producing Flavia in May 1513, and
+     Marcello arrived a year later, in October": 1514 is not printed).
+     Year 1524, when Embers is set (Wikipedia, the wiki, the
+     Encyclopedia's dates for Ezio; the novel's ages point to autumn
+     1523, and Ezio's "forty-five years" in the film to 1521). "other":
+     no source calls either an Assassin. Flavia has one line in the film
+     and in the novel. Marcello never speaks in either; Embers shows him
+     only asleep, his face hidden, and the novel has him at the market in
+     its last scene (the wiki's "mentioned only" for the novel is wrong).
+     So Marcello has no portrait: no official picture shows his face.
+     Flavia's is a frame of Embers (Ubisoft's own film) from the wiki,
+     230px wide, scaled up. Both are tagged on the Revelations novel
+     (the owner's call, 2026-11-28: the book is where they are
+     introduced), after Claudia and before Jupiter, though each is a
+     cameo in its last chapters by the novels' rule above. Their links
+     follow the list's habit
+     (grandparents, uncle, aunt and great-uncle Mario, as Lydia Frye
+     lists Evie).
+     OPEN, for the owner to decide: the wiki has Flavia as Desmond's
+     ancestor. It cites the Abstergo chart, which shows both children
+     alike at the size we could read, and a Black Flag office
+     conversation ("I'm researching Flavia Auditore for the next few
+     days. Then I'm onto her son"), which one researcher found, through
+     the wiki only. Wikipedia names no child. No link until decided, so
+     Desmond's stays on Ezio.
    - Baptiste is filed as a Templar, like Shay: a former Assassin who
      sides with the Templars. Duncan Walpole stays an Assassin: he dies
      before he can defect. No official births for either, nor for Ojeda.
@@ -1083,7 +1124,7 @@ const CHARACTERS = [
     "year": 1459,
     "image": "images/characters/ezio-auditore-da-firenze.webp",
     "games": ["Assassin's Creed II", "Assassin's Creed II: Discovery", "Assassin's Creed Brotherhood", "Assassin's Creed Revelations"],
-    "family": [{"id": 11, "relation": "father"}, {"id": 89, "relation": "mother"}, {"id": 90, "relation": "brother"}, {"id": 12, "relation": "sister"}, {"id": 10, "relation": "uncle"}, {"id": 13, "relation": "wife"}, {"id": 3, "relation": "descendant"}],
+    "family": [{"id": 11, "relation": "father"}, {"id": 89, "relation": "mother"}, {"id": 90, "relation": "brother"}, {"id": 12, "relation": "sister"}, {"id": 10, "relation": "uncle"}, {"id": 13, "relation": "wife"}, {"id": 243, "relation": "daughter"}, {"id": 244, "relation": "son"}, {"id": 3, "relation": "descendant"}],
     "description": "A young Florentine nobleman whose carefree life ends when his family is betrayed. Trained by his uncle Mario, he grows into a master Assassin who will one day lead the Brotherhood in Italy."
   },
   {
@@ -1191,7 +1232,7 @@ const CHARACTERS = [
     "year": 1476,
     "image": "images/characters/mario-auditore.webp",
     "games": ["Assassin's Creed II", "Assassin's Creed Brotherhood"],
-    "family": [{"id": 11, "relation": "brother"}, {"id": 90, "relation": "nephew"}, {"id": 1, "relation": "nephew"}, {"id": 12, "relation": "niece"}],
+    "family": [{"id": 11, "relation": "brother"}, {"id": 90, "relation": "nephew"}, {"id": 1, "relation": "nephew"}, {"id": 12, "relation": "niece"}, {"id": 243, "relation": "great-niece"}, {"id": 244, "relation": "great-nephew"}],
     "description": "Ezio's uncle, a gruff condottiere who runs the family's villa at Monteriggioni and teaches his nephew how to fight.",
     "aside": "And yes, he says it: \"It's-a me, Mario!\""
   },
@@ -1204,7 +1245,7 @@ const CHARACTERS = [
     "year": 1459,
     "image": "images/characters/giovanni-auditore-da-firenze.webp",
     "games": ["Assassin's Creed II"],
-    "family": [{"id": 89, "relation": "wife"}, {"id": 90, "relation": "son"}, {"id": 1, "relation": "son"}, {"id": 12, "relation": "daughter"}, {"id": 10, "relation": "brother"}],
+    "family": [{"id": 89, "relation": "wife"}, {"id": 90, "relation": "son"}, {"id": 1, "relation": "son"}, {"id": 12, "relation": "daughter"}, {"id": 10, "relation": "brother"}, {"id": 243, "relation": "granddaughter"}, {"id": 244, "relation": "grandson"}],
     "description": "Ezio's father, a respected Florentine banker who leads a secret second life in the service of the Assassins."
   },
   {
@@ -1216,7 +1257,7 @@ const CHARACTERS = [
     "year": 1476,
     "image": "images/characters/claudia-auditore-da-firenze.webp",
     "games": ["Assassin's Creed II", "Assassin's Creed Brotherhood"],
-    "family": [{"id": 11, "relation": "father"}, {"id": 89, "relation": "mother"}, {"id": 90, "relation": "brother"}, {"id": 1, "relation": "brother"}, {"id": 10, "relation": "uncle"}],
+    "family": [{"id": 11, "relation": "father"}, {"id": 89, "relation": "mother"}, {"id": 90, "relation": "brother"}, {"id": 1, "relation": "brother"}, {"id": 10, "relation": "uncle"}, {"id": 243, "relation": "niece"}, {"id": 244, "relation": "nephew"}],
     "description": "Ezio's younger sister, quick-witted and capable, who keeps the family's affairs in order and refuses to be left on the sidelines."
   },
   {
@@ -1228,7 +1269,7 @@ const CHARACTERS = [
     "year": 1511,
     "image": "images/characters/sofia-sartor.webp",
     "games": ["Assassin's Creed Revelations"],
-    "family": [{"id": 1, "relation": "husband"}],
+    "family": [{"id": 1, "relation": "husband"}, {"id": 243, "relation": "daughter"}, {"id": 244, "relation": "son"}],
     "description": "A Venetian bookseller in Constantinople who helps Ezio track down the keys to the library of Altaïr."
   },
   {
@@ -2134,7 +2175,7 @@ const CHARACTERS = [
     "image": "images/characters/maria-auditore-da-firenze.webp",
     "games": ["Assassin's Creed II", "Assassin's Creed Brotherhood"],
     "stories": "Short film: Assassin's Creed: Lineage",
-    "family": [{"id": 11, "relation": "husband"}, {"id": 90, "relation": "son"}, {"id": 1, "relation": "son"}, {"id": 12, "relation": "daughter"}],
+    "family": [{"id": 11, "relation": "husband"}, {"id": 90, "relation": "son"}, {"id": 1, "relation": "son"}, {"id": 12, "relation": "daughter"}, {"id": 243, "relation": "granddaughter"}, {"id": 244, "relation": "grandson"}],
     "description": "Ezio's mother, a gracious Florentine noblewoman and patron of artists, and the warm heart of the Auditore household."
   },
   {
@@ -2147,7 +2188,7 @@ const CHARACTERS = [
     "image": "images/characters/federico-auditore-da-firenze.webp",
     "games": ["Assassin's Creed II"],
     "stories": "Short film: Assassin's Creed: Lineage",
-    "family": [{"id": 11, "relation": "father"}, {"id": 89, "relation": "mother"}, {"id": 1, "relation": "brother"}, {"id": 12, "relation": "sister"}, {"id": 10, "relation": "uncle"}],
+    "family": [{"id": 11, "relation": "father"}, {"id": 89, "relation": "mother"}, {"id": 1, "relation": "brother"}, {"id": 12, "relation": "sister"}, {"id": 10, "relation": "uncle"}, {"id": 243, "relation": "niece"}, {"id": 244, "relation": "nephew"}],
     "description": "Ezio's carefree older brother, quick with a joke and a fist, who leads him on races across the rooftops of Florence."
   },
   {
@@ -3936,5 +3977,30 @@ const CHARACTERS = [
     "games": [],
     "stories": "Graphic novel: Brahman",
     "description": "A gifted programmer at MysoreTech in Bangalore in 2013, engaged to the film star Monima Das, who finds that the virtual-reality headset he is building for Abstergo lets its wearer relive an ancestor's memories."
+  },
+  {
+    "id": 243,
+    "name": "Flavia Auditore",
+    "group": "other",
+    "historical": false,
+    "born": "1513",
+    "year": 1524,
+    "image": "images/characters/flavia-auditore.webp",
+    "games": [],
+    "stories": "Short film: Assassin's Creed: Embers; novel: Revelations",
+    "family": [{"id": 1, "relation": "father"}, {"id": 13, "relation": "mother"}, {"id": 244, "relation": "brother"}, {"id": 11, "relation": "grandfather"}, {"id": 89, "relation": "grandmother"}, {"id": 90, "relation": "uncle"}, {"id": 12, "relation": "aunt"}, {"id": 10, "relation": "great-uncle"}],
+    "description": "Ezio and Sofia's daughter, born after her father left the Brotherhood. A playful girl who hides from him among the barrels of the family's villa in Tuscany, and who takes at once to the hooded stranger who comes looking for him."
+  },
+  {
+    "id": 244,
+    "name": "Marcello Auditore",
+    "group": "other",
+    "historical": false,
+    "born": "1514",
+    "year": 1524,
+    "games": [],
+    "stories": "Short film: Assassin's Creed: Embers; novel: Revelations",
+    "family": [{"id": 1, "relation": "father"}, {"id": 13, "relation": "mother"}, {"id": 243, "relation": "sister"}, {"id": 11, "relation": "grandfather"}, {"id": 89, "relation": "grandmother"}, {"id": 90, "relation": "uncle"}, {"id": 12, "relation": "aunt"}, {"id": 10, "relation": "great-uncle"}],
+    "description": "Ezio and Sofia's son, a year younger than his sister Flavia, growing up at the family's villa in Tuscany. Embers shows him only asleep; the Revelations novel has him at his sister's side."
   }
 ]

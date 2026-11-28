@@ -5,8 +5,9 @@
    The Characters tab (#characters): every character in js/characters.js
    as a card, A to Z or in story order (under era headings), with search
    and faction and game chips. #characters/<slug> is a character's page:
-   who they are, the games they appear in and their items in the
-   collection; its games link to their pages on the Games tab. */
+   who they are, their family tree (js/family-tree.js), the games they
+   appear in and their items in the collection; its games link to their
+   pages on the Games tab. */
 
 (function () {
     'use strict';
@@ -399,6 +400,7 @@
                 ${items.length ? `<div class="head-card-links"><button class="link" data-character-catalog="${character.id}">Show in the collection &rarr;</button></div>` : ''}
                 ${progress}
             </div>
+            ${A.familyTree.sectionHTML(character)}
             ${games.length ? `
                 <h3 class="section-head reading-section"><span>Games</span><span class="section-head-count">${games.length}</span></h3>
                 <ul class="character-games">${games.map(gameRowHTML).join('')}</ul>` : ''}
@@ -423,6 +425,9 @@
             itemsOf(character).forEach(item => fragment.appendChild(A.createItemCard(item)));
             grid.appendChild(fragment);
         }
+        // The family tree is laid out for the room it has, so it is drawn
+        // once its section is on the page
+        if (character) A.familyTree.draw(content.querySelector('[data-family-tree]'), character);
     }
 
     // Re-rendering resets the chip rows' scroll (phones scroll them
@@ -531,6 +536,13 @@
             A.applyExclusiveFilter('character', catalog.dataset.characterCatalog);
             return;
         }
+        // The family tree's heading opens and closes it; the choice holds
+        // for every character's tree until the visit ends
+        const treeHead = e.target.closest('[data-family-tree] > summary');
+        if (treeHead) {
+            A.familyTree.setOpen(!treeHead.parentElement.open);
+            return;
+        }
         if (e.target.closest('.head-card-share')) {
             const character = findCharacterBySlug(currentSlug);
             if (character) A.shareLink({ title: character.name, text: character.description, url: SITE_URL + '#characters/' + characterSlug(character) });
@@ -577,6 +589,26 @@
         render();
         restoreChipRows(chipScrolls);
     }
+
+    // A family tree is drawn when it opens (a closed one can't be measured).
+    // Toggle events don't bubble, so this listens in the capture phase.
+    content.addEventListener('toggle', (e) => {
+        const tree = e.target;
+        if (!tree.matches || !tree.matches('[data-family-tree]') || !currentSlug) return;
+        if (A.familyTree.needsRedraw(tree)) A.familyTree.draw(tree, findCharacterBySlug(currentSlug));
+    }, true);
+
+    // A character's family tree fits itself to the page's width: draw it
+    // again when that changes (a phone turned on its side, a window resized)
+    let resizeTimer = 0;
+    window.addEventListener('resize', () => {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(() => {
+            if (!isVisible() || !currentSlug) return;
+            const tree = content.querySelector('[data-family-tree]');
+            if (A.familyTree.needsRedraw(tree)) A.familyTree.draw(tree, findCharacterBySlug(currentSlug));
+        }, 150);
+    });
 
     // Expose on namespace
     A.showCharacters = showCharacters;

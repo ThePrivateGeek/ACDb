@@ -2222,7 +2222,7 @@ const AC_DATABASE = [
     "contents": "Paperback novel",
     "type": "Novel",
     "series": "Oliver Bowden Novels",
-    "characters": [1, 13, 2, 99, 100, 101, 102, 42, 12, 159]
+    "characters": [1, 13, 2, 99, 100, 101, 102, 42, 12, 243, 244, 159]
   },
   {
     "id": 210,

@@ -165,7 +165,9 @@ CHARACTER_FIELDS = {"id", "name", "aka", "group", "historical", "born", "year", 
                     "family", "description", "aside"}
 # A link in a character's "aside": [words](https://address)
 ASIDE_LINK = re.compile(r"\[[^\]]+\]\(https://[^\s)\"]+\)")
-# What a relative is to the character whose entry lists them
+# What a relative is to the character whose entry lists them. A new word
+# also needs a drawing rule in js/family-tree.js (tools/test-family-tree.mjs
+# fails until it has one).
 FAMILY_RELATIONS = {
     "father", "mother", "son", "daughter", "brother", "sister", "twin brother", "twin sister",
     "half-brother", "half-sister", "husband", "wife",

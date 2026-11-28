@@ -79,6 +79,7 @@ ACDb (Assassin's Creed Collector's Database) is a fan-made, solo-maintained stat
 | `node tools/test-export.mjs` | After touching the spreadsheet export in `js/collection.js` |
 | `node tools/test-search.mjs` | After touching `js/search.js`, and after adding or renaming a category or a game (the search reads their names as words; a game whose title alone isn't what people type gets a line in `GAME_NAMES` there) |
 | `node tools/test-worker.mjs` | After any change to `worker/acdb-worker.js` (runs it locally against the D1 schema; nothing reaches production) |
+| `node tools/test-family-tree.mjs` | After touching `js/family-tree.js`, and after adding or changing a character's `family` links or a word in `FAMILY_RELATIONS` (a new word needs a drawing rule in `js/family-tree.js`) |
 
 ## Environment
 

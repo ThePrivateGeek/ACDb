@@ -1080,10 +1080,19 @@ window.ACDB = window.ACDB || {};
     // and the link in the history entry being left, and coming back to it
     // (Back, Forward) restores both. Pages that link to each other (a game
     // row in Complete Lore, a game on a character's page) rely on it.
+    // A page can link to the same place twice (a relative in a character's
+    // Family row and again in their family tree), so which of the links
+    // it was is saved too.
+    function linksTo(href) {
+        return [...document.querySelectorAll('a[href]')].filter(a =>
+            a.getAttribute('href') === href && a.tabIndex !== -1 && a.getClientRects().length > 0);
+    }
+
     function rememberPlace(e) {
         const link = e.target.closest && e.target.closest('a[href^="#"]');
         if (!link) return;
-        history.replaceState({ ...(history.state || {}), scrollY: window.scrollY, link: link.getAttribute('href') }, '');
+        const href = link.getAttribute('href');
+        history.replaceState({ ...(history.state || {}), scrollY: window.scrollY, link: href, linkAt: linksTo(href).indexOf(link) }, '');
     }
 
     function restorePlace() {
@@ -1091,8 +1100,8 @@ window.ACDB = window.ACDB || {};
         if (!place || typeof place.scrollY !== 'number') return;
         window.scrollTo({ top: place.scrollY, behavior: 'instant' });
         if (!place.link) return;
-        const link = [...document.querySelectorAll('a[href]')].find(a =>
-            a.getAttribute('href') === place.link && a.tabIndex !== -1 && a.getClientRects().length > 0);
+        const links = linksTo(place.link);
+        const link = links[place.linkAt] || links[0];
         if (link) link.focus({ preventScroll: true });
     }
 
