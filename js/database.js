@@ -2234,7 +2234,7 @@ const AC_DATABASE = [
     "contents": "Paperback novel",
     "type": "Novel",
     "series": "Oliver Bowden Novels",
-    "characters": [15, 113, 16, 22, 14, 112, 117, 23, 114, 116]
+    "characters": [15, 113, 246, 16, 22, 14, 112, 117, 23, 114, 116]
   },
   {
     "id": 211,
@@ -2246,7 +2246,7 @@ const AC_DATABASE = [
     "contents": "Paperback novel",
     "type": "Novel",
     "series": "Oliver Bowden Novels",
-    "characters": [14, 21, 105, 103, 109, 18, 107, 110, 104, 106, 111, 108, 196]
+    "characters": [14, 21, 105, 103, 109, 18, 245, 107, 110, 104, 106, 111, 108, 196, 246]
   },
   {
     "id": 212,

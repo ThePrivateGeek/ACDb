@@ -72,7 +72,9 @@
      a comic and were not on the list, found by the comics audit below
      (ids 215-242; the notes are under "The missing leads");
    - the owner's request (2026-11-28): Flavia and Marcello Auditore, Ezio
-     and Sofia's children, from the short film Embers (ids 243-244).
+     and Sofia's children, from the short film Embers (ids 243-244);
+   - the owner's request (2026-11-29): Caroline and Jennifer Scott,
+     Edward Kenway's wife and daughter (ids 245-246).
    Still to come: more allies and targets from the games.
 
    Characters (keys in this order; the list itself is in id order):
@@ -760,6 +762,37 @@
      days. Then I'm onto her son"), which one researcher found, through
      the wiki only. Wikipedia names no child. No link until decided, so
      Desmond's stays on Ezio.
+   - Caroline and Jennifer Scott (added 2026-11-29 at the owner's
+     request; one researcher, the wiki through its accesstheanimus copy
+     (Fandom refused), the games' database entries as it transcribes
+     them, Wikipedia's Edward Kenway and Forgotten Temple articles, an IGN
+     First interview with Darby McDevitt, reviews of Resynced and
+     walkthroughs). Caroline is on screen in Black Flag only in Edward's
+     memories of Bristol (about five short flashbacks) and in the
+     "Delirium" dream; Resynced keeps the flashbacks and adds three new
+     scenes with her (McDevitt; reviews speak of "expanded Caroline
+     scenes"). Both games are counted: these are scenes of the game's own
+     story, not a glimpse of a character from elsewhere, which is what
+     the flashback rule above leaves out (a call made here, for the owner
+     to confirm). Born 1691 and died 1720 (both games' databases); year
+     1712, the Bristol of the flashbacks, when she marries Edward.
+     Jennifer: Black Flag's last two memories (Wikipedia, the wiki,
+     ConsolePulse), the same in Resynced; Forsaken, where she is
+     Haytham's older half-sister and a lead; the Black Flag novel (the
+     wiki only, but it retells the game's ending); Forgotten Temple
+     episodes 94-96, as a child in 1725 (the wiki, and Wikipedia's "he
+     reunites with Tessa and Jennifer"), past the volumes catalogued so
+     far. Born 1713 (Resynced's database, through the wiki only). Name
+     as the games' database writes it; the wiki's page is "Jenny
+     Kenway", so that is her other name. "other": no source makes either
+     an Assassin or a Templar. Left out, single-sourced: Caroline in the
+     Awakening manga and in Forgotten Temple episode 57 (a vision),
+     Jennifer in person in the Unity novel; the cause of Caroline's death
+     (smallpox in Black Flag's database, an illness in Resynced's).
+     Portraits: Caroline's is the front view of Ubisoft's Black Flag
+     character render (the artist's model sheet, with Ubisoft's notice),
+     sharper than the database render; Jennifer's is Resynced's database
+     render. Every official picture shows Jennifer as a girl.
    - Baptiste is filed as a Templar, like Shay: a former Assassin who
      sides with the Templars. Duncan Walpole stays an Assassin: he dies
      before he can defect. No official births for either, nor for Ojeda.
@@ -912,6 +945,25 @@
    Odyssey's reveal about Deimos, which stays out. Haytham and
    Kaniehtí:io are each linked to their son, not to each other (there is
    no word for "partner" in FAMILY_RELATIONS).
+   Desmond's two sides (2026-11-29, the owner's call; one researcher):
+   only one official source gives a side, an Abstergo email in Black
+   Flag's modern day (Noob's files, "RE: Potential time periods?",
+   quoted by Shacknews, 4 Nov 2013, and reported by others then). It
+   lists Sample 17's "Patrilineal Line" (the Italian Renaissance, the
+   Ottoman Empire, the American Colonies and the War for Independence,
+   19th-century New England) and "Matrilineal Line" (the Holy Land in
+   the Crusades, 13th-century Egypt, and later eras). It names eras, not
+   people, and it is Abstergo pitching products. Darby McDevitt
+   reportedly said the same in a 2011 Ubisoft Q&A (Altaïr from the
+   mother's side, Ezio from the father's; DSOGaming's write-up only).
+   So Ezio and the Kenways are William Miles's ancestors too (his
+   "ancestor" links), and his son Desmond's through him; the trees run
+   their long lines to William. Altaïr and Sef (his widow and children
+   went to Alexandria: Revelations' database) are on the mother's side,
+   and Aquilus on neither list; Desmond's mother is never named, so
+   their lines still go to Desmond. Which of Ezio's children carries
+   the line stays open (see Flavia's note). Nothing official says
+   outright that William descends from any of them.
    Batch 9 (two more researchers, 2026-10-31), settled as follows; both
    corrected the owner's brief in the same places:
    - Names: Fuladh, as Ubisoft and the game call him; his full name, from
@@ -1124,7 +1176,7 @@ const CHARACTERS = [
     "year": 1459,
     "image": "images/characters/ezio-auditore-da-firenze.webp",
     "games": ["Assassin's Creed II", "Assassin's Creed II: Discovery", "Assassin's Creed Brotherhood", "Assassin's Creed Revelations"],
-    "family": [{"id": 11, "relation": "father"}, {"id": 89, "relation": "mother"}, {"id": 90, "relation": "brother"}, {"id": 12, "relation": "sister"}, {"id": 10, "relation": "uncle"}, {"id": 13, "relation": "wife"}, {"id": 243, "relation": "daughter"}, {"id": 244, "relation": "son"}, {"id": 3, "relation": "descendant"}],
+    "family": [{"id": 11, "relation": "father"}, {"id": 89, "relation": "mother"}, {"id": 90, "relation": "brother"}, {"id": 12, "relation": "sister"}, {"id": 10, "relation": "uncle"}, {"id": 13, "relation": "wife"}, {"id": 243, "relation": "daughter"}, {"id": 244, "relation": "son"}, {"id": 52, "relation": "descendant"}, {"id": 3, "relation": "descendant"}],
     "description": "A young Florentine nobleman whose carefree life ends when his family is betrayed. Trained by his uncle Mario, he grows into a master Assassin who will one day lead the Brotherhood in Italy."
   },
   {
@@ -1281,7 +1333,7 @@ const CHARACTERS = [
     "year": 1715,
     "image": "images/characters/edward-kenway.webp",
     "games": ["Assassin's Creed IV: Black Flag", "Assassin's Creed Black Flag Resynced"],
-    "family": [{"id": 15, "relation": "son"}, {"id": 16, "relation": "grandson"}, {"id": 3, "relation": "descendant"}, {"id": 223, "relation": "descendant"}, {"id": 224, "relation": "descendant"}],
+    "family": [{"id": 245, "relation": "wife"}, {"id": 246, "relation": "daughter"}, {"id": 15, "relation": "son"}, {"id": 16, "relation": "grandson"}, {"id": 52, "relation": "descendant"}, {"id": 3, "relation": "descendant"}, {"id": 223, "relation": "descendant"}, {"id": 224, "relation": "descendant"}],
     "description": "A Welsh privateer turned pirate captain in the Caribbean, more interested in fortune and fame than in the war between Assassins and Templars he stumbles into."
   },
   {
@@ -1293,7 +1345,7 @@ const CHARACTERS = [
     "year": 1754,
     "image": "images/characters/haytham-kenway.webp",
     "games": ["Assassin's Creed III", "Assassin's Creed IV: Black Flag", "Assassin's Creed Rogue"],
-    "family": [{"id": 14, "relation": "father"}, {"id": 16, "relation": "son"}, {"id": 3, "relation": "descendant"}],
+    "family": [{"id": 14, "relation": "father"}, {"id": 246, "relation": "half-sister"}, {"id": 16, "relation": "son"}, {"id": 52, "relation": "descendant"}, {"id": 3, "relation": "descendant"}],
     "description": "Son of Edward Kenway, raised in London and trained from childhood with the sword. He sails to the American colonies to build the Templar Order there."
   },
   {
@@ -1306,7 +1358,7 @@ const CHARACTERS = [
     "year": 1760,
     "image": "images/characters/ratonhnhake-ton.webp",
     "games": ["Assassin's Creed III", "Assassin's Creed III: Liberation"],
-    "family": [{"id": 15, "relation": "father"}, {"id": 112, "relation": "mother"}, {"id": 14, "relation": "grandfather"}, {"id": 3, "relation": "descendant"}],
+    "family": [{"id": 15, "relation": "father"}, {"id": 112, "relation": "mother"}, {"id": 14, "relation": "grandfather"}, {"id": 246, "relation": "aunt"}, {"id": 52, "relation": "descendant"}, {"id": 3, "relation": "descendant"}],
     "description": "A Kanien'kehá:ka (Mohawk) man who takes the name Connor and joins the Assassins to protect his people during the American Revolution.",
     "aside": "Where is Charles Lee?"
   },
@@ -1730,7 +1782,7 @@ const CHARACTERS = [
     "year": 2012,
     "image": "images/characters/william-miles.webp",
     "games": ["Assassin's Creed Revelations", "Assassin's Creed III", "Assassin's Creed Origins"],
-    "family": [{"id": 3, "relation": "son"}, {"id": 234, "relation": "grandson"}],
+    "family": [{"id": 1, "relation": "ancestor"}, {"id": 14, "relation": "ancestor"}, {"id": 15, "relation": "ancestor"}, {"id": 16, "relation": "ancestor"}, {"id": 3, "relation": "son"}, {"id": 234, "relation": "grandson"}],
     "description": "Desmond's father and a leader of the modern-day Assassins, a stern and demanding man who puts the Brotherhood first."
   },
   {
@@ -4002,5 +4054,32 @@ const CHARACTERS = [
     "stories": "Short film: Assassin's Creed: Embers; novel: Revelations",
     "family": [{"id": 1, "relation": "father"}, {"id": 13, "relation": "mother"}, {"id": 243, "relation": "sister"}, {"id": 11, "relation": "grandfather"}, {"id": 89, "relation": "grandmother"}, {"id": 90, "relation": "uncle"}, {"id": 12, "relation": "aunt"}, {"id": 10, "relation": "great-uncle"}],
     "description": "Ezio and Sofia's son, a year younger than his sister Flavia, growing up at the family's villa in Tuscany. Embers shows him only asleep; the Revelations novel has him at his sister's side."
+  },
+  {
+    "id": 245,
+    "name": "Caroline Scott",
+    "group": "other",
+    "historical": false,
+    "born": "1691",
+    "year": 1712,
+    "image": "images/characters/caroline-scott.webp",
+    "games": ["Assassin's Creed IV: Black Flag", "Assassin's Creed Black Flag Resynced"],
+    "stories": "Novel: Black Flag",
+    "family": [{"id": 14, "relation": "husband"}, {"id": 246, "relation": "daughter"}],
+    "description": "A Bristol merchant's daughter who marries the young Edward Kenway against her father's wishes. He sails for the West Indies to make a fortune worthy of her, and Black Flag shows her in his memories of home."
+  },
+  {
+    "id": 246,
+    "name": "Jennifer Scott",
+    "aka": ["Jenny Kenway"],
+    "group": "other",
+    "historical": false,
+    "born": "1713",
+    "year": 1722,
+    "image": "images/characters/jennifer-scott.webp",
+    "games": ["Assassin's Creed IV: Black Flag", "Assassin's Creed Black Flag Resynced"],
+    "stories": "Novels: Forsaken, Black Flag; webtoon: Forgotten Temple",
+    "family": [{"id": 14, "relation": "father"}, {"id": 245, "relation": "mother"}, {"id": 15, "relation": "half-brother"}, {"id": 16, "relation": "nephew"}],
+    "description": "Edward Kenway and Caroline Scott's daughter, born in Bristol after her father had gone to sea and raised under her mother's name. She meets him for the first time as a girl, at the end of his pirate years, and is Haytham Kenway's older half-sister."
   }
 ]

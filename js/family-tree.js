@@ -77,6 +77,7 @@
     const RING = 8;           // the stand-in for someone with no page
     const BAR = 14;           // room above a row for the bar that joins brothers and sisters
     const ARRIVE = 8;         // a long line meets a descendant this far left of their parents' line
+    const HIGHER = 8;         // a line from one of a couple alone runs this far above the couple's
     const RAIL = 6;           // stacked: between two rails down the left edge
     const UNDER = 8;          // a long line that leaves under its ancestor's row runs this far below it,
                               // above the line to that row's children (half a ROW_GAP down)
@@ -330,10 +331,21 @@
     // left and right edge per generation, so a childless uncle can sit
     // above his nephews ----
     function layoutUnit(unit, block, S, flip) {
+        const members = flip ? [...unit.members].reverse() : unit.members;
+        // A couple's children, by the parents they have here: the left
+        // one's alone, both, the right one's alone (Haytham Kenway under
+        // Edward, his half-sister Jennifer under Edward and Caroline),
+        // eldest first within each
+        const parentOf = (m, person) => person.parents.some(par => par.id === m.id);
+        const sideOf = person => {
+            if (members.length !== 2) return 1;
+            const [a, b] = members.map(m => parentOf(m, person));
+            return a && !b ? 0 : b && !a ? 2 : 1;
+        };
+        const children = [...unit.children].sort((a, b) => sideOf(a) - sideOf(b));
         // The first of several children stands next to the others, so a
         // husband or wife goes on the outside (Randvi left of Sigurd)
-        const kids = unit.children.map((person, i) => ({ person, lay: layoutUnit(block.unitOf.get(person.id), block, S, i === 0 && unit.children.length > 1) }));
-        const members = flip ? [...unit.members].reverse() : unit.members;
+        const kids = children.map((person, i) => ({ person, side: sideOf(person), lay: layoutUnit(block.unitOf.get(person.id), block, S, i === 0 && children.length > 1) }));
         const down = unit.virtual ? 0 : 1;
         const nodes = [];
         const links = [];
@@ -359,23 +371,29 @@
         const count = members.length;
         const width = count * S.W + (count - 1) * S.G;
         // Children hang from the middle of a couple, or from the one
-        // member who is their parent (Kassandra under Myrrine)
-        let anchors = members;
-        if (count === 2 && kids.length) {
-            const parentsOfAll = members.filter(m => kids.every(kid => kid.person.parents.some(par => par.id === m.id)));
-            if (parentsOfAll.length === 1) anchors = parentsOfAll;
+        // member who is their parent (Kassandra under Myrrine). When both
+        // kinds are there, the couple stands over the children they share,
+        // and a line from one parent alone runs a little higher, so it
+        // never meets the couple's
+        const sides = [0, 1, 2].map(side => kids.filter(kid => kid.side === side)).filter(group => group.length);
+        const anchorsOf = side => (count === 2 && side !== 1 ? [members[side / 2]] : members);
+        const shared = kids.filter(kid => kid.side === 1);
+        let x0 = 0;
+        if (sides.length > 1 && shared.length) x0 = (shared[0].x + shared[shared.length - 1].x) / 2 - width / 2;
+        else if (kids.length) {
+            const anchors = anchorsOf(sides[0][0].side);
+            x0 = middle - (anchors.length === 1 ? members.indexOf(anchors[0]) * (S.W + S.G) + S.W / 2 : width / 2);
         }
-        const drop = anchors.length === 1 ? members.indexOf(anchors[0]) * (S.W + S.G) + S.W / 2 : width / 2;
-        const x0 = kids.length ? middle - drop : 0;
         members.forEach((person, i) => nodes.push({ person, x: x0 + i * (S.W + S.G), d: 0 }));
         if (count === 2) links.push({ type: 'couple', ids: members.map(m => m.id) });
-        if (kids.length) {
+        sides.forEach(group => {
             links.push({
                 type: 'children',
-                parents: anchors.map(m => m.id),
-                kids: kids.map(kid => ({ id: kid.person.id, adopted: kid.person.parents.some(par => par.kind === 'adopted') }))
+                parents: anchorsOf(group[0].side).map(m => m.id),
+                higher: sides.length > 1 && count === 2 && group[0].side !== 1,
+                kids: group.map(kid => ({ id: kid.person.id, adopted: kid.person.parents.some(par => par.kind === 'adopted') }))
             });
-        }
+        });
         return { nodes, links, left: [x0, ...left], right: [x0 + width, ...right], primaryX: x0 + members.indexOf(unit.members[0]) * (S.W + S.G) + S.W / 2 };
     }
 
@@ -583,7 +601,7 @@
                 } else {
                     const from = startOf(l.parents);
                     const d = at.get(l.parents[0]).d;
-                    const busY = b.y + b.rowY[d] + b.rowHeight[d] + ROW_GAP / 2;
+                    const busY = b.y + b.rowY[d] + b.rowHeight[d] + ROW_GAP / 2 - (l.higher ? HIGHER : 0);
                     const kids = l.kids.map(k => Object.assign({ adopted: k.adopted }, at.get(k.id)));
                     // An adopted child's line is dotted from where it leaves
                     // the others', so there's enough of it to read

@@ -165,6 +165,19 @@ check(standIns(T.view(byName('Aquilus'))).length === 2, 'Aquilus and Accipiter: 
 check(T.view(byName('Juno')) === null, 'a pair gets no tree');
 check(names(T.view(byName('Kassandra'))).includes('Nikolaos'), "Kassandra's stepfather is in her tree, beside her mother");
 
+// A couple with a child of one of them only: Haytham hangs from Edward
+// alone, his half-sister Jennifer from Edward and Caroline, on a line of its own
+const haytham = T.view(byName('Haytham Kenway'));
+for (const room of ROOMS) {
+    const links = layOut(haytham, room).chosen.lays.flatMap(lay => lay.links).filter(l => l.type === 'children');
+    const from = name => links.find(l => l.kids.some(k => k.id === byName(name).id));
+    const ids = names => names.map(name => byName(name).id).sort().join();
+    check(from('Haytham Kenway').parents.join() === ids(['Edward Kenway']) && from('Haytham Kenway').higher,
+        `Haytham's tree at ${room}px: he hangs from Edward alone, a little higher`, from('Haytham Kenway'));
+    check(from('Jennifer Scott').parents.sort().join() === ids(['Edward Kenway', 'Caroline Scott']) && !from('Jennifer Scott').higher,
+        `Haytham's tree at ${room}px: Jennifer hangs from Edward and Caroline`, from('Jennifer Scott'));
+}
+
 // ---- Words the real data doesn't use yet, on a made-up family ----
 const made = load([
     { id: 1, name: 'Elder', year: 1500, family: [{ id: 4, relation: 'great-grandson' }] },
