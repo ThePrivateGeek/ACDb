@@ -77,7 +77,10 @@
      Edward Kenway's wife and daughter (ids 245-246);
    - the owner's request (2026-11-29): Natakas and Elpidios, Darius's
      son and Kassandra's son, from Odyssey's Legacy of the First Blade
-     (ids 247-248).
+     (ids 247-248);
+   - the owner's request (2026-11-29): Anna, Nadya and Innokenti
+     Orelov, Nikolai Orelov's wife, daughter and son, from the comics The
+     Fall and The Chain (ids 249-251).
    Still to come: more allies and targets from the games.
 
    Characters (keys in this order; the list itself is in id order):
@@ -825,6 +828,44 @@
      Kassandra's arms, from a Shadow Heritage cutscene (1920x1080): no
      official picture shows him grown up with his face in view (the
      Bloodline montage shows him from behind).
+   - Anna, Nadya and Innokenti Orelov (added 2026-11-29 at the owner's
+     request; two researchers, the wiki through its accesstheanimus copy
+     (Fandom refused), Wikipedia's The Fall, The Chain and character
+     list, Ubisoft News on The Chain, Initiates' "Orelov's Story", and
+     Access the Animus' Chronicles: Russia review). All three are comic
+     characters: Chronicles: Russia only names Anna and Nadya in
+     Nikolai's lines and never mentions Innokenti, so no games. Anna
+     speaks in The Fall #1 (1888, expecting the child they later lose)
+     and is in #2 and #3; in The Chain she is only in the Palmer Raids
+     flashback, so she is not tagged there. Nadya is a small child in
+     the background of The Fall #3 (not tagged there) and has The Chain's
+     closing scene, in Moscow in 2002, when she meets Daniel without
+     knowing him: in by the one-scene-the-ending-turns-on rule (as
+     Minerva and Jupiter in the novels; the owner's call). Innokenti is
+     The Chain's second lead (Ubisoft: "a Russian Assassin ... and his
+     son Innokenti"); "Kenya" is what Nikolai calls him (the concept art
+     notes). Names: "Orelov" for all three, as the wikis and Ubisoft write
+     the family; no official text gives Anna a surname, and nobody uses
+     "Orelova" (the owner's call). Births: Innokenti c. 1918, in the
+     United States after the family emigrated (the wiki; a newborn at
+     the 1919-20 raids); none known for Anna or Nadya (the wiki's
+     "c. 1910s" for Nadya is left out). Years: Anna 1888, Nadya 1917
+     (The Fall #3), Innokenti 1919 (the raids). "other" for all three:
+     Innokenti takes his father's blade "in honour of his father and not
+     a symbol of allegiance to the Brotherhood. His path will be his
+     own" (the concept art's notes). Links: Innokenti is Daniel Cross's
+     grandfather and Nikolai his great-grandfather (Wikipedia's character
+     list and The Chain, and the wiki: "the grandson of Innokenti Orelov
+     and the great-grandson of Nikolai Orelov"); the parent between is
+     never named, so the tree draws a ring. Nadya and Innokenti are full
+     siblings only because no source names another mother. Left out:
+     Nikolai's father Andrei (named only in a letter, the wiki alone),
+     the lost first child and Daniel's parents (never named). Portraits:
+     Anna from a panel of The Fall #1 (the wiki's infobox image); Nadya
+     as the old woman of The Chain's ending (the owner's call: that is
+     her part), from the panel with Daniel; Innokenti from the "Behind
+     The Chain" character design spread (the winter design, as he ends
+     the story), 240 px wide, scaled up.
    - Baptiste is filed as a Templar, like Shay: a former Assassin who
      sides with the Templars. Duncan Walpole stays an Assassin: he dies
      before he can defect. No official births for either, nor for Ojeda.
@@ -971,7 +1012,8 @@
    Ahmet, Qabiha and her son, the Banu Musa, the Boldens, the Disraelis,
    and the ancestors the modern-day characters relive ("ancestor" and
    "descendant": Desmond's six, Callum's Aguilar, Charlotte's Tom
-   Stoddard, Daniel Cross's Nikolai Orelov, Jonathan Hawk's Numa).
+   Stoddard, Daniel Cross's Nikolai Orelov (his great-grandfather
+   since 2026-11-29), Jonathan Hawk's Numa).
    Altaïr and Maria, and Ezio and Sofia, are shown as married (the end of
    their stories, widely known from Revelations and Embers). Kassandra and
    Alexios were left unlinked then: that they are siblings is part of
@@ -1770,7 +1812,7 @@ const CHARACTERS = [
     "year": 1918,
     "image": "images/characters/nikolai-orelov.webp",
     "games": ["Assassin's Creed Chronicles: Russia"],
-    "family": [{"id": 67, "relation": "descendant"}],
+    "family": [{"id": 249, "relation": "wife"}, {"id": 250, "relation": "daughter"}, {"id": 251, "relation": "son"}, {"id": 67, "relation": "great-grandson"}],
     "description": "A weary Russian Assassin in 1918, as revolution sweeps the country, who takes on one last mission before he hopes to start a new life with his family."
   },
   {
@@ -2050,7 +2092,7 @@ const CHARACTERS = [
     "image": "images/characters/daniel-cross.webp",
     "games": ["Assassin's Creed III"],
     "stories": "Comics: The Fall, The Chain",
-    "family": [{"id": 44, "relation": "ancestor"}],
+    "family": [{"id": 251, "relation": "grandfather"}, {"id": 250, "relation": "great-aunt"}, {"id": 44, "relation": "great-grandfather"}, {"id": 249, "relation": "great-grandmother"}],
     "description": "A troubled drifter plagued by visions of his ancestor Nikolai Orelov, who is drawn into the war between the Assassins and the Templars."
   },
   {
@@ -4187,5 +4229,43 @@ const CHARACTERS = [
     "games": ["Assassin's Creed Odyssey"],
     "family": [{"id": 247, "relation": "father"}, {"id": 30, "relation": "mother"}, {"id": 182, "relation": "grandfather"}, {"id": 178, "relation": "grandfather"}, {"id": 173, "relation": "grandmother"}, {"id": 31, "relation": "uncle"}, {"id": 198, "relation": "great-grandfather"}, {"id": 27, "relation": "descendant"}],
     "description": "The infant son of Kassandra and Natakas, and Darius's grandson, born while the family lives quietly in Achaia. His name means \"hope\"."
+  },
+  {
+    "id": 249,
+    "name": "Anna Orelov",
+    "group": "other",
+    "historical": false,
+    "year": 1888,
+    "image": "images/characters/anna-orelov.webp",
+    "games": [],
+    "stories": "Comics: The Fall",
+    "family": [{"id": 44, "relation": "husband"}, {"id": 250, "relation": "daughter"}, {"id": 251, "relation": "son"}, {"id": 67, "relation": "great-grandson"}],
+    "description": "Nikolai Orelov's wife, who keeps their home in Imperial Russia while he carries out the Assassins' work he never chose for himself. Thirty years on, she sails with him and their daughter for a new life in America."
+  },
+  {
+    "id": 250,
+    "name": "Nadya Orelov",
+    "group": "other",
+    "historical": false,
+    "year": 1917,
+    "image": "images/characters/nadya-orelov.webp",
+    "games": [],
+    "stories": "Comics: The Fall, The Chain",
+    "family": [{"id": 44, "relation": "father"}, {"id": 249, "relation": "mother"}, {"id": 251, "relation": "brother"}, {"id": 67, "relation": "great-nephew"}],
+    "description": "Nikolai and Anna Orelov's daughter, a little girl when the family leaves revolutionary Russia for America, and an old woman in Moscow by the last pages of The Chain."
+  },
+  {
+    "id": 251,
+    "name": "Innokenti Orelov",
+    "aka": ["Kenya"],
+    "group": "other",
+    "historical": false,
+    "born": "c. 1918",
+    "year": 1919,
+    "image": "images/characters/innokenti-orelov.webp",
+    "games": [],
+    "stories": "Comic: The Chain",
+    "family": [{"id": 44, "relation": "father"}, {"id": 249, "relation": "mother"}, {"id": 250, "relation": "sister"}, {"id": 67, "relation": "grandson"}],
+    "description": "Nikolai Orelov's son, born in America after the family leaves Russia. Raised by his father in a remote cabin in the woods, he is trained hard for the day the Assassins come looking for them."
   }
 ]

@@ -2529,7 +2529,7 @@ const AC_DATABASE = [
     "type": "Comic Book",
     "series": "Assassin's Creed: The Fall",
     "read": "02. AC - The Fall/AC The Fall 1st 2010",
-    "characters": [44, 67, 240, 53]
+    "characters": [44, 67, 240, 53, 249]
   },
   {
     "id": 237,
@@ -2542,7 +2542,7 @@ const AC_DATABASE = [
     "type": "Comic Book",
     "series": "Assassin's Creed: The Fall",
     "read": "02. AC - The Fall/AC The Fall 2nd 2011",
-    "characters": [44, 67, 240]
+    "characters": [44, 67, 240, 249]
   },
   {
     "id": 238,
@@ -2555,7 +2555,7 @@ const AC_DATABASE = [
     "type": "Comic Book",
     "series": "Assassin's Creed: The Fall",
     "read": "02. AC - The Fall/AC The Fall 3rd 2011",
-    "characters": [44, 67, 53, 240]
+    "characters": [44, 67, 53, 240, 249]
   },
   {
     "id": 239,
@@ -2569,7 +2569,7 @@ const AC_DATABASE = [
     "series": "Assassin's Creed: The Fall",
     "read": "02. AC - The Fall/AC - The Fall (Deluxe Edition) 2012",
     "collects": [236, 237, 238],
-    "characters": [44, 67, 240, 53]
+    "characters": [44, 67, 240, 53, 249]
   },
   {
     "id": 240,
@@ -2582,7 +2582,7 @@ const AC_DATABASE = [
     "type": "Comic Book",
     "series": "Assassin's Creed: The Fall",
     "read": "03. 04/03 AC The Chain 2012",
-    "characters": [44, 67, 53]
+    "characters": [44, 251, 67, 53, 250]
   },
   {
     "id": 241,
@@ -2595,7 +2595,7 @@ const AC_DATABASE = [
     "type": "Comic Book",
     "series": "Assassin's Creed: The Fall",
     "collects": [236, 237, 238, 240],
-    "characters": [44, 67, 240, 53]
+    "characters": [44, 67, 251, 240, 53, 249, 250]
   },
   {
     "id": 242,
@@ -7248,7 +7248,7 @@ const AC_DATABASE = [
     "type": "Comic Book",
     "series": "Assassin's Creed: The Fall",
     "collects": [236, 237, 238, 240],
-    "characters": [44, 67, 240, 53]
+    "characters": [44, 67, 251, 240, 53, 249, 250]
   },
   {
     "id": 645,
@@ -7261,7 +7261,7 @@ const AC_DATABASE = [
     "type": "Comic Book",
     "series": "Assassin's Creed: The Fall",
     "collects": [236, 237, 238],
-    "characters": [44, 67, 240, 53]
+    "characters": [44, 67, 240, 53, 249]
   },
   {
     "id": 646,
