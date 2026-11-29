@@ -74,7 +74,10 @@
    - the owner's request (2026-11-28): Flavia and Marcello Auditore, Ezio
      and Sofia's children, from the short film Embers (ids 243-244);
    - the owner's request (2026-11-29): Caroline and Jennifer Scott,
-     Edward Kenway's wife and daughter (ids 245-246).
+     Edward Kenway's wife and daughter (ids 245-246);
+   - the owner's request (2026-11-29): Natakas and Elpidios, Darius's
+     son and Kassandra's son, from Odyssey's Legacy of the First Blade
+     (ids 247-248).
    Still to come: more allies and targets from the games.
 
    Characters (keys in this order; the list itself is in id order):
@@ -141,7 +144,11 @@
                it. The page shows a Family row of links and, when three
                or more of the family are here, a family tree drawn from
                the same links (js/family-tree.js; run
-               node tools/test-family-tree.mjs after changing any)
+               node tools/test-family-tree.mjs after changing any).
+               Spoilers (the owner's call, 2026-11-27): a link a game
+               keeps back as a reveal may be added once that game is
+               five or more years old (Odyssey and Valhalla now; Mirage
+               and Shadows not yet). Descriptions stay spoiler-free
      description  one or two spoiler-free sentences, 300 characters at
                most, written for ACDb (never copied from the wiki): who
                they are when the player meets them, not what happens to
@@ -793,6 +800,31 @@
      character render (the artist's model sheet, with Ubisoft's notice),
      sharper than the database render; Jennifer's is Resynced's database
      render. Every official picture shows Jennifer as a girl.
+   - Natakas and Elpidios (added 2026-11-29 at the owner's request; one
+     researcher, the accesstheanimus wiki's transcripts (Fandom refused),
+     Ubisoft News, 3 Dec 2018, Kotaku, 15 Jan and 6 Mar 2019, and
+     Rebellion's in-game bio of Natakas). Kassandra's story, as everywhere
+     here: in an Alexios playthrough Darius's daughter Neema takes
+     Natakas's place, and she is not added. Natakas: first seen in
+     Episode 1, Hunted ("The Horsemen Cometh", c. 429 BCE in the wiki's
+     dating, the year Darius already has), saving the misthios in a
+     fight. Elpidios: first seen as a baby in Episode 2, Shadow Heritage
+     ("Home"), which the wiki dates only to the 420s BCE; -425 places him
+     between Darius and Pythagoras and is no source's year. No birth year
+     for either (the wiki's alone). "other": no source puts either in any
+     group (Rebellion files Natakas under Others). Games: Odyssey, the
+     DLC counting as its game; Natakas is also in Rebellion, not counted.
+     No novels or comics. Left out: Natakas's fate, the romance, and
+     Kotaku's spelling "Elipidios" (a typo, not another name). Links:
+     Elpidios is Kassandra and Natakas's son and Darius's, Pythagoras's
+     and Myrrine's grandson; Natakas and Elpidios both lead to Aya, as
+     Rebellion's bio says of Natakas's line, so the trees draw the long
+     line from Elpidios and Kassandra's and Darius's own links to Aya are
+     kept for their Family rows. Portraits: a close-up of Natakas from the
+     game (608 px square, the wiki's), and Elpidios as a baby in
+     Kassandra's arms, from a Shadow Heritage cutscene (1920x1080): no
+     official picture shows him grown up with his face in view (the
+     Bloodline montage shows him from behind).
    - Baptiste is filed as a Templar, like Shay: a former Assassin who
      sides with the Templars. Duncan Walpole stays an Assassin: he dies
      before he can defect. No official births for either, nor for Ojeda.
@@ -819,7 +851,8 @@
    - Kassandra's family: Myrrine is her mother and Nikolaos her
      stepfather (he tells her early, in chapter 2). Alexios stays
      unlinked (the Deimos twist), and so does Pythagoras, whose first
-     scene reveals he is her father. Perikles and Aspasia were partners,
+     scene reveals he is her father (both linked since 2026-11-29,
+     under the five-year rule: see "Kassandra's family" below). Perikles and Aspasia were partners,
      not married (Wikipedia), and the list has no word for it.
    - Births: the game gives none (Odyssey and Valhalla have no
      database dates). Real ones only: Herodotos c. 484, Sokrates c. 470,
@@ -941,8 +974,8 @@
    Stoddard, Daniel Cross's Nikolai Orelov, Jonathan Hawk's Numa).
    Altaïr and Maria, and Ezio and Sofia, are shown as married (the end of
    their stories, widely known from Revelations and Embers). Kassandra and
-   Alexios are left unlinked: that they are siblings is part of
-   Odyssey's reveal about Deimos, which stays out. Haytham and
+   Alexios were left unlinked then: that they are siblings is part of
+   Odyssey's reveal about Deimos (linked since 2026-11-29, below). Haytham and
    Kaniehtí:io are each linked to their son, not to each other (there is
    no word for "partner" in FAMILY_RELATIONS).
    Desmond's two sides (2026-11-29, the owner's call; one researcher):
@@ -964,6 +997,53 @@
    their lines still go to Desmond. Which of Ezio's children carries
    the line stays open (see Flavia's note). Nothing official says
    outright that William descends from any of them.
+   Evie Frye and Henry Green (2026-11-29, the owner's call): married.
+   Syndicate's pressed-flowers memory (unlocked by collecting them all,
+   1868) shows Henry proposing and Evie saying yes (the wiki's
+   transcript; YouTube uploads titled "Marriage Proposal"). The wedding
+   itself is never shown: the wiki says they married and moved to India,
+   citing Jack the Ripper's prologue (1888), and Wikipedia's Frye twins
+   article lists Henry as Evie's spouse, uncited. No source gives a
+   year. In-laws stay unlinked, as for Sofia and the Auditore (the list
+   has no word for them), so Henry is linked to Evie alone.
+   Kassandra's family, and the lines to Aya and Clay (2026-11-29, the
+   owner's calls; three researchers, from a fan chart the owner shared,
+   AppleSBTW's "Assassin's Creed Lineages", used as a list of
+   candidates, not as a source). Odyssey (2018) and its DLC (2019) are
+   past the five-year rule, so the reveals are linked now:
+   - Pythagoras is Kassandra's father: his own line in "A Family's
+     Legacy" ("I'm your father"), the Our Mythical Childhood survey's
+     entry, and Rebellion's in-game bio of Myrrine. Not married to
+     Myrrine, so linked to his daughter alone (as Haytham and
+     Kaniehtí:io).
+   - Alexios: Myrrine's son and Leonidas's grandson (Ubisoft, 11 June
+     2018: "a descendant of King Leonidas"; Kotaku; the Rebellion
+     bios). His father is disputed. Wikipedia and the wikis make him
+     Nikolaos's son and Kassandra's half-brother, quoting no line;
+     the game's lines ("He isn't our real father" in "Doing Time";
+     Nikolaos's "as if you were truly my own") and Rebellion's Myrrine
+     bio (Pythagoras fathered "two children, Kassandra and Alexios")
+     point to Pythagoras for both. The owner chose half-siblings, with
+     Nikolaos as Alexios's father. Born 451 BCE as before, though
+     Rebellion's bio and the wiki's reading of the game say 446.
+   - Kassandra and Darius are Aya's ancestors. Darius's son Natakas
+     (Kotaku, 15 Jan 2019; Rebellion's bios of Natakas and Darius) and
+     Kassandra had a son, Elpidios (Kotaku, twice; Rebellion), and
+     Bloodline's closing montage follows his line to a woman leaping
+     from the Sphinx, unnamed there. Rebellion names her: Aya is "a
+     descendant of Kassandra the misthios", born from Natakas's line.
+     Darius's link is inferred from those two facts; no source says it
+     in so many words.
+   - Ezio is Clay Kaczmarek's ancestor: Revelations' database entry
+     "Subject 16" ("we both have Ezio to thank for the gift of
+     life"), and Darby McDevitt as reported by GamingBolt (1 June
+     2014), through a child of Ezio's outside his marriage (McDevitt's
+     "likely", so no child is named). Nothing makes Clay Altaïr's.
+   - Left out: Arno as Callum Lynch's ancestor (a vision in the film's
+     Animus scene; Ubisoft's only word on it, a 2017 Reddit AMA, says
+     "chances are"), and Pyara Kaur as Duleep Singh's niece (she is
+     Kharak Singh's daughter per Syndicate's database and Xbox Wire,
+     but no source names her and Duleep as family).
    Batch 9 (two more researchers, 2026-10-31), settled as follows; both
    corrected the owner's brief in the same places:
    - Names: Fuladh, as Ubisoft and the game call him; his full name, from
@@ -1176,7 +1256,7 @@ const CHARACTERS = [
     "year": 1459,
     "image": "images/characters/ezio-auditore-da-firenze.webp",
     "games": ["Assassin's Creed II", "Assassin's Creed II: Discovery", "Assassin's Creed Brotherhood", "Assassin's Creed Revelations"],
-    "family": [{"id": 11, "relation": "father"}, {"id": 89, "relation": "mother"}, {"id": 90, "relation": "brother"}, {"id": 12, "relation": "sister"}, {"id": 10, "relation": "uncle"}, {"id": 13, "relation": "wife"}, {"id": 243, "relation": "daughter"}, {"id": 244, "relation": "son"}, {"id": 52, "relation": "descendant"}, {"id": 3, "relation": "descendant"}],
+    "family": [{"id": 11, "relation": "father"}, {"id": 89, "relation": "mother"}, {"id": 90, "relation": "brother"}, {"id": 12, "relation": "sister"}, {"id": 10, "relation": "uncle"}, {"id": 13, "relation": "wife"}, {"id": 243, "relation": "daughter"}, {"id": 244, "relation": "son"}, {"id": 52, "relation": "descendant"}, {"id": 3, "relation": "descendant"}, {"id": 54, "relation": "descendant"}],
     "description": "A young Florentine nobleman whose carefree life ends when his family is betrayed. Trained by his uncle Mario, he grows into a master Assassin who will one day lead the Brotherhood in Italy."
   },
   {
@@ -1484,7 +1564,7 @@ const CHARACTERS = [
     "year": -48,
     "image": "images/characters/aya.webp",
     "games": ["Assassin's Creed Origins"],
-    "family": [{"id": 26, "relation": "husband"}, {"id": 170, "relation": "son"}],
+    "family": [{"id": 30, "relation": "ancestor"}, {"id": 182, "relation": "ancestor"}, {"id": 247, "relation": "ancestor"}, {"id": 248, "relation": "ancestor"}, {"id": 26, "relation": "husband"}, {"id": 170, "relation": "son"}],
     "description": "Bayek's wife, a sharp and determined warrior from Alexandria who carries their fight against a secret order from the banks of the Nile to the heart of Rome."
   },
   {
@@ -1521,7 +1601,7 @@ const CHARACTERS = [
     "year": -431,
     "image": "images/characters/kassandra.webp",
     "games": ["Assassin's Creed Odyssey", "Assassin's Creed Valhalla"],
-    "family": [{"id": 173, "relation": "mother"}, {"id": 174, "relation": "stepfather"}, {"id": 198, "relation": "grandfather"}],
+    "family": [{"id": 178, "relation": "father"}, {"id": 173, "relation": "mother"}, {"id": 174, "relation": "stepfather"}, {"id": 31, "relation": "half-brother"}, {"id": 198, "relation": "grandfather"}, {"id": 248, "relation": "son"}, {"id": 27, "relation": "descendant"}],
     "description": "A Spartan-born mercenary, or misthios, scraping a living on the island of Kephallonia when the Peloponnesian War and the search for her family pull her across the Greek world.",
     "aside": "Malaká!"
   },
@@ -1534,6 +1614,7 @@ const CHARACTERS = [
     "year": -431,
     "image": "images/characters/alexios.webp",
     "games": ["Assassin's Creed Odyssey"],
+    "family": [{"id": 174, "relation": "father"}, {"id": 173, "relation": "mother"}, {"id": 30, "relation": "half-sister"}, {"id": 198, "relation": "grandfather"}, {"id": 248, "relation": "nephew"}],
     "description": "A Spartan-born mercenary, or misthios, and the hero of Odyssey for players who choose him instead of Kassandra, caught up in the Peloponnesian War."
   },
   {
@@ -1629,7 +1710,7 @@ const CHARACTERS = [
     "year": 1868,
     "image": "images/characters/evie-frye.webp",
     "games": ["Assassin's Creed Syndicate"],
-    "family": [{"id": 154, "relation": "father"}, {"id": 38, "relation": "twin brother"}, {"id": 82, "relation": "great-niece"}],
+    "family": [{"id": 154, "relation": "father"}, {"id": 38, "relation": "twin brother"}, {"id": 41, "relation": "husband"}, {"id": 82, "relation": "great-niece"}],
     "description": "Jacob's twin sister, a patient and clever Assassin who comes to London in search of a Piece of Eden rather than a fight with the gangs."
   },
   {
@@ -1654,7 +1735,7 @@ const CHARACTERS = [
     "image": "images/characters/henry-green.webp",
     "games": ["Assassin's Creed Syndicate"],
     "stories": "Novel: Underworld; comic: Locus",
-    "family": [{"id": 43, "relation": "father"}, {"id": 155, "relation": "mother"}],
+    "family": [{"id": 43, "relation": "father"}, {"id": 155, "relation": "mother"}, {"id": 39, "relation": "wife"}],
     "description": "The quiet keeper of the Assassins' bureau in London, an antiques dealer born in India who becomes the Frye twins' closest ally in the city."
   },
   {
@@ -1807,6 +1888,7 @@ const CHARACTERS = [
     "year": 2012,
     "image": "images/characters/clay-kaczmarek.webp",
     "games": ["Assassin's Creed Revelations"],
+    "family": [{"id": 1, "relation": "ancestor"}],
     "description": "Abstergo's test subject before Desmond, known only as Subject 16, who leaves cryptic messages and puzzles hidden inside the Animus."
   },
   {
@@ -3192,7 +3274,7 @@ const CHARACTERS = [
     "image": "images/characters/myrrine.webp",
     "games": ["Assassin's Creed Odyssey"],
     "stories": "Novel: Odyssey",
-    "family": [{"id": 198, "relation": "father"}, {"id": 174, "relation": "husband"}, {"id": 30, "relation": "daughter"}],
+    "family": [{"id": 198, "relation": "father"}, {"id": 174, "relation": "husband"}, {"id": 30, "relation": "daughter"}, {"id": 31, "relation": "son"}, {"id": 248, "relation": "grandson"}],
     "description": "A Spartan noblewoman, daughter of King Leonidas and Kassandra's mother, lost to her since a family tragedy on Mount Taygetos."
   },
   {
@@ -3205,7 +3287,7 @@ const CHARACTERS = [
     "image": "images/characters/nikolaos.webp",
     "games": ["Assassin's Creed Odyssey"],
     "stories": "Novel: Odyssey",
-    "family": [{"id": 173, "relation": "wife"}, {"id": 30, "relation": "stepdaughter"}],
+    "family": [{"id": 173, "relation": "wife"}, {"id": 31, "relation": "son"}, {"id": 30, "relation": "stepdaughter"}],
     "description": "A feared Spartan general known as the Wolf of Sparta, the man who raised Kassandra, and the target of her first great contract."
   },
   {
@@ -3253,6 +3335,7 @@ const CHARACTERS = [
     "image": "images/characters/pythagoras.webp",
     "games": ["Assassin's Creed Odyssey"],
     "stories": "Novel: Odyssey",
+    "family": [{"id": 30, "relation": "daughter"}, {"id": 248, "relation": "grandson"}],
     "description": "The legendary philosopher and mathematician of Samos, long believed dead, whose path crosses Kassandra's late in her journey."
   },
   {
@@ -3301,6 +3384,7 @@ const CHARACTERS = [
     "year": -429,
     "image": "images/characters/darius.webp",
     "games": ["Assassin's Creed Odyssey"],
+    "family": [{"id": 247, "relation": "son"}, {"id": 248, "relation": "grandson"}, {"id": 27, "relation": "descendant"}],
     "description": "A Persian renegade in hiding, the legendary killer of King Xerxes and the first known wielder of a hidden blade, hunted by a shadowy order."
   },
   {
@@ -3496,7 +3580,7 @@ const CHARACTERS = [
     "year": -480,
     "image": "images/characters/leonidas.webp",
     "games": ["Assassin's Creed Odyssey"],
-    "family": [{"id": 173, "relation": "daughter"}, {"id": 30, "relation": "granddaughter"}],
+    "family": [{"id": 173, "relation": "daughter"}, {"id": 30, "relation": "granddaughter"}, {"id": 31, "relation": "grandson"}, {"id": 248, "relation": "great-grandson"}],
     "description": "The Spartan king who holds the pass at Thermopylae against the Persian army, wielding the spear his descendants will one day carry. Kassandra's grandfather."
   },
   {
@@ -4081,5 +4165,27 @@ const CHARACTERS = [
     "stories": "Novels: Forsaken, Black Flag; webtoon: Forgotten Temple",
     "family": [{"id": 14, "relation": "father"}, {"id": 245, "relation": "mother"}, {"id": 15, "relation": "half-brother"}, {"id": 16, "relation": "nephew"}],
     "description": "Edward Kenway and Caroline Scott's daughter, born in Bristol after her father had gone to sea and raised under her mother's name. She meets him for the first time as a girl, at the end of his pirate years, and is Haytham Kenway's older half-sister."
+  },
+  {
+    "id": 247,
+    "name": "Natakas",
+    "group": "other",
+    "historical": false,
+    "year": -429,
+    "image": "images/characters/natakas.webp",
+    "games": ["Assassin's Creed Odyssey"],
+    "family": [{"id": 182, "relation": "father"}, {"id": 248, "relation": "son"}, {"id": 27, "relation": "descendant"}],
+    "description": "Darius's son, a gentle young Persian on the run with his father from the Order of the Ancients. He steps in to save the misthios in a fight when they first meet, and would rather protect others than go looking for battle."
+  },
+  {
+    "id": 248,
+    "name": "Elpidios",
+    "group": "other",
+    "historical": false,
+    "year": -425,
+    "image": "images/characters/elpidios.webp",
+    "games": ["Assassin's Creed Odyssey"],
+    "family": [{"id": 247, "relation": "father"}, {"id": 30, "relation": "mother"}, {"id": 182, "relation": "grandfather"}, {"id": 178, "relation": "grandfather"}, {"id": 173, "relation": "grandmother"}, {"id": 31, "relation": "uncle"}, {"id": 198, "relation": "great-grandfather"}, {"id": 27, "relation": "descendant"}],
+    "description": "The infant son of Kassandra and Natakas, and Darius's grandson, born while the family lives quietly in Achaia. His name means \"hope\"."
   }
 ]

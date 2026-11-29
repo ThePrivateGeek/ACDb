@@ -178,6 +178,42 @@ for (const room of ROOMS) {
         `Haytham's tree at ${room}px: Jennifer hangs from Edward and Caroline`, from('Jennifer Scott'));
 }
 
+// A couple who both have parents here: Evie Frye and Henry Green hang from
+// her father, and his parents stand in Ethan's row, over Henry
+const evie = T.view(byName('Evie Frye'));
+for (const room of ROOMS) {
+    const { chosen, done } = layOut(evie, room);
+    const links = chosen.lays.flatMap(lay => lay.links).filter(l => l.type === 'children');
+    const id = name => byName(name).id;
+    const henrys = links.find(l => l.kids.some(k => k.id === id('Henry Green')));
+    check(henrys && henrys.parents.slice().sort().join() === [id('Arbaaz Mir'), id('Pyara Kaur')].sort().join(),
+        `Evie's tree at ${room}px: Henry hangs from Arbaaz and Pyara`, henrys);
+    check(done.at.get(id('Arbaaz Mir')).y === done.at.get(id('Ethan Frye')).y,
+        `Evie's tree at ${room}px: Henry's parents stand in Ethan's row`);
+}
+
+// A mother between her husband and the father of her daughter: Kassandra
+// hangs from Pythagoras and Myrrine, her half-brother Alexios from Myrrine
+// and Nikolaos, and Leonidas stands over Myrrine
+const kassandra = T.view(byName('Kassandra'));
+check(names(kassandra).includes('Aya'), "Kassandra's tree reaches Aya, her descendant", names(kassandra));
+for (const room of ROOMS) {
+    const { chosen, done } = layOut(kassandra, room);
+    const links = chosen.lays.flatMap(lay => lay.links).filter(l => l.type === 'children');
+    const id = name => byName(name).id;
+    const from = name => links.find(l => l.kids.some(k => k.id === id(name)));
+    const ids = list => list.map(id).sort().join();
+    check(from('Kassandra') && from('Kassandra').parents.slice().sort().join() === ids(['Pythagoras', 'Myrrine']),
+        `Kassandra's tree at ${room}px: she hangs from Pythagoras and Myrrine`, from('Kassandra'));
+    check(from('Alexios') && from('Alexios').parents.slice().sort().join() === ids(['Myrrine', 'Nikolaos']),
+        `Kassandra's tree at ${room}px: Alexios hangs from Myrrine and Nikolaos`, from('Alexios'));
+    const y = name => done.at.get(id(name)).y;
+    check(y('Pythagoras') === y('Myrrine') && y('Nikolaos') === y('Myrrine') && y('Kassandra') === y('Alexios') && y('Kassandra') > y('Myrrine') && y('Myrrine') > y('Leonidas'),
+        `Kassandra's tree at ${room}px: three generations, each in its own row`);
+}
+check(names(T.view(byName('Ezio Auditore da Firenze'))).includes('Clay Kaczmarek'), "Ezio's tree reaches Clay Kaczmarek, his descendant");
+check(['Kassandra', 'Darius'].every(n => names(T.view(byName('Aya'))).includes(n)), "Aya's tree holds Kassandra and Darius, her ancestors");
+
 // ---- Words the real data doesn't use yet, on a made-up family ----
 const made = load([
     { id: 1, name: 'Elder', year: 1500, family: [{ id: 4, relation: 'great-grandson' }] },

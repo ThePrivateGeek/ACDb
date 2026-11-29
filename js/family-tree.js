@@ -263,24 +263,39 @@
         return { focus, blocks, nets, people: blocks.flatMap(block => block.ids.map(id => P.get(id))) };
     }
 
-    // A unit is one person or a couple, with their children under them
+    // A unit is one person or a couple, with their children under them.
+    // Its primary is the one born into this family, who hangs from their
+    // parents; the others married in
     function makeUnits(block, P) {
         const unitOf = new Map();
         const units = [];
         block.ids.forEach(id => {
             if (unitOf.has(id)) return;
             const p = P.get(id);
+            // A parent of someone's children who isn't their husband or wife
+            // (Pythagoras, the father of Myrrine's daughter Kassandra): on
+            // the other side of them from the husband or wife, so the shared
+            // one stands in the middle with a child's line under each pair
+            const theirs = p.partner !== null && unitOf.get(p.partner);
+            if (theirs && theirs.members.length === 2) {
+                const shared = P.get(p.partner);
+                if (theirs.members[0] === shared) theirs.members.unshift(p);
+                else theirs.members.push(p);
+                theirs.primary = shared;
+                unitOf.set(p.id, theirs);
+                return;
+            }
             const members = [p];
             if (p.partner !== null && !unitOf.has(p.partner)) members.push(P.get(p.partner));
             // The one born into this family first, the one who married in after
             members.sort((a, b) => (b.parents.length || b.siblings.length ? 1 : 0) - (a.parents.length || a.siblings.length ? 1 : 0));
-            const unit = { members, children: [], parent: null, virtual: false };
+            const unit = { members, primary: members[0], children: [], parent: null, virtual: false };
             units.push(unit);
             members.forEach(m => unitOf.set(m.id, unit));
         });
         const adopt = (parentUnit, child) => {
             const own = unitOf.get(child.id);
-            if (own.members[0] !== child || own.parent || own === parentUnit) return;
+            if (own.primary !== child || own.parent || own === parentUnit) return;
             parentUnit.children.push(child);
             own.parent = parentUnit;
         };
@@ -292,8 +307,8 @@
         // A brother or sister with no parent listed stands beside the one
         // who has them, under the same parents
         units.filter(u => !u.parent).forEach(u => {
-            const first = u.members[0];
-            const placed = first.siblings.map(id => P.get(id)).find(s => unitOf.get(s.id).parent && unitOf.get(s.id).members[0] === s);
+            const first = u.primary;
+            const placed = first.siblings.map(id => P.get(id)).find(s => unitOf.get(s.id).parent && unitOf.get(s.id).primary === s);
             if (placed) adopt(unitOf.get(placed.id).parent, first);
         });
 
@@ -301,7 +316,7 @@
         // with nobody above it (Mario and Giovanni Auditore)
         const grouped = new Set();
         units.filter(u => !u.parent).forEach(u => {
-            const first = u.members[0];
+            const first = u.primary;
             if (grouped.has(first.id) || !first.siblings.length) return;
             const group = [];
             const queue = [first];
@@ -319,12 +334,26 @@
             group.sort((a, b) => block.ids.indexOf(a.id) - block.ids.indexOf(b.id)).forEach(person => adopt(bar, person));
         });
 
+        // A husband or wife whose own parents are here too (Henry Green,
+        // Evie Frye's husband): the couple hangs from the family of the one
+        // with the lower id, and the other one's parents stand in that family's
+        // row, over their child (layoutUnit)
+        units.forEach(u => {
+            if (u.members.length !== 2 || !u.parent || u.parent.virtual) return;
+            const married = u.members.find(m => m !== u.primary);
+            if (!married.parents.length) return;
+            const theirs = unitOf.get(married.parents[0].id);
+            if (theirs.parent || theirs.children.length || theirs.over || theirs === u.parent) return;
+            u.inLaws = theirs;
+            theirs.over = married;
+        });
+
         // Eldest first where every birth year is known, else the data's order
         units.forEach(u => {
             if (u.children.every(child => bornYear(child.c) !== null)) u.children.sort((a, b) => bornYear(a.c) - bornYear(b.c));
         });
         block.unitOf = unitOf;
-        block.roots = units.filter(u => !u.parent && (u.members.length || u.children.length));
+        block.roots = units.filter(u => !u.parent && !u.over && (u.members.length || u.children.length));
     }
 
     // ---- Across, inside one group: a tidy tree. Each subtree keeps its
@@ -335,9 +364,11 @@
         // A couple's children, by the parents they have here: the left
         // one's alone, both, the right one's alone (Haytham Kenway under
         // Edward, his half-sister Jennifer under Edward and Caroline),
-        // eldest first within each
+        // eldest first within each. Three in a row (Pythagoras, Myrrine,
+        // Nikolaos): the left pair's, the middle one's alone, the right pair's
         const parentOf = (m, person) => person.parents.some(par => par.id === m.id);
         const sideOf = person => {
+            if (members.length === 3) return parentOf(members[0], person) ? 0 : parentOf(members[2], person) ? 2 : 1;
             if (members.length !== 2) return 1;
             const [a, b] = members.map(m => parentOf(m, person));
             return a && !b ? 0 : b && !a ? 2 : 1;
@@ -376,25 +407,51 @@
         // and a line from one parent alone runs a little higher, so it
         // never meets the couple's
         const sides = [0, 1, 2].map(side => kids.filter(kid => kid.side === side)).filter(group => group.length);
-        const anchorsOf = side => (count === 2 && side !== 1 ? [members[side / 2]] : members);
+        const anchorsOf = side => (count === 3 ? [[members[0], members[1]], [members[1]], [members[1], members[2]]][side]
+            : count === 2 && side !== 1 ? [members[side / 2]] : members);
         const shared = kids.filter(kid => kid.side === 1);
         let x0 = 0;
-        if (sides.length > 1 && shared.length) x0 = (shared[0].x + shared[shared.length - 1].x) / 2 - width / 2;
+        if (count === 3) x0 = kids.length ? middle - width / 2 : 0;
+        else if (sides.length > 1 && shared.length) x0 = (shared[0].x + shared[shared.length - 1].x) / 2 - width / 2;
         else if (kids.length) {
             const anchors = anchorsOf(sides[0][0].side);
             x0 = middle - (anchors.length === 1 ? members.indexOf(anchors[0]) * (S.W + S.G) + S.W / 2 : width / 2);
         }
         members.forEach((person, i) => nodes.push({ person, x: x0 + i * (S.W + S.G), d: 0 }));
-        if (count === 2) links.push({ type: 'couple', ids: members.map(m => m.id) });
+        for (let i = 1; i < count; i++) links.push({ type: 'couple', ids: [members[i - 1].id, members[i].id] });
         sides.forEach(group => {
             links.push({
                 type: 'children',
                 parents: anchorsOf(group[0].side).map(m => m.id),
-                higher: sides.length > 1 && count === 2 && group[0].side !== 1,
+                higher: sides.length > 1 && (count === 2 ? group[0].side !== 1 : count === 3 && group[0].side === 1),
                 kids: group.map(kid => ({ id: kid.person.id, adopted: kid.person.parents.some(par => par.kind === 'adopted') }))
             });
         });
-        return { nodes, links, left: [x0, ...left], right: [x0 + width, ...right], primaryX: x0 + members.indexOf(unit.members[0]) * (S.W + S.G) + S.W / 2 };
+
+        // A child's husband or wife with parents of their own here: those
+        // parents stand in this row, over their child where there's room,
+        // else just clear of this unit on the child's side (Arbaaz Mir and
+        // Pyara Kaur beside Ethan Frye, over Henry Green)
+        let rowLeft = x0, rowRight = x0 + width;
+        kids.forEach(kid => {
+            const inLaws = block.unitOf.get(kid.person.id).inLaws;
+            if (!inLaws) return;
+            const theirs = layoutUnit(inLaws, block, S, false);
+            const w = theirs.right[0] - theirs.left[0];
+            const child = nodes.find(node => node.person === inLaws.over);
+            let x = child.x + S.W / 2 - w / 2;
+            x = child.x > x0 ? Math.max(x, rowRight + S.G) : Math.min(x, rowLeft - S.G - w);
+            theirs.nodes.forEach(node => { node.x += x - theirs.left[0]; nodes.push(node); });
+            links.push(...theirs.links, {
+                type: 'children',
+                parents: inLaws.members.map(m => m.id),
+                higher: false,
+                kids: [{ id: inLaws.over.id, adopted: inLaws.over.parents.some(par => par.kind === 'adopted') }]
+            });
+            rowLeft = Math.min(rowLeft, x);
+            rowRight = Math.max(rowRight, x + w);
+        });
+        return { nodes, links, left: [rowLeft, ...left], right: [rowRight, ...right], primaryX: x0 + members.indexOf(unit.primary) * (S.W + S.G) + S.W / 2 };
     }
 
     function layoutBlock(block, S) {
