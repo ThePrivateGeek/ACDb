@@ -8064,4 +8064,139 @@ const AC_DATABASE = [
     "type": "Mega Bloks",
     "characters": [1]
   },
+  {
+    "id": 719,
+    "name": "Accutime Assassin's Creed Mirage Logo Watch",
+    "game": "Assassin's Creed Mirage",
+    "year": 2023,
+    "category": "Jewelry & Accessories",
+    "description": "Officially licensed Assassin's Creed Mirage wristwatch made by Accutime Watch Corp., one of three Mirage watches it made for the European shop EMP, which sold it from August 2023 at £22.99. The black case, about 5 cm across, is zinc alloy with a stainless steel back, and its orange-red bezel has screw-head details and twisted steel cable inlays around a white ring with a lattice pattern. The black dial has red numerals, the Assassin's Creed Mirage wordmark under the 12 and the Mirage crest in red by the 6. The side pushers are only for show; inside is a Japanese quartz movement. It comes on a black silicone strap in a black Assassin's Creed Mirage box marked \"A Ubisoft Original\". The other two are the Gold Logo and Symbol watches.",
+    "contents": "Wristwatch on a black silicone strap, Assassin's Creed Mirage presentation box with a pillow insert",
+    "type": "Watch"
+  },
+  {
+    "id": 720,
+    "name": "Accutime Assassin's Creed Mirage Gold Logo Watch",
+    "game": "Assassin's Creed Mirage",
+    "year": 2023,
+    "category": "Jewelry & Accessories",
+    "description": "Officially licensed Assassin's Creed Mirage wristwatch sold by the European shop EMP from 2023 at €24.99, one of three Mirage watches that came in Accutime Watch Corp.'s black \"A Ubisoft Original\" Mirage box, with the Logo and Symbol watches. The gold-tone case, about 4 cm across, is zinc alloy with a stainless steel back and has two pushers beside the crown. The black dial has gold numerals and hands, \"Assassin's Creed | Mirage\" across the middle and the Mirage crest in gold at the 6. The strap is beige faux leather with black edging and a gold-tone buckle.",
+    "contents": "Wristwatch on a beige faux leather strap, Assassin's Creed Mirage presentation box",
+    "type": "Watch"
+  },
+  {
+    "id": 721,
+    "name": "Accutime Assassin's Creed Mirage Symbol Watch",
+    "game": "Assassin's Creed Mirage",
+    "year": 2023,
+    "category": "Jewelry & Accessories",
+    "description": "Officially licensed Assassin's Creed Mirage wristwatch made by Accutime Watch Corp., one of three Mirage watches it made for the European shop EMP, which sold it from 2023 at £22.99. The chunky black case, about 4 cm across, is zinc alloy with a copper-orange top plate, screw-head details and four pushers that are only for show, over a Japanese quartz movement and a stainless steel back. A large outlined Mirage crest fills the dark grey dial behind white numerals. It comes on a black silicone strap with orange stripes in the black Assassin's Creed Mirage box marked \"A Ubisoft Original\". The other two are the Logo and Gold Logo watches.",
+    "contents": "Wristwatch on a black and orange silicone strap, Assassin's Creed Mirage presentation box",
+    "type": "Watch"
+  },
+  {
+    "id": 722,
+    "name": "Accutime Assassin's Creed Origins Emblem Watch",
+    "game": "Assassin's Creed Origins",
+    "year": 2017,
+    "category": "Jewelry & Accessories",
+    "description": "Officially licensed Assassin's Creed Origins wristwatch made by Accutime Watch Corp. (model ASC5008), sold in the US as the Origins Emblem Watch and, at Entertainment Earth, as the Gold Stations Watch for $19.99. The gold-tone case has a black textured bezel, and the black dial has gold 12, 3 and 9 numerals and the gold Origins crest, with the Eye of Horus, by the 7. The black faux leather strap carries gold-tone metal bars. It runs on an SR626SW battery and comes in a teal tin with the Eye of Horus on the lid. Amazon later relisted it as ASC5008AZ.",
+    "contents": "Wristwatch on a black faux leather strap, presentation tin",
+    "type": "Watch"
+  },
+  {
+    "id": 723,
+    "name": "Accutime Assassin's Creed Origins Blue Strap Watch",
+    "game": "Assassin's Creed Origins",
+    "year": 2017,
+    "category": "Jewelry & Accessories",
+    "description": "Officially licensed Assassin's Creed Origins wristwatch made by Accutime Watch Corp. (model ASC5009), sold in the US as the Blue Strap Watch at Entertainment Earth for $19.99 and as The Assassins Insignia Gold Face Wrist Watch elsewhere. The antique bronze case has two pushers beside the crown that are only for show. A large Origins crest fills the blue and bronze dial, inside a geometric frame: a hooded Bayek, the pyramids, an eagle and the Eye of Horus. The blue strap is printed with gold line drawings. It runs on an SR626SW battery and comes in a teal tin with the Eye of Horus on the lid. Amazon later relisted it as ASC5009AZ.",
+    "contents": "Wristwatch on a printed blue strap, presentation tin",
+    "type": "Watch",
+    "characters": [26]
+  },
+  {
+    "id": 724,
+    "name": "Accutime Assassin's Creed Stainless Steel Watch",
+    "game": "General",
+    "year": 2017,
+    "category": "Jewelry & Accessories",
+    "description": "Officially licensed Assassin's Creed wristwatch made by Accutime Watch Corp. (model ASC8001). The stainless steel case, about 5 cm across, has a textured bezel, and a large grey Assassin crest fills the black dial. It comes on a stainless steel link bracelet in a white box with the Assassin's Creed logo on the lid. It runs on an SR626SW battery and is water resistant to 5 ATM. Entertainment Earth sold it at $49.99.",
+    "contents": "Wristwatch on a stainless steel link bracelet, presentation box with a pillow insert",
+    "type": "Watch"
+  },
+  {
+    "id": 725,
+    "name": "Accutime Assassin's Creed LED Watch",
+    "game": "Assassin's Creed II",
+    "year": 2016,
+    "category": "Jewelry & Accessories",
+    "description": "Officially licensed Assassin's Creed digital watch made by Accutime Watch Corp. (model ASC4000), sold on a hanging card as the Full Image LED Watch. The grey silicone strap is printed all the way round with art of Ezio and other Assassins from Assassin's Creed II, with Ezio's hooded face over the hidden display. Pressing a hidden button shows the time in red LED digits.",
+    "contents": "LED watch on a printed silicone strap, on a hanging card",
+    "type": "Watch",
+    "characters": [1]
+  },
+  {
+    "id": 726,
+    "name": "SuperGroupies Assassin's Creed Ezio Auditore Model Watch",
+    "game": "Assassin's Creed II",
+    "year": 2021,
+    "category": "Jewelry & Accessories",
+    "description": "Officially licensed wristwatch modelled on Ezio Auditore's hidden blade, made by the Japanese fashion brand SuperGroupies for its first Assassin's Creed collection, alongside a coat and a bag. It was made to order: orders ran from 10 November to 7 December 2020 at ¥23,800 before tax, and the watches shipped in June 2021. The chronograph has three subdials, a red and silver dial decorated with the blade's ornament, hands tipped with the Assassin crest and an embossed brown leather strap, and the Creed is engraved on the caseback in Italian.",
+    "contents": "Chronograph wristwatch on an embossed leather strap",
+    "type": "Watch",
+    "characters": [1]
+  },
+  {
+    "id": 727,
+    "name": "Elbenwald Assassin's Creed Valhalla Logo Watch",
+    "game": "Assassin's Creed Valhalla",
+    "year": 2020,
+    "category": "Jewelry & Accessories",
+    "description": "Officially licensed Assassin's Creed wristwatch sold by the German fan shop Elbenwald as its Assassins Creed Logo wristwatch (article E1067727), at €24.95. The shop names only the logo, but the dial carries the Assassin's Creed Valhalla crest in white on a blue-green swirl, with applied 12 and 6 numerals and baton markers. The black cushion-shaped metal case is 4 x 4 cm with a stainless steel back, and the blue polyurethane strap, 1.8 cm wide and 23 cm long, is printed with Norse knotwork. It runs on a battery.",
+    "contents": "Wristwatch on a printed polyurethane strap",
+    "type": "Watch"
+  },
+  {
+    "id": 728,
+    "name": "Assassin's Creed Unity Arno's Pocket Watch (Amazon Exclusive)",
+    "game": "Assassin's Creed Unity",
+    "year": 2014,
+    "category": "Jewelry & Accessories",
+    "description": "Replica of Arno Dorian's pocket watch from Assassin's Creed Unity, made for Ubisoft and sold only with the game in the Pocket Watch Bundle, an Amazon exclusive in the UK, Germany and France released on 13 November 2014 (£69.99 in the UK). The bundle also unlocked the Chemical Revolution mission and the Parade Pistol in the game. The hunter case is zinc alloy with an antique silver finish, and its lid is engraved with the Assassin crest inside baroque scrollwork and lined with red fabric. The skeleton dial shows the gears behind copper Roman numerals, and the watch hangs from a chain with a T-bar. It came in a black box with the Unity crest in silver.",
+    "contents": "Pocket watch on a chain, black presentation box",
+    "type": "Watch",
+    "characters": [36]
+  },
+  {
+    "id": 729,
+    "name": "Accutime Assassin's Creed Logo Black Epoxy Pocket Watch",
+    "game": "General",
+    "year": 2016,
+    "category": "Jewelry & Accessories",
+    "description": "Officially licensed Assassin's Creed pocket watch made by Accutime Watch Corp. (model ASC3000). The silver Assassin crest stands out on a black epoxy lid that springs open at a press of the crown, and the watch hangs from a chain about 38 cm (15 in) long. It came in a box made for display.",
+    "contents": "Pocket watch on a chain, display box",
+    "type": "Watch"
+  },
+  {
+    "id": 730,
+    "name": "Hot Topic Assassin's Creed Pocket Watch",
+    "game": "Assassin's Creed II",
+    "year": 2014,
+    "category": "Jewelry & Accessories",
+    "description": "Assassin's Creed pocket watch sold by the US shop Hot Topic in its licensed Assassin's Creed range, at $16.50. The burnished silver-tone lid carries a raised Assassin crest filled in black and opens on a dial with art of Ezio in his white robes from Assassin's Creed II behind black Roman numerals. The case is about 4.5 cm (1¾ in) across and hangs from a 56 cm (22 in) curb chain with a lobster clasp.",
+    "contents": "Pocket watch on a chain",
+    "type": "Watch",
+    "characters": [1]
+  },
+  {
+    "id": 731,
+    "name": "Ubisoft Shop Japan Assassin's Creed Original Pocket Watch",
+    "game": "General",
+    "year": 2019,
+    "category": "Jewelry & Accessories",
+    "description": "Pocket watch sold by Ubisoft's own shop in Japan from 21 December 2019 at ¥13,200, designed specially in a collaboration between Ubisoft Japan and the game studio. The antique silver front lid has the Assassin crest over a sunburst inside a ring of words from the Creed, and the back carries the Assassin's Creed title logo; inside is a dark dial with Roman numerals and the crest. It runs on a Japanese quartz movement, with the case and chain made in China. The dial is about 4.5 cm across and the chain about 34 cm long.",
+    "contents": "Pocket watch on a chain",
+    "type": "Watch"
+  },
 ];

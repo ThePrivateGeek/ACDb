@@ -740,6 +740,57 @@ const AC_IMAGES = {
         "images/other/odyssey-promo-pendent_01.webp",
     ],
 
+    // ── Watches ──
+    "Accutime Assassin's Creed Mirage Logo Watch": [
+        "images/other/accutime-mirage-logo-watch.webp",
+        "images/other/accutime-mirage-logo-watch_01.webp",
+        "images/other/accutime-mirage-logo-watch_02.webp",
+        "images/other/accutime-mirage-logo-watch_03.webp",
+    ],
+    "Accutime Assassin's Creed Mirage Gold Logo Watch": [
+        "images/other/accutime-mirage-gold-logo-watch.webp",
+        "images/other/accutime-mirage-gold-logo-watch_01.webp",
+        "images/other/accutime-mirage-gold-logo-watch_02.webp",
+    ],
+    "Accutime Assassin's Creed Mirage Symbol Watch": [
+        "images/other/accutime-mirage-symbol-watch.webp",
+        "images/other/accutime-mirage-symbol-watch_01.webp",
+        "images/other/accutime-mirage-symbol-watch_02.webp",
+        "images/other/accutime-mirage-symbol-watch_03.webp",
+    ],
+    "Accutime Assassin's Creed Origins Emblem Watch": [
+        "images/other/accutime-origins-emblem-watch.webp",
+        "images/other/accutime-origins-emblem-watch_01.webp",
+    ],
+    "Accutime Assassin's Creed Origins Blue Strap Watch": [
+        "images/other/accutime-origins-blue-strap-watch.webp",
+        "images/other/accutime-origins-blue-strap-watch_01.webp",
+    ],
+    "Accutime Assassin's Creed Stainless Steel Watch": ["images/other/accutime-stainless-steel-watch.webp"],
+    "Accutime Assassin's Creed LED Watch": ["images/other/accutime-led-watch.webp"],
+    "SuperGroupies Assassin's Creed Ezio Auditore Model Watch": [
+        "images/other/supergroupies-ezio-watch.webp",
+        "images/other/supergroupies-ezio-watch_01.webp",
+    ],
+    "Elbenwald Assassin's Creed Valhalla Logo Watch": [
+        "images/other/elbenwald-valhalla-watch.webp",
+        "images/other/elbenwald-valhalla-watch_01.webp",
+        "images/other/elbenwald-valhalla-watch_02.webp",
+    ],
+    "Assassin's Creed Unity Arno's Pocket Watch (Amazon Exclusive)": [
+        "images/other/unity-arno-pocket-watch.webp",
+        "images/other/unity-arno-pocket-watch_01.webp",
+        "images/other/unity-arno-pocket-watch_02.webp",
+        "images/other/unity-arno-pocket-watch_03.webp",
+    ],
+    "Accutime Assassin's Creed Logo Black Epoxy Pocket Watch": ["images/other/accutime-logo-pocket-watch.webp"],
+    "Hot Topic Assassin's Creed Pocket Watch": [
+        "images/other/hot-topic-pocket-watch.webp",
+        "images/other/hot-topic-pocket-watch_01.webp",
+        "images/other/hot-topic-pocket-watch_02.webp",
+    ],
+    "Ubisoft Shop Japan Assassin's Creed Original Pocket Watch": ["images/other/ubisoft-shop-japan-pocket-watch.webp"],
+
     // ── Compilations / Other ──
     "Assassin's Creed Heritage Collection": [
         "images/other/heritage-collection.webp",
