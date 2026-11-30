@@ -2193,6 +2193,19 @@ const AC_IMAGES = {
         "images/other/gunnar-enigma-valhalla_01.webp",
         "images/other/gunnar-enigma-valhalla_02.webp",
     ],
+    // ── Bags ──
+    "SuperGroupies Assassin's Creed Ezio Auditore Model Bag": [
+        "images/other/supergroupies-ezio-bag.webp",
+        "images/other/supergroupies-ezio-bag_01.webp",
+        "images/other/supergroupies-ezio-bag_02.webp",
+        "images/other/supergroupies-ezio-bag_03.webp",
+        "images/other/supergroupies-ezio-bag_04.webp",
+        "images/other/supergroupies-ezio-bag_05.webp",
+        "images/other/supergroupies-ezio-bag_06.webp",
+        "images/other/supergroupies-ezio-bag_07.webp",
+        "images/other/supergroupies-ezio-bag_08.webp",
+        "images/other/supergroupies-ezio-bag_09.webp",
+    ],
     // ── Promotional (USB stick, bracelet) ──
     "Assassin's Creed III Axe USB Stick": [
         "images/other/ac-3-promo-usb-stick.webp",

@@ -8199,4 +8199,15 @@ const AC_DATABASE = [
     "contents": "Pocket watch on a chain",
     "type": "Watch"
   },
+  {
+    "id": 732,
+    "name": "SuperGroupies Assassin's Creed Ezio Auditore Model Bag",
+    "game": "Assassin's Creed Revelations",
+    "year": 2021,
+    "category": "Jewelry & Accessories",
+    "description": "Officially licensed one-shoulder sling bag modelled on Ezio Auditore's outfit in Assassin's Creed Revelations, made by the Japanese fashion brand SuperGroupies for its first Assassin's Creed collection, alongside a watch and a coat. It was made to order: orders ran from 10 November to 7 December 2020 at ¥13,800 before tax, and the bags shipped in late April 2021. The navy body has a grey base and side pocket and brown trims, with a strip of fur across the front. The main zip pull shows Ezio's silhouette in a Leap of Faith, and unzipping the bag shows him landing in a haystack; the Hookblade and an Ottoman crest appear on its metal fittings, and the Assassin crest is embossed on the side pocket. Inside is a red lining with a zipped pocket.",
+    "contents": "Sling bag with an adjustable shoulder strap",
+    "type": "Bag",
+    "characters": [1]
+  },
 ];
