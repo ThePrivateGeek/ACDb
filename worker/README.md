@@ -211,6 +211,28 @@ than 100 profiles; with 100 or more and the old Worker it leaves the number out.
    ```
    → ends with `"total":` and the number of profiles.
 
+## Item counts (1 Dec 2026)
+
+What changed: a new public address, `GET /item-stats`, answers how many signed-in collections own each
+catalog item and how many wishlists hold it, counted without names:
+`{ "collectors": 11, "minimum": 3, "items": { "580": { "owned": 8 }, … } }`. A count under 3
+(`ITEM_STATS_MINIMUM`) is never sent; ids above `CATALOG_MAX_ID` are left out. Two read-only queries in
+one batch; each Worker instance keeps the answer for ten minutes and browsers cache it for as long.
+The site shows "Most owned" under the leaderboard and "In 8 collections" in the item window; it doesn't
+show wishlist counts yet. No schema change. This version also carries the 14 Nov change above.
+
+No order: until this is deployed the address answers 404 and the site leaves both out.
+
+1. Deploy `acdb-worker.js` as above, then:
+   ```
+   curl.exe -sI https://api.acdb.workers.dev/leaderboard
+   ```
+   → `acdb-worker: 2026-12-01`
+   ```
+   curl.exe -s https://api.acdb.workers.dev/item-stats
+   ```
+   → starts with `{"collectors":` and lists items with an `owned` count of 3 or more.
+
 ## Cleanup after the move to D1
 
 Done 2026-10-13, one week after the switch:

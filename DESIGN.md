@@ -530,6 +530,33 @@ The leaderboard's first three, on the collection's count line (`.results-row`: "
 - **It is an extra, not the view's content**, so it has no loading, empty or error text: with no collectors, or when the request fails, the line is hidden. It is read once per page load, the first time the collection shows.
 - It stays while the grid is searched or filtered. It is only on the collection, never on a profile or another tab.
 
+### Most owned (leaderboard) and the Collectors line (item modal)
+
+Anonymous counts from the Worker's `/item-stats`, read once per page load by `js/item-stats.js` the first time either needs them. The Worker sends a count only from 3 up, so the page never holds a smaller one.
+
+```html
+<section class="most-owned" id="mostOwned" aria-labelledby="mostOwnedHead">
+  <h3 class="section-head" id="mostOwnedHead"><span>Most owned</span><span class="section-head-count" aria-hidden="true">Collections</span></h3>
+  <ol class="most-owned-list" id="mostOwnedList">
+    <li><button type="button" class="most-owned-item" data-open="580">
+      <span class="most-owned-thumb"><img src="images/thumbs/…" data-full="images/…" alt="" loading="lazy"></span>
+      <span class="most-owned-text">
+        <span class="most-owned-name">Assassin's Creed Black Flag Resynced Collectors Edition</span>
+        <span class="most-owned-meta">Collector's Edition · Resynced</span>
+      </span>
+      <span class="most-owned-count">8<span class="sr-only"> collections</span></span>
+    </button></li>
+    …
+  </ol>
+  <p class="most-owned-note">Counted anonymously from the collections of 11 signed-in collectors. An item is listed once 3 or more of them own it.</p>
+</section>
+```
+- **Most owned** sits under the collectors in `#leaderboardView`: the five items in the most collections, ties to the lower id. Rows are built like the leaderboard cards (`--surface-card`, `--r-md`, gold-deep edge on hover). The whole row is one button that opens the item over the leaderboard (`ACDB.openModalOverView`); the name is gold because it is what you click, the count is `--text` in `--font-data`, not gold (it is a figure, not progress). The head's right slot names the column ("Collections") instead of a count, so the rows carry the bare number and the names keep their width on phones; screen readers get the word from each row instead.
+- Under the list, the note says where the numbers come from and the minimum, in `--fs-xs` `--text-3`.
+- **The Collectors line** is the last row of the item modal's facts: `<span class="modal-collectors-row" hidden><span class="modal-meta-label">Collectors</span><span class="modal-meta-value">In 8 collections</span></span>`. Plain text, nothing to click.
+- **Both are extras**, like the top collectors line: no loading, empty or error text. They are hidden until the counts arrive, and stay hidden when the request fails, the Worker doesn't have the address yet, or an item is under the minimum.
+- **Wishlist counts** come in the same answer (`wished`) but aren't shown. When they are, "Most wished for" is a second list beside Most owned (two columns above 768 px, stacked below) with "Wishlists" in its head, and the line reads "In 8 collections and on 3 wishlists": "and" rather than a "·", which was left hanging at the end of a line on phones.
+
 ### Icons
 
 - Icons are inline SVG, `viewBox="0 0 24 24"`, `fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"`. They take their colour from the text.
@@ -567,6 +594,7 @@ The leaderboard's first three, on the collection's count line (`.results-row`: "
   - The Games and Characters tabs keep their plain search boxes.
 - **Sign-in is optional everywhere.** Every feature must work signed out, from this browser's own copy of the collection. Signed-in-only extras say so with a `.link` to sign in, never a wall.
 - **Anything public** (profiles, the leaderboard, the collection's top collectors) shows the display name and counts only.
+- **Numbers about everyone's collections** (Most owned, the Collectors line) are totals with no names, and a total under 3 never leaves the Worker: with a few dozen collectors, "on 1 wishlist" could point at someone. The minimum is applied where the data is, never only in the page.
 - **How many collectors:** the number of public profiles is said in words where it invites ("All 10 collectors →" on the collection, "10 collectors so far." above the leaderboard), never as a number on a header tab: there it reads as a notification, and on phones the Leaderboard tab is off the edge of the row.
 
 ## 8. Building a new view
@@ -782,4 +810,9 @@ Owner decisions this book rests on, so they aren't reopened:
   - The start was first one faint ring; the owner liked the rings and asked for a clearer start, so the page now blinks dark, a second ring follows and the lit cards flare.
 - **27 Nov 2026, one empty state:** a search or filter that finds nothing looks the same on every tab: the collection's emblem, Creed line and "Clear search and filters", with the list's own noun. Games and Characters had a plain grey "No games match your search." of their own (the 23 Oct Games tab followed this book's old rule that only the collection used the Creed line); the owner spotted the difference. The rule is now the other way round, and the markup comes from one helper (`ACDB.noResultsHTML`) so a new list can't drift. The collection's button became `btn-secondary` as this book always said (its markup had `btn-quiet`).
 - **26 Nov 2026, casts of novels and comics:** a novel or comic lists the lead and every named character with a real part in its story who is on the Characters tab, not the lead alone, so a character's page shows the stories they are in. Because that makes some lists long, the item window shows the first six of a list longer than eight, with "Show all N"; each item's list is therefore in order of importance to that item, the lead first. Six, not ten: ten names are already five or six lines on a phone, above the description.
+- **1 Dec 2026, Most owned:** the leaderboard lists the five items in the most signed-in collections, and the item window says "In 8 collections".
+  - Counted from every signed-in collection, published or not, as anonymous totals, shown only from 3 collectors up; the privacy page says so. Signed-out collections stay in their browsers and are never counted.
+  - "Most wished for" waits: on 1 Dec 2026 only 2 of the 14 signed-in collectors used the wishlist, so no item reached 3 and the list would have opened empty. The Worker already counts wishlists, so showing them later is a site change only.
+  - "Least owned" was dropped: with about 700 of 730 items in nobody's collection, it would be a list of ties at zero. It may come back once there are many more collectors.
+  - On the leaderboard, under the collectors, rather than on the collection: it is about everyone, like the board. The counts are not live: the Worker and the browser each keep them for ten minutes.
 - **11 Nov 2026, DLC cards:** a game's page shows its DLCs as cover cards rather than rows with a 36 px cover, which made the art hard to see. Elsewhere the DLC rows keep their shape with bigger covers: 64 px in the Games tab's story order (smaller than the game cards' 88 px) and 48 px in Complete Lore (a book cover's width; the gold stripe, kind line and missing number still keep them from passing for books). A DLC without a cover of its own (32 of 72 at the time) shows its game's art, blurred and darkened, under the controller icon, so a page like Shadows' isn't a wall of empty boxes.

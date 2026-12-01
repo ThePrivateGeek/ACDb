@@ -1,6 +1,6 @@
 // ACDb - Cloudflare Worker API
-// Public profiles and the leaderboard, Google sign-in, and collection sync
-// (items and played games)
+// Public profiles and the leaderboard, Google sign-in, collection sync
+// (items and played games), and anonymous item counts
 //
 // Bindings (dashboard → Worker → Settings → Bindings):
 //   DB    D1 database "acdb" (schema: worker/migrations/, applied in order)
@@ -14,7 +14,7 @@
 
 // Sent on every response as the ACDb-Worker header, so the live version can
 // be checked with curl. Change it with every deploy.
-const WORKER_VERSION = '2026-11-14';
+const WORKER_VERSION = '2026-12-01';
 
 const SITE_URL = 'https://acdb.theprivategeek.com';
 const ALLOWED_ORIGINS = [
@@ -425,6 +425,52 @@ async function handleLeaderboard(request, env) {
     leaderboardCache = { at: now, ...(await d1Profiles.leaderboard(env)) };
   }
   return json(request, { profiles: leaderboardCache.profiles, total: leaderboardCache.total }, 200, { 'Cache-Control': 'public, max-age=60' });
+}
+
+// ---- Item counts ----
+// How many signed-in collections own each catalog item and how many
+// wishlists hold it, counted without names. A count below ITEM_STATS_MINIMUM
+// never leaves the Worker, so a small number can't point at anyone. Each
+// Worker instance keeps the answer for ten minutes and browsers for as long:
+// the counts move slowly, so nothing refreshes them early.
+const ITEM_STATS_MINIMUM = 3;
+const ITEM_STATS_TTL = 10 * 60 * 1000;
+let itemStatsCache = null;   // { at, stats }
+
+async function readItemStats(env) {
+  // The totals are named *_count: in SQLite a bare `owned` in HAVING would
+  // be the table's own column, not the sum.
+  const [perItem, collectors] = await env.DB.batch([
+    env.DB.prepare(
+      `SELECT item_id,
+              SUM(owned) AS owned_count,
+              SUM(CASE WHEN json_extract(data, '$.wishlist') = 1 THEN 1 ELSE 0 END) AS wished_count
+       FROM items
+       WHERE item_id <= ?2
+       GROUP BY item_id
+       HAVING owned_count >= ?1 OR wished_count >= ?1`
+    ).bind(ITEM_STATS_MINIMUM, CATALOG_MAX_ID),
+    env.DB.prepare('SELECT COUNT(DISTINCT sub) AS n FROM items WHERE owned = 1 AND item_id <= ?').bind(CATALOG_MAX_ID)
+  ]);
+  // An item can pass on one count and not the other: only the one that
+  // passed is sent.
+  const items = {};
+  for (const row of perItem.results) {
+    const counts = {};
+    if (row.owned_count >= ITEM_STATS_MINIMUM) counts.owned = row.owned_count;
+    if (row.wished_count >= ITEM_STATS_MINIMUM) counts.wished = row.wished_count;
+    items[row.item_id] = counts;
+  }
+  return { collectors: collectors.results[0].n, minimum: ITEM_STATS_MINIMUM, items };
+}
+
+// GET /item-stats - { collectors, minimum, items: { "<id>": { owned?, wished? } } }
+async function handleItemStats(request, env) {
+  const now = Date.now();
+  if (!itemStatsCache || now - itemStatsCache.at >= ITEM_STATS_TTL) {
+    itemStatsCache = { at: now, stats: await readItemStats(env) };
+  }
+  return json(request, itemStatsCache.stats, 200, { 'Cache-Control': 'public, max-age=600' });
 }
 
 // GET /check-name/:name - Check if a display name is available
@@ -854,6 +900,7 @@ export default {
       if (path === '/update' && method === 'PUT') return await handleUpdate(request, env, ip);
       if (path.startsWith('/profile/') && method === 'GET') return await handleGetProfile(request, env, path, ip);
       if (path === '/leaderboard' && method === 'GET') return await handleLeaderboard(request, env);
+      if (path === '/item-stats' && method === 'GET') return await handleItemStats(request, env);
       if (path.startsWith('/check-name/') && method === 'GET') return await handleCheckName(request, env, path, ip);
       if (path === '/profile' && method === 'DELETE') return await handleDeleteProfile(request, env);
       if (path === '/profile/claim' && method === 'POST') return await handleClaimProfile(request, env);

@@ -479,6 +479,8 @@
         const leaderboardView = document.getElementById('leaderboardView');
         leaderboardView.style.display = '';
         document.getElementById('leaderboardBody').innerHTML = '<li class="leaderboard-loading">Loading leaderboard...</li>';
+        // Under the collectors, apart from them (js/item-stats.js)
+        A.renderMostOwned();
 
         // The line above the list opens with how many collectors there are,
         // once the list has loaded ("10 collectors so far.")

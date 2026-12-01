@@ -1,6 +1,6 @@
 // Tests for the Cloudflare Worker (worker/acdb-worker.js): request checks,
-// the leaderboard rules, rate limits, and that sync, sign-in and profiles
-// still work.
+// the leaderboard rules, rate limits, the item counts, and that sync,
+// sign-in and profiles still work.
 //
 //   node tools/test-worker.mjs [path/to/worker.js]
 //
@@ -105,7 +105,7 @@ const change = (id, data, updatedAt = Date.now()) => ({ id, data: { owned: true,
 // ---------------------------------------------------------------- headers
 {
     const w = await freshWorker(); const env = { DB: makeD1() };
-    for (const [label, r] of [['GET leaderboard', req('/leaderboard')], ['OPTIONS', req('/share', { method: 'OPTIONS' })], ['404', req('/nope')]]) {
+    for (const [label, r] of [['GET leaderboard', req('/leaderboard')], ['GET item-stats', req('/item-stats')], ['OPTIONS', req('/share', { method: 'OPTIONS' })], ['404', req('/nope')]]) {
         const res = await call(w, env, r);
         check(`version header on ${label}`, /^\d{4}-\d{2}-\d{2}/.test(res.headers.get('ACDb-Worker') || ''), res.headers.get('ACDb-Worker'));
     }
@@ -389,6 +389,51 @@ const change = (id, data, updatedAt = Date.now()) => ({ id, data: { owned: true,
 
     r = await call(w, env, req('/account', { method: 'DELETE', headers: auth }));
     check('account delete removes the game rows', r.status === 200 && count(env, "SELECT COUNT(*) n FROM game_progress WHERE sub = 'sub-g'") === 0);
+}
+
+// ---------------------------------------------------------------- item counts
+{
+    const env = { DB: makeD1() };
+    const w = await freshWorker();
+    let r = await call(w, env, req('/item-stats'));
+    check('item counts with no collections are empty', r.status === 200 && r.data.collectors === 0 && r.data.minimum === 3 && Object.keys(r.data.items).length === 0, JSON.stringify(r.data));
+
+    const push = (sub, changes) => call(w, env, req('/collection', { method: 'PUT', body: { changes }, headers: { Authorization: 'Bearer tok-' + sub } }));
+    const wish = id => change(id, { owned: false, wishlist: true });
+    for (const sub of ['a', 'b', 'c', 'd', 'e']) addSession(env, 'sub-' + sub, 'tok-' + sub);
+    // Item 1: owned by three. Item 2: by two. Item 4: on three wishlists only.
+    // Item 5: owned by four, on one wishlist. Item 6: three rows, all unticked.
+    // Item 900: owned by three, but above the catalog ceiling.
+    await push('a', [change(1), change(2), wish(4), change(5), change(6, { owned: false }), change(900)]);
+    await push('b', [change(1), change(2), wish(4), change(5), change(6, { owned: false }), change(900)]);
+    await push('c', [change(1), wish(4), change(5), change(6, { owned: false }), change(900)]);
+    await push('d', [change(5)]);
+    await push('e', [wish(5)]);
+
+    const w2 = await freshWorker();
+    r = await call(w2, env, req('/item-stats'));
+    const items = r.data.items || {};
+    check('an item owned by three collectors is counted', items['1'] && items['1'].owned === 3 && !('wished' in items['1']), JSON.stringify(items['1']));
+    check('an item owned by two is left out', !('2' in items), JSON.stringify(items['2']));
+    check('wishlists are counted on their own', items['4'] && items['4'].wished === 3 && !('owned' in items['4']), JSON.stringify(items['4']));
+    check('a count under the minimum is not sent beside one over it', items['5'] && items['5'].owned === 4 && !('wished' in items['5']), JSON.stringify(items['5']));
+    check('unticked rows count for nothing', !('6' in items));
+    check('ids above the catalog ceiling are left out', !('900' in items));
+    check('collectors counts accounts that own a catalog item', r.data.collectors === 4, r.data.collectors);
+    check('item counts keep a ten-minute browser cache', r.headers.get('Cache-Control') === 'public, max-age=600', r.headers.get('Cache-Control'));
+    check('item counts name nobody', !/sub-|tok-|@x\.test/.test(JSON.stringify(r.data)));
+
+    await push('d', [change(2)]);
+    const s = env.DB.stats.statements;
+    r = await call(w2, env, req('/item-stats'));
+    check('a second ask within ten minutes does not query D1', env.DB.stats.statements === s && !('2' in r.data.items));
+    clockOffset += 10 * 60 * 1000;
+    r = await call(w2, env, req('/item-stats'));
+    // Two statements in one batch: the per-item counts and the collectors
+    check('after ten minutes the counts are read again', env.DB.stats.statements === s + 2 && r.data.items['2'] && r.data.items['2'].owned === 3, JSON.stringify(r.data.items['2']));
+    clockOffset = 0;
+    r = await call(w2, env, req('/item-stats', { method: 'POST', body: {} }));
+    check('POST /item-stats is 404', r.status === 404);
 }
 
 // ---------------------------------------------------------------- sign-in

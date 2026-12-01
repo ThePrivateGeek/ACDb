@@ -56,6 +56,7 @@
     <link rel="preload" as="script" href="js/games-view.js">
     <link rel="preload" as="script" href="js/family-tree.js">
     <link rel="preload" as="script" href="js/characters-view.js">
+    <link rel="preload" as="script" href="js/item-stats.js">
     <link rel="preload" as="script" href="js/app.js">
 
     <!-- Structured data for search results (data, not a script, so the CSP doesn't apply) -->
@@ -423,6 +424,10 @@
                             <span class="modal-meta-label" id="modalCharactersLabel">Characters</span>
                             <span class="modal-meta-value" id="modalCharacters"></span>
                         </span>
+                        <span class="modal-collectors-row" id="modalCollectorsRow" hidden>
+                            <span class="modal-meta-label">Collectors</span>
+                            <span class="modal-meta-value" id="modalCollectors"></span>
+                        </span>
                     </div>
                     <p class="modal-description" id="modalDescription"></p>
                     <div class="modal-contents-section">
@@ -692,6 +697,12 @@
         </div>
         <p class="leaderboard-cta" id="leaderboardCta"></p>
         <ol class="leaderboard-list" id="leaderboardBody" aria-label="Collectors by items owned"></ol>
+        <!-- Most owned items (js/item-stats.js); hidden until the counts arrive -->
+        <section class="most-owned" id="mostOwned" aria-labelledby="mostOwnedHead" hidden>
+            <h3 class="section-head" id="mostOwnedHead"><span>Most owned</span><span class="section-head-count" aria-hidden="true">Collections</span></h3>
+            <ol class="most-owned-list" id="mostOwnedList"></ol>
+            <p class="most-owned-note" id="mostOwnedNote"></p>
+        </section>
     </div>
 
     <!-- Reading Order View (rendered by js/reading.js) -->
@@ -766,6 +777,7 @@
     <script src="js/games-view.js"></script>
     <script src="js/family-tree.js"></script>
     <script src="js/characters-view.js"></script>
+    <script src="js/item-stats.js"></script>
     <script src="js/app.js"></script>
     <!-- Cloudflare Web Analytics -->
     <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4bdfedeff50c4784a6bde51fd26c2c99"}'></script>

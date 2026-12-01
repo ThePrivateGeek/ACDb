@@ -4510,6 +4510,11 @@ a.reading-title {
     content: ',';
 }
 
+/* Item modal: "Collectors  In 8 collections" (js/item-stats.js) */
+.modal-collectors-row {
+    display: contents;
+}
+
 /* A character page's Family row: "Arbaaz Mir (father), Pyara Kaur
    (mother)"; each relative is one item of the wrapping .modal-meta-value */
 .character-relative:not(:last-child)::after {
@@ -5135,6 +5140,103 @@ a.ftree-node:hover .ftree-name {
     .page-title {
         font-size: var(--fs-xl);
     }
+}
+
+/* ---- Most owned (Leaderboard) ----
+   The items in the most signed-in collections, under the collectors
+   (js/item-stats.js). Rows are built like the leaderboard cards: the whole
+   row is one button that opens the item, the name in gold, the count in
+   JetBrains Mono on the right under the head's "Collections". */
+.most-owned {
+    margin-top: var(--s6);
+}
+
+.most-owned .section-head {
+    margin-bottom: var(--s3);
+}
+
+.most-owned-list {
+    display: grid;
+    gap: var(--s2);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.most-owned-item {
+    display: grid;
+    grid-template-columns: 40px minmax(0, 1fr) auto;
+    align-items: center;
+    gap: var(--s3);
+    width: 100%;
+    padding: var(--s2) var(--s4) var(--s2) var(--s3);
+    background: var(--surface-card);
+    border: 1px solid var(--line);
+    border-radius: var(--r-md);
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.most-owned-item:hover {
+    border-color: var(--gold-deep);
+    background: var(--surface-card-hover);
+}
+
+/* A small copy of the item's box shot, 3:4 */
+.most-owned-thumb {
+    width: 40px;
+    aspect-ratio: 3 / 4;
+    overflow: hidden;
+    border-radius: var(--r-sm);
+    background: var(--gold-tint-2);
+}
+
+.most-owned-thumb img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.most-owned-text {
+    display: grid;
+    gap: 2px;
+    min-width: 0;
+}
+
+.most-owned-name {
+    display: -webkit-box;
+    overflow: hidden;
+    color: var(--gold);
+    font-weight: 600;
+    line-height: 1.3;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+
+.most-owned-meta {
+    overflow: hidden;
+    color: var(--text-3);
+    font-size: var(--fs-xs);
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.most-owned-count {
+    color: var(--text);
+    font-family: var(--font-data);
+    font-size: var(--fs-base);
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+}
+
+.most-owned-note {
+    margin: var(--s3) 0 0;
+    color: var(--text-3);
+    font-size: var(--fs-xs);
 }
 
 /* ---- Back to Top ---- */

@@ -19,6 +19,7 @@ A fan-made collection tracker for official Assassin's Creed collectibles. Browse
 - **Cloud sync (optional)** — sign in with Google to keep your collection in your account and see it on every device you use. Changes sync within seconds, work offline and catch up later, and signing out clears the browser you used
 - **Publish your collection** — get a public profile page (unique URL and display name) and a spot on the leaderboard. When you're signed in, your profile updates automatically
 - **Collector's Leaderboard** — see how your collection stacks up against the top 100 collectors, ranked by items owned, and open anyone's public profile to browse what they own. Each collector is a card with their rank, item count, completion and a progress bar, in one centred column. The top three are named above the collection grid, with a link to all of them, and the leaderboard says how many collectors have joined
+- **Most owned** — under the collectors on the leaderboard, the five items in the most signed-in collections, and in each item's window "In 8 collections". Anonymous totals: no names, and a count only shows once at least 3 collectors own the item
 - **Cascading filters** — multi-select by game, category, type, series and character. Filters cascade: selecting a game narrows categories, selecting a category narrows types, selecting a type narrows series, and the Characters list only offers the characters shown by the items above it (pick Valhalla and it lists Valhalla's). Its search ignores accents and knows other names ("connor" finds Ratonhnhaké:ton), and picking two characters shows the items with either. A character's page has a "Show in the collection" link that opens the grid filtered to them. Filters persist across page reloads, and any filter you've set is outlined in gold so you can see at a glance what's narrowing the list
 - **Series browsing** — comics, graphic novels, manga, novel lines, and the Hachette partwork carry a `series` field (e.g. *Assassin's Creed: Assassins*) that groups single issues with the trade paperbacks that collect them, and can span types (the *Last Descendants* novels and the *Locus* comic share one series). The Series dropdown only appears when the current selection contains series items, and the series line in an item's card is a one-click filter to the whole run
 - **Read online** — comics, graphic novels, and manga with a free scan in the [Internet Archive's Assassin's Creed anthology](https://archive.org/details/assassins-creed-graphic-novels-and-comics-anthology) show a "Read on Internet Archive" button in their item card. The entry's optional `read` field holds the book's path inside that collection, unencoded as the archive names it (e.g. `07. AC Templars/AC Templars 2016 (3)`), and `readUrl` in `js/utils.js` builds the link; a full `https://` URL is used as-is for books hosted elsewhere. An optional `readLang` (e.g. `"fr"`) marks a scan in a different language and adds a tag such as "(Fr)" to the button. collected editions only get one when the archive holds a scan of the collection itself, not just its single issues
@@ -122,7 +123,7 @@ Sharing is entirely optional. Your local collection works independently — shar
 
 - HTML / CSS / JavaScript (vanilla, no frameworks)
 - LocalStorage for collection persistence
-- Cloudflare Workers + D1 for accounts, sync, sharing and the leaderboard (deployed by hand; see `worker/README.md`)
+- Cloudflare Workers + D1 for accounts, sync, sharing, the leaderboard and the item counts (deployed by hand; see `worker/README.md`)
 - Google sign-in (OAuth 2.0 with PKCE)
 - Hosted on GitHub Pages with custom domain
 - Cloudflare Web Analytics (no cookies)
@@ -161,6 +162,7 @@ js/
   games-view.js  — Games tab: release grid, story timeline, game pages
   family-tree.js — a character's family tree: reads the family links, lays them out, draws them
   characters-view.js — Characters tab: A–Z and story order, character pages
+  item-stats.js  — anonymous item counts: Most owned on the leaderboard, the item modal's Collectors line
   app.js         — filters, rendering, routing, events, init
 css/
   style.css      — design tokens and shared components first, then per-view styles

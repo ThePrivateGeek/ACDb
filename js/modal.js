@@ -156,6 +156,8 @@
         setModalLink(dom.modalSeries, isOverView && item.series ? A.seriesHashFor(item.series) : null);
 
         A.fillModalReadingOrder(item, isReadOnlyOpen);
+        // "In 8 collections" (js/item-stats.js), once the counts arrive
+        A.fillModalCollectors(item);
     }
 
     function populateGallery(item) {
