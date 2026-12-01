@@ -119,7 +119,7 @@
         ids.forEach(id => add(id, byId.get(id)));
         let stand = 0;
         const standIn = () => add('gap' + (++stand));   // someone with no page on ACDb
-        const forebears = [], cousins = [];
+        const forebears = [], cousins = [], adoptions = [];
         let far = [];
         ids.forEach(id => {
             const p = P.get(id);
@@ -132,6 +132,24 @@
                 else if (f.relation === COUSIN && id < f.id) cousins.push([id, f.id]);
                 else if (f.relation === ANCESTOR) far.push({ from: f.id, to: id });
             });
+        });
+
+        // A child whose birth parents are here as well as the parent who
+        // adopted them (Eivor: Varin and Rosta, and Styrbjorn) hangs from
+        // the birth parents. The adoptive family is a group of its own,
+        // joined to the child by a dotted line, and the foster brothers and
+        // sisters are joined through it, not by a bar
+        P.forEach(p => {
+            if (!p.parents.some(par => par.kind === 'blood')) return;
+            p.parents.filter(par => par.kind === 'adopted').forEach(par => {
+                adoptions.push({ from: par.id, to: p.id });
+                P.forEach(o => {
+                    if (o === p || !o.parents.some(op => op.id === par.id)) return;
+                    o.siblings = o.siblings.filter(id => id !== p.id);
+                    p.siblings = p.siblings.filter(id => id !== o.id);
+                });
+            });
+            p.parents = p.parents.filter(par => par.kind === 'blood');
         });
 
         // A grandparent with nobody between (Jacob Frye and Lydia): a
@@ -150,11 +168,16 @@
         });
 
         // Cousins (Aquilus and Accipiter): each gets a stand-in parent,
-        // and the two stand-ins are brother and sister
+        // and the two stand-ins are brother and sister. A cousin whose
+        // parents are here: the one who is the other cousin's aunt or uncle
+        // (Rosta, Bárid's aunt, for Eivor)
+        const PARENTS_SIBLING = new Set(['nephew', 'niece']);
         cousins.forEach(pair => {
-            const [a, b] = pair.map(id => {
+            const [a, b] = pair.map((id, i) => {
                 const p = P.get(id);
-                if (p.parents.length) return P.get(p.parents[0].id);
+                const other = pair[1 - i];
+                const kin = p.parents.find(par => ((byId.get(par.id) || {}).family || []).some(f => f.id === other && PARENTS_SIBLING.has(f.relation)));
+                if (p.parents.length) return P.get((kin || p.parents[0]).id);
                 const parent = standIn();
                 p.parents.push({ id: parent.id, kind: 'blood' });
                 return parent;
@@ -211,6 +234,10 @@
             nets.push({ kind: 'near', sources: t.parents.map(par => par.id), targets: [to] });
             t.parents = [];
         });
+        // An adoptive parent's dotted line to a child in another group
+        // (Styrbjorn's to Eivor): the two groups stand side by side, a
+        // generation level, so it plays no part in which row a group is in
+        adoptions.forEach(a => nets.push({ kind: 'adopted', sources: [a.from], targets: [a.to] }));
 
         // Groups of close family (the long lines run between them)
         const blockOf = new Map();
@@ -250,10 +277,12 @@
         nets = nets.map(n => ({ kind: n.kind, sources: n.sources.filter(kept), targets: n.targets.filter(kept) }))
             .filter(n => n.sources.length && n.targets.length);
 
-        // Rows of groups: a group sits one row above the highest group it leads to
+        // Rows of groups: a group sits one row above the highest group it
+        // leads to (by blood: an adoptive family stands level with the child's)
+        const lower = block => nets.filter(n => n.kind !== 'adopted' && n.sources.some(id => blockOf.get(id) === block)).flatMap(n => n.targets.map(id => blockOf.get(id)));
         const depthOf = block => {
             if (block.depth === undefined) {
-                const under = below(block).filter(b => keep.has(b));
+                const under = lower(block).filter(b => keep.has(b));
                 block.depth = under.length ? 1 + Math.max(...under.map(depthOf)) : 0;
             }
             return block.depth;
@@ -454,7 +483,11 @@
         return { nodes, links, left: [rowLeft, ...left], right: [rowRight, ...right], primaryX: x0 + members.indexOf(unit.primary) * (S.W + S.G) + S.W / 2 };
     }
 
-    function layoutBlock(block, S) {
+    // A group that adopted a child of the group to its right is drawn
+    // mirrored, so its own children stand on that side and a husband or
+    // wife on the outside (Styrbjorn over Randvi and Sigurd, Sigurd nearest
+    // Eivor)
+    function layoutBlock(block, S, mirror) {
         const nodes = [];
         const links = [];
         let x = 0;
@@ -465,7 +498,12 @@
             links.push(...lay.links);
             x += max - min + S.G;
         });
-        return { block, nodes, links, width: x - S.G, x: 0, y: 0 };
+        const width = x - S.G;
+        if (mirror) {
+            nodes.forEach(node => { node.x = width - node.x - S.W; });
+            links.forEach(l => { if (l.type === 'couple') l.ids.reverse(); });
+        }
+        return { block, nodes, links, width, x: 0, y: 0 };
     }
 
     // ---- Across, between groups: the top row in time order, each lower
@@ -480,13 +518,18 @@
         const bands = Math.max(...lays.map(lay => lay.block.band)) + 1;
         for (let band = 0; band < bands; band++) {
             const row = lays.filter(lay => lay.block.band === band).sort((a, b) => a.block.year - b.block.year);
+            // An adoptive family's group stands just left of the child's
+            const adopters = model.nets.filter(n => n.kind === 'adopted').map(n => ({ from: find.get(n.sources[0]).lay, to: find.get(n.targets[0]).lay }))
+                .filter(a => a.from !== a.to && row.includes(a.from) && row.includes(a.to));
+            adopters.forEach(a => { row.splice(row.indexOf(a.from), 1); row.splice(row.indexOf(a.to), 0, a.from); });
             row.forEach(lay => {
-                const into = model.nets.filter(n => n.targets.some(id => find.get(id).lay === lay));
+                const into = model.nets.filter(n => n.kind !== 'adopted' && n.targets.some(id => find.get(id).lay === lay));
                 const pick = into.some(n => n.kind === 'far') ? into.filter(n => n.kind === 'far') : into;
                 const from = pick.flatMap(n => n.sources);
                 const to = pick.flatMap(n => n.targets.filter(id => find.get(id).lay === lay));
                 lay.want = from.length ? mean(from.map(cx)) - mean(to.map(pick[0].kind === 'far' ? arrive : localX)) : null;
             });
+            adopters.forEach(a => { if (a.from.want === null && a.to.want !== null) a.from.want = a.to.want - a.from.width - S.BG; });
             // Each group as near its wish as its neighbours allow
             const clusters = [];
             row.filter(lay => lay.want !== null).sort((a, b) => a.want - b.want).forEach(lay => {
@@ -513,7 +556,8 @@
         // sisters beside them), on the side away from the husband or wife,
         // whose side the children's line comes down
         const routes = new Map();
-        model.nets.filter(n => n.kind === 'far').forEach(n => n.sources.forEach(id => {
+        const crossing = n => n.kind === 'far' || (n.kind === 'adopted' && find.get(n.sources[0]).lay.block.band !== find.get(n.targets[0]).lay.block.band);
+        model.nets.filter(crossing).forEach(n => n.sources.forEach(id => {
             const { lay, node } = find.get(id);
             if (!lay.nodes.some(o => o.d > node.d && Math.abs(o.x - node.x) < S.W)) { routes.set(id, 'down'); return; }
             const mates = lay.nodes.filter(o => o.d === node.d && o !== node);
@@ -536,9 +580,10 @@
     // Pick the layout: side by side if it fits, else stacked; the biggest
     // node size that fits
     function plan(model, available) {
-        const rails = model.nets.filter(n => n.kind === 'far').length;
+        const rails = model.nets.filter(n => n.kind !== 'near').length;
+        const adoptive = block => model.nets.some(n => n.kind === 'adopted' && block.ids.includes(n.sources[0]) && !block.ids.includes(n.targets[0]));
         const tries = SIZES.map(S => {
-            const lays = model.blocks.map(block => layoutBlock(block, S));
+            const lays = model.blocks.map(block => layoutBlock(block, S, adoptive(block)));
             const across = placeAcross(lays, model, S);
             return { S, lays, side: across.width, routes: across.routes, stacked: Math.max(...lays.map(lay => lay.width)) + (rails ? rails * RAIL + RAIL : 0) };
         });
@@ -559,9 +604,12 @@
         const line = (d, cls) => lines.push({ d, cls: cls || '' });
         const farNets = model.nets.filter(n => n.kind === 'far');
         const nearNets = model.nets.filter(n => n.kind === 'near');
+        const adoptedNets = model.nets.filter(n => n.kind === 'adopted');
         const laneY = new Map();   // side by side: the level each set of long lines turns at
         const layOf = new Map();
-        lays.forEach(lay => lay.nodes.forEach(node => layOf.set(node.person.id, lay)));
+        const nodeAt = new Map();
+        lays.forEach(lay => lay.nodes.forEach(node => { layOf.set(node.person.id, lay); nodeAt.set(node.person.id, node); }));
+        const nodeOf = id => nodeAt.get(id);
 
         // Where a parent's line starts: between a couple, or under one person
         const startOf = ids => {
@@ -591,10 +639,19 @@
                 // the last generation up, the rows of descendants from
                 // their first generation down
                 const row = lays.filter(b => b.block.band === band);
-                const rows = Math.max(...row.map(b => b.rows));
+                const deepestRows = Math.max(...row.map(b => b.rows));
+                row.forEach(b => { b.rowStart = band ? 0 : deepestRows - b.rows; });
+                // An adoptive parent's row is the one over the child's
+                adoptedNets.forEach(n => {
+                    const from = layOf.get(n.sources[0]), to = layOf.get(n.targets[0]);
+                    if (from === to || !row.includes(from) || !row.includes(to)) return;
+                    from.rowStart = to.rowStart + nodeOf(n.targets[0]).d - 1 - nodeOf(n.sources[0]).d;
+                });
+                const lift = Math.min(...row.map(b => b.rowStart));
+                row.forEach(b => { b.rowStart -= lift; });
+                const rows = Math.max(...row.map(b => b.rowStart + b.rows));
                 const shared = new Array(rows).fill(0);
                 row.forEach(b => {
-                    b.rowStart = band ? 0 : rows - b.rows;
                     b.rowHeight.forEach((h, d) => { shared[b.rowStart + d] = Math.max(shared[b.rowStart + d], h); });
                 });
                 const sharedY = [];
@@ -610,7 +667,7 @@
                 y += tallest;
                 // Under the row, a level of its own for each set of long
                 // lines arriving at the next row
-                const arriving = [...farNets, ...nearNets].filter(n => n.targets.some(id => layOf.get(id).block.band === band + 1));
+                const arriving = [...farNets, ...nearNets, ...adoptedNets].filter(n => n.targets.some(id => layOf.get(id).block.band === band + 1));
                 arriving.forEach((n, i) => laneY.set(n, y + 24 + i * 14));
                 if (arriving.length) y += 24 + (arriving.length - 1) * 14 + 36;
             }
@@ -619,13 +676,16 @@
         } else {
             // Stacked: in time order, a descendant's own parents straight above them
             const order = [...lays].sort((a, b) => a.block.band - b.block.band || a.x - b.x);
-            nearNets.forEach(n => {
+            // (and an adoptive family above the child's)
+            [...nearNets, ...adoptedNets].forEach(n => {
                 const parents = layOf.get(n.sources[0]);
+                if (parents === layOf.get(n.targets[0])) return;
                 order.splice(order.indexOf(parents), 1);
                 order.splice(order.indexOf(layOf.get(n.targets[0])), 0, parents);
             });
             const inner = Math.max(...lays.map(b => b.width));
-            const rail = farNets.length ? farNets.length * RAIL + RAIL : 0;
+            const railNets = farNets.length + adoptedNets.length;
+            const rail = railNets ? railNets * RAIL + RAIL : 0;
             let y = 0;
             order.forEach((b, i) => {
                 const descendant = model.nets.some(n => n.targets.some(id => layOf.get(id) === b));
@@ -675,9 +735,19 @@
 
         // The long lines. A descendant who also has parents here takes the
         // long line a little left of centre, the parents' line at the centre
-        const arriveX = id => at.get(id).cx - (nearNets.some(n => n.targets.includes(id)) ? ARRIVE : 0);
-        farNets.forEach((n, k) => {
-            if (mode === 'side') {
+        const arriveX = id => at.get(id).cx - (nearNets.some(n => n.targets.includes(id)) || at.get(id).person.parents.length ? ARRIVE : 0);
+        [...farNets, ...adoptedNets].forEach((n, k) => {
+            const cls = n.kind === 'adopted' ? 'is-adopted' : 'is-far';
+            const level = n.kind === 'adopted' && layOf.get(n.sources[0]).block.band === layOf.get(n.targets[0]).block.band;
+            if (mode === 'side' && level) {
+                // Side by side, a generation level: from under the adoptive
+                // parent, along between the rows, down to the child, arriving
+                // beside their parents' line
+                const s = at.get(n.sources[0]), t = at.get(n.targets[0]);
+                const busY = s.rowBottom + ROW_GAP / 2;
+                const tx = t.person.parents.length ? t.cx + (s.cx < t.cx ? -ARRIVE : ARRIVE) : t.cx;
+                line(`M${s.cx},${s.y + s.h + 3}V${busY}H${tx}V${t.y - 3}`, cls);
+            } else if (mode === 'side') {
                 const turnY = laneY.get(n);
                 const xs = [];
                 n.sources.forEach(id => {
@@ -687,21 +757,21 @@
                     const shift = (mine.indexOf(n) - (mine.length - 1) / 2) * 8;
                     if (route === 'down') {
                         xs.push(s.cx + shift);
-                        line(`M${s.cx + shift},${s.y + s.h + 3}V${turnY}`, 'is-far');
+                        line(`M${s.cx + shift},${s.y + s.h + 3}V${turnY}`, cls);
                     } else {
                         const way = route.endsWith('left') ? -1 : 1;
                         const laneX = way < 0 ? b.x - LANE : b.x + b.width + LANE;
                         xs.push(laneX);
                         line(route.startsWith('under')
                             ? `M${s.cx + way * ARRIVE},${s.y + s.h + 3}V${s.rowBottom + UNDER}H${laneX}V${turnY}`
-                            : `M${s.cx + way * (S.PW / 2 + 3)},${s.y + PH / 2 + shift}H${laneX}V${turnY}`, 'is-far');
+                            : `M${s.cx + way * (S.PW / 2 + 3)},${s.y + PH / 2 + shift}H${laneX}V${turnY}`, cls);
                     }
                 });
                 n.targets.forEach(id => {
                     xs.push(arriveX(id));
-                    line(`M${arriveX(id)},${turnY}V${at.get(id).y - 3}`, 'is-far');
+                    line(`M${arriveX(id)},${turnY}V${at.get(id).y - 3}`, cls);
                 });
-                line(`M${Math.min(...xs)},${turnY}H${Math.max(...xs)}`, 'is-far');
+                line(`M${Math.min(...xs)},${turnY}H${Math.max(...xs)}`, cls);
             } else {
                 // Stacked: each set of lines has a rail of its own down the left edge
                 const railX = 4 + k * RAIL;
@@ -712,22 +782,22 @@
                     if (s.d === lay.rows - 1) {
                         const underY = s.rowBottom + 10 + k * RAIL;
                         ys.push(underY);
-                        line(`M${s.cx},${s.y + s.h + 3}V${underY}H${railX}`, 'is-far');
+                        line(`M${s.cx},${s.y + s.h + 3}V${underY}H${railX}`, cls);
                     } else if (lay.nodes.some(o => o.d === s.d && lay.x + o.x < s.x)) {
                         // Someone stands between them and the rail: out under their own row
                         ys.push(s.rowBottom + UNDER);
-                        line(`M${s.cx - ARRIVE},${s.y + s.h + 3}V${s.rowBottom + UNDER}H${railX}`, 'is-far');
+                        line(`M${s.cx - ARRIVE},${s.y + s.h + 3}V${s.rowBottom + UNDER}H${railX}`, cls);
                     } else {
                         ys.push(s.y + PH / 2);
-                        line(`M${s.cx - S.PW / 2 - 3},${s.y + PH / 2}H${railX}`, 'is-far');
+                        line(`M${s.cx - S.PW / 2 - 3},${s.y + PH / 2}H${railX}`, cls);
                     }
                 });
                 n.targets.forEach(id => {
                     const t = at.get(id), turnY = t.y - 14 - k * RAIL;
                     ys.push(turnY);
-                    line(`M${railX},${turnY}H${arriveX(id)}V${t.y - 3}`, 'is-far');
+                    line(`M${railX},${turnY}H${arriveX(id)}V${t.y - 3}`, cls);
                 });
-                line(`M${railX},${Math.min(...ys)}V${Math.max(...ys)}`, 'is-far');
+                line(`M${railX},${Math.min(...ys)}V${Math.max(...ys)}`, cls);
             }
         });
         nearNets.forEach(n => {
@@ -753,7 +823,7 @@
         const sample = cls => `<svg class="ftree-key" viewBox="0 0 28 8" aria-hidden="true" focusable="false"><path class="ftree-line ${cls}" d="M1,4H27"/></svg>`;
         const parts = [];
         if (model.nets.some(n => n.kind === 'near') || model.people.some(p => p.parents.some(par => par.kind === 'blood'))) parts.push(`<span>${sample('')}Parent and child</span>`);
-        if (model.people.some(p => p.parents.some(par => par.kind === 'adopted'))) parts.push(`<span>${sample('is-adopted')}Adopted</span>`);
+        if (model.nets.some(n => n.kind === 'adopted') || model.people.some(p => p.parents.some(par => par.kind === 'adopted'))) parts.push(`<span>${sample('is-adopted')}Adopted</span>`);
         if (model.nets.some(n => n.kind === 'far')) parts.push(`<span>${sample('is-far')}Many generations between</span>`);
         if (model.people.some(p => p.virtual)) parts.push('<span><svg class="ftree-key ftree-key-ring" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><circle class="ftree-ring" cx="4" cy="4" r="3"/></svg>Someone not on ACDb</span>');
         return parts.length > 1 ? `<p class="ftree-legend">${parts.join('')}</p>` : '';

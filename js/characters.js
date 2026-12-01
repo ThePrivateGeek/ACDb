@@ -80,7 +80,10 @@
      (ids 247-248);
    - the owner's request (2026-11-29): Anna, Nadya and Innokenti
      Orelov, Nikolai Orelov's wife, daughter and son, from the comics The
-     Fall and The Chain (ids 249-251).
+     Fall and The Chain (ids 249-251);
+   - the owner's request (2026-12-01): Varin and Rosta, Eivor's
+     parents, her cousin Bárid mac Ímair and his son Sichfrith (Wrath of
+     the Druids), and Svala, Valka's mother (ids 252-256).
    Still to come: more allies and targets from the games.
 
    Characters (keys in this order; the list itself is in id order):
@@ -866,6 +869,40 @@
      her part), from the panel with Daniel; Innokenti from the "Behind
      The Chain" character design spread (the winter design, as he ends
      the story), 240 px wide, scaled up.
+   - Eivor's family (added 2026-12-01 at the owner's request; a third
+     fan chart, AppleSBTW's "Assassin's Creed Lineages", as a list of
+     candidates; four researchers, the wiki through its accesstheanimus
+     copy). Varin and Rosta are Eivor's father and mother (GamePressure's
+     prologue walkthrough, IMDb's voice credits, the wiki); both speak in
+     the prologue feast and are seen again in A Brother's Keeper. Their
+     death year: the wiki says 855, Game Rant and Eivor's "nine
+     winters" give 856, Rebellion's database 858; the owner chose 855,
+     matching Eivor's and Styrbjorn's year. Eivor born 847 (Rebellion's
+     database, Game Rant). Bárid is Eivor's cousin through her mother
+     (Ubisoft News on Wrath of the Druids: "introduced to Bárid as
+     Eivor's cousin"; "You have Aunt Rosta's cheekbones" in Blood
+     Bond), not Sigurd's; Rosta is the younger sister of his father
+     Ímar (the wiki, citing writer Hugo Sahuquet). Sichfrith is Bárid's
+     son in the game, his brother in history (Ubisoft says so); the
+     game's version is linked. His seventeenth birthday feast puts his
+     birth at c. 862 (the wiki alone, so left out); the real men's births
+     aren't known. Both first seen in Blood Bond, c. 879 (the wiki;
+     Ubisoft ties the DLC to Flann Sinna's 879). Svala is Valka's mother
+     (GamePressure's A Brother's Keeper walkthrough, the wiki); seen at
+     the 855 feast but first named and speaking in A Seer's Solace, 872.
+     No novels or comics: Varin is in a flashback of Song of Glory #1
+     only. Left out: Styrbjorn's father (Sigvaldi on the wiki, Olaf in
+     Song of Glory, Harald in the art book), Sigurd's mother and
+     Randvi's family (never named), Ímar, Ségdae and Sadhbh (only
+     mentioned), Knud (Sigurd's cousin in Song of Glory, thinly sourced),
+     Varin as Bárid's uncle by marriage (in-laws stay unlinked). Agreed
+     with the owner: the Sages (Eivor as Odin reborn, Sigurd as Týr, Basim
+     as Loki) stay out of the Family rows and the trees, though past the
+     five-year rule: being reborn as someone is not family. Portraits:
+     Bárid from Ubisoft's Wrath of the Druids promo art (3840x2160);
+     game screenshots for the others (1920x1080, Svala's 1366x768):
+     Varin helmeted in the prologue raid, Rosta at the feast, Sichfrith
+     in Blood Bond, Svala in her hut. No official art shows them.
    - Baptiste is filed as a Templar, like Shay: a former Assassin who
      sides with the Templars. Duncan Walpole stays an Assassin: he dies
      before he can defect. No official births for either, nor for Ojeda.
@@ -1669,7 +1706,7 @@ const CHARACTERS = [
     "year": 855,
     "image": "images/characters/eivor-varinsdottir.webp",
     "games": ["Assassin's Creed Valhalla"],
-    "family": [{"id": 190, "relation": "adoptive father"}, {"id": 33, "relation": "foster brother"}],
+    "family": [{"id": 252, "relation": "father"}, {"id": 253, "relation": "mother"}, {"id": 190, "relation": "adoptive father"}, {"id": 33, "relation": "foster brother"}, {"id": 254, "relation": "cousin"}],
     "description": "A fierce Viking raider of the Raven Clan who leaves Norway with her brother Sigurd to carve out a new home for their people in ninth-century England."
   },
   {
@@ -3536,6 +3573,7 @@ const CHARACTERS = [
     "image": "images/characters/valka.webp",
     "games": ["Assassin's Creed Valhalla"],
     "stories": "Novel: Sword of the White Horse",
+    "family": [{"id": 256, "relation": "mother"}],
     "description": "The Raven Clan's seer, whose potions and rituals help Eivor make sense of her troubling dreams."
   },
   {
@@ -4267,5 +4305,60 @@ const CHARACTERS = [
     "stories": "Comic: The Chain",
     "family": [{"id": 44, "relation": "father"}, {"id": 249, "relation": "mother"}, {"id": 250, "relation": "sister"}, {"id": 67, "relation": "grandson"}],
     "description": "Nikolai Orelov's son, born in America after the family leaves Russia. Raised by his father in a remote cabin in the woods, he is trained hard for the day the Assassins come looking for them."
+  },
+  {
+    "id": 252,
+    "name": "Varin",
+    "group": "other",
+    "historical": false,
+    "year": 855,
+    "image": "images/characters/varin.webp",
+    "games": ["Assassin's Creed Valhalla"],
+    "family": [{"id": 253, "relation": "wife"}, {"id": 32, "relation": "daughter"}],
+    "description": "Eivor's father, the chieftain of a small Norse clan, who holds a feast in their village of Heillboer as his people pledge themselves to King Styrbjorn."
+  },
+  {
+    "id": 253,
+    "name": "Rosta",
+    "group": "other",
+    "historical": false,
+    "year": 855,
+    "image": "images/characters/rosta.webp",
+    "games": ["Assassin's Creed Valhalla"],
+    "family": [{"id": 252, "relation": "husband"}, {"id": 32, "relation": "daughter"}, {"id": 254, "relation": "nephew"}, {"id": 255, "relation": "great-nephew"}],
+    "description": "Eivor's mother and Varin's wife, a mail-clad shieldmaiden who taught her daughter to stack cairns as a test of mind and wit."
+  },
+  {
+    "id": 254,
+    "name": "Bárid mac Ímair",
+    "group": "other",
+    "historical": true,
+    "year": 879,
+    "image": "images/characters/barid-mac-imair.webp",
+    "games": ["Assassin's Creed Valhalla"],
+    "family": [{"id": 32, "relation": "cousin"}, {"id": 253, "relation": "aunt"}, {"id": 255, "relation": "son"}],
+    "description": "Eivor's cousin, a Norseman who now rules as King of Dublin. He invites her to Ireland, where his hold on the throne is less secure than he would like."
+  },
+  {
+    "id": 255,
+    "name": "Sichfrith",
+    "group": "other",
+    "historical": true,
+    "year": 879,
+    "image": "images/characters/sichfrith.webp",
+    "games": ["Assassin's Creed Valhalla"],
+    "family": [{"id": 254, "relation": "father"}, {"id": 253, "relation": "great-aunt"}],
+    "description": "Bárid's restless teenage son, met at his seventeenth birthday feast in Dublin: proud of his Norse blood, boastful, and eager to prove himself against Eivor."
+  },
+  {
+    "id": 256,
+    "name": "Svala",
+    "group": "other",
+    "historical": false,
+    "year": 872,
+    "image": "images/characters/svala.webp",
+    "games": ["Assassin's Creed Valhalla"],
+    "family": [{"id": 191, "relation": "daughter"}],
+    "description": "The Raven Clan's old seer and Valka's mother, cared for by her daughter in their hut near Fornburg. Lost in her visions, she is said to speak with spirits."
   }
 ]

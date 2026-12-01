@@ -211,6 +211,33 @@ for (const room of ROOMS) {
     check(y('Pythagoras') === y('Myrrine') && y('Nikolaos') === y('Myrrine') && y('Kassandra') === y('Alexios') && y('Kassandra') > y('Myrrine') && y('Myrrine') > y('Leonidas'),
         `Kassandra's tree at ${room}px: three generations, each in its own row`);
 }
+// A child with birth parents and an adoptive father: Eivor hangs from
+// Varin and Rosta; Styrbjorn's family is a group of its own beside them,
+// a generation level, with a dotted line from Styrbjorn to Eivor; her
+// cousin Bárid hangs from a ring beside Rosta, his aunt
+const eivor = T.view(byName('Eivor Varinsdottir'));
+check(eivor.nets.some(n => n.kind === 'adopted' && n.sources[0] === byName('Styrbjorn').id && n.targets[0] === byName('Eivor Varinsdottir').id),
+    "Eivor's tree: Styrbjorn's adoption is a dotted line between two groups");
+for (const room of ROOMS) {
+    const { chosen, done } = layOut(eivor, room);
+    const links = chosen.lays.flatMap(lay => lay.links).filter(l => l.type === 'children');
+    const id = name => byName(name).id;
+    const from = name => links.find(l => l.kids.some(k => k.id === id(name)));
+    check(from('Eivor Varinsdottir') && from('Eivor Varinsdottir').parents.slice().sort().join() === [id('Varin'), id('Rosta')].sort().join(),
+        `Eivor's tree at ${room}px: she hangs from Varin and Rosta`, from('Eivor Varinsdottir'));
+    check(done.lines.some(l => l.cls === 'is-adopted'), `Eivor's tree at ${room}px: a dotted line for Styrbjorn`);
+    const y = name => done.at.get(id(name)).y;
+    if (chosen.mode === 'side') {
+        check(y('Styrbjorn') === y('Varin') && y('Sigurd Styrbjornsson') === y('Eivor Varinsdottir'),
+            `Eivor's tree at ${room}px: Styrbjorn stands level with Varin, Sigurd with Eivor`);
+        check(done.at.get(id('Sigurd Styrbjornsson')).x < done.at.get(id('Eivor Varinsdottir')).x && done.at.get(id('Randvi')).x < done.at.get(id('Sigurd Styrbjornsson')).x,
+            `Eivor's tree at ${room}px: Sigurd stands nearest Eivor, Randvi on the outside`);
+    } else check(y('Styrbjorn') < y('Varin'), `Eivor's tree at ${room}px: stacked, Styrbjorn's family above Eivor's`);
+    const bárid = from('Bárid mac Ímair');
+    check(bárid && bárid.parents.length === 1 && String(bárid.parents[0]).startsWith('gap'), `Eivor's tree at ${room}px: Bárid hangs from a ring`, bárid);
+}
+check(names(T.view(byName('Sigurd Styrbjornsson'))).includes('Varin'), "Sigurd's tree holds Eivor's birth family too");
+
 check(names(T.view(byName('Ezio Auditore da Firenze'))).includes('Clay Kaczmarek'), "Ezio's tree reaches Clay Kaczmarek, his descendant");
 check(['Kassandra', 'Darius'].every(n => names(T.view(byName('Aya'))).includes(n)), "Aya's tree holds Kassandra and Darius, her ancestors");
 
