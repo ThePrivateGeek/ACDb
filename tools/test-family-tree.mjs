@@ -165,17 +165,33 @@ check(standIns(T.view(byName('Aquilus'))).length === 2, 'Aquilus and Accipiter: 
 check(T.view(byName('Juno')) === null, 'a pair gets no tree');
 check(names(T.view(byName('Kassandra'))).includes('Nikolaos'), "Kassandra's stepfather is in her tree, beside her mother");
 
-// A couple with a child of one of them only: Haytham hangs from Edward
-// alone, his half-sister Jennifer from Edward and Caroline, on a line of its own
+// Two wives: Edward Kenway stands between Caroline and Tessa, his
+// daughter Jennifer under Caroline and him, his son Haytham under him and
+// Tessa (three in a row, like Pythagoras, Myrrine and Nikolaos)
 const haytham = T.view(byName('Haytham Kenway'));
 for (const room of ROOMS) {
-    const links = layOut(haytham, room).chosen.lays.flatMap(lay => lay.links).filter(l => l.type === 'children');
+    const lays = layOut(haytham, room).chosen.lays;
+    const links = lays.flatMap(lay => lay.links).filter(l => l.type === 'children');
     const from = name => links.find(l => l.kids.some(k => k.id === byName(name).id));
     const ids = names => names.map(name => byName(name).id).sort().join();
-    check(from('Haytham Kenway').parents.join() === ids(['Edward Kenway']) && from('Haytham Kenway').higher,
-        `Haytham's tree at ${room}px: he hangs from Edward alone, a little higher`, from('Haytham Kenway'));
-    check(from('Jennifer Scott').parents.sort().join() === ids(['Edward Kenway', 'Caroline Scott']) && !from('Jennifer Scott').higher,
+    check(from('Haytham Kenway').parents.sort().join() === ids(['Edward Kenway', 'Tessa Kenway']),
+        `Haytham's tree at ${room}px: he hangs from Edward and Tessa`, from('Haytham Kenway'));
+    check(from('Jennifer Scott').parents.sort().join() === ids(['Edward Kenway', 'Caroline Scott']),
         `Haytham's tree at ${room}px: Jennifer hangs from Edward and Caroline`, from('Jennifer Scott'));
+    const row = lays.flatMap(lay => lay.nodes).filter(n => ['Caroline Scott', 'Edward Kenway', 'Tessa Kenway'].includes(n.person.c.name)).sort((a, b) => a.x - b.x);
+    check(row.length === 3 && row[1].person.c.name === 'Edward Kenway',
+        `Haytham's tree at ${room}px: Edward stands between his two wives`, row.map(n => n.person.c.name));
+}
+
+// An outer one of three alone: Stentor hangs from Nikolaos only (adopted,
+// dotted), not from Nikolaos and Myrrine like his brother Alexios
+const stentor = T.view(byName('Stentor'));
+for (const room of ROOMS) {
+    const links = layOut(stentor, room).chosen.lays.flatMap(lay => lay.links).filter(l => l.type === 'children');
+    const from = name => links.find(l => l.kids.some(k => k.id === byName(name).id));
+    check(from('Stentor').parents.join() === String(byName('Nikolaos').id) && from('Stentor').kids[0].adopted,
+        `Stentor's tree at ${room}px: he hangs from Nikolaos alone, dotted`, from('Stentor'));
+    check(from('Alexios').parents.length === 2, `Stentor's tree at ${room}px: Alexios hangs from Myrrine and Nikolaos`, from('Alexios'));
 }
 
 // A couple who both have parents here: Evie Frye and Henry Green hang from

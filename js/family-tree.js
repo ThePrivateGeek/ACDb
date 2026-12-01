@@ -67,7 +67,9 @@
         { W: 96, PW: 63, G: 8, BG: 32, small: false },
         { W: 80, PW: 54, G: 8, BG: 24, small: true },
         { W: 72, PW: 48, G: 6, BG: 24, small: true },
-        { W: 68, PW: 48, G: 4, BG: 24, small: true }
+        { W: 68, PW: 48, G: 4, BG: 24, small: true },
+        // A phone, and five of one family in a row (the Auditore children)
+        { W: 55, PW: 42, G: 4, BG: 24, small: true }
     ];
     const WIDE_SIZES = 3;     // the sizes tried side by side; smaller than that, the groups stack
     const MIN_PEOPLE = 3;     // fewer, and the Family row says it all
@@ -394,10 +396,15 @@
         // one's alone, both, the right one's alone (Haytham Kenway under
         // Edward, his half-sister Jennifer under Edward and Caroline),
         // eldest first within each. Three in a row (Pythagoras, Myrrine,
-        // Nikolaos): the left pair's, the middle one's alone, the right pair's
+        // Nikolaos): the left one's alone, the left pair's, the middle one's
+        // alone, the right pair's, the right one's alone (Stentor, adopted
+        // by Nikolaos alone)
         const parentOf = (m, person) => person.parents.some(par => par.id === m.id);
         const sideOf = person => {
-            if (members.length === 3) return parentOf(members[0], person) ? 0 : parentOf(members[2], person) ? 2 : 1;
+            if (members.length === 3) {
+                const [a, b, c] = members.map(m => parentOf(m, person));
+                return a ? (b ? 0 : -1) : c ? (b ? 2 : 3) : 1;
+            }
             if (members.length !== 2) return 1;
             const [a, b] = members.map(m => parentOf(m, person));
             return a && !b ? 0 : b && !a ? 2 : 1;
@@ -435,8 +442,8 @@
         // kinds are there, the couple stands over the children they share,
         // and a line from one parent alone runs a little higher, so it
         // never meets the couple's
-        const sides = [0, 1, 2].map(side => kids.filter(kid => kid.side === side)).filter(group => group.length);
-        const anchorsOf = side => (count === 3 ? [[members[0], members[1]], [members[1]], [members[1], members[2]]][side]
+        const sides = [-1, 0, 1, 2, 3].map(side => kids.filter(kid => kid.side === side)).filter(group => group.length);
+        const anchorsOf = side => (count === 3 ? [[members[0]], [members[0], members[1]], [members[1]], [members[1], members[2]], [members[2]]][side + 1]
             : count === 2 && side !== 1 ? [members[side / 2]] : members);
         const shared = kids.filter(kid => kid.side === 1);
         let x0 = 0;
@@ -452,7 +459,7 @@
             links.push({
                 type: 'children',
                 parents: anchorsOf(group[0].side).map(m => m.id),
-                higher: sides.length > 1 && (count === 2 ? group[0].side !== 1 : count === 3 && group[0].side === 1),
+                higher: sides.length > 1 && (count === 2 ? group[0].side !== 1 : count === 3 && group[0].side % 2 !== 0),
                 kids: group.map(kid => ({ id: kid.person.id, adopted: kid.person.parents.some(par => par.kind === 'adopted') }))
             });
         });

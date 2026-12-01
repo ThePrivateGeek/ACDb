@@ -84,6 +84,9 @@
    - the owner's request (2026-12-01): Varin and Rosta, Eivor's
      parents, her cousin Bárid mac Ímair and his son Sichfrith (Wrath of
      the Druids), and Svala, Valka's mother (ids 252-256).
+   - the owner's request (2026-12-01): Petruccio Auditore, Charles
+     Dorian, Stentor, Tessa Kenway and Mary Lynch, the rest of the strong
+     family candidates on AppleSBTW's chart (ids 257-261).
    Still to come: more allies and targets from the games.
 
    Characters (keys in this order; the list itself is in id order):
@@ -903,6 +906,55 @@
      game screenshots for the others (1920x1080, Svala's 1366x768):
      Varin helmeted in the prologue raid, Rosta at the feast, Sichfrith
      in Blood Bond, Svala in her hut. No official art shows them.
+   - Five more from AppleSBTW's chart (added 2026-12-01 at the owner's
+     request; five researchers, one each, the wiki through its
+     accesstheanimus copy (Fandom refused), Wikipedia, Ubisoft and the
+     sources named here; the owner approved every call below).
+     Petruccio: "da Firenze" like his family; born 1463 (AC II's
+     database, through the wiki only, as for Maria and Federico); first
+     seen 28 Dec 1476 ("Petruccio's Secret"). AC II only: in Brotherhood
+     he is a corpse. Lineage left out (only the wiki's cast lists him;
+     Wikipedia's doesn't), and no "stories" for the Renaissance novel
+     (the wiki alone), though he is tagged on it, as Maria and Federico
+     are. Portrait: AC II's database picture (256 px, scaled up). The
+     Nendoroid Ezio's feather doesn't make it a figure of him.
+     Charles Dorian: an Assassin (Wikipedia's Arno article, the wiki);
+     on screen and speaking in Rogue's last memory and Unity's opening,
+     the same day at Versailles, 1776. No birth year anywhere. Not on
+     the Unity novel (Arno only remembers him). Tagged on Arno's Pocket
+     Watch: the watch is his, and he gives it to Arno in Unity's opening.
+     Kept out: how he dies, and who kills him. Portrait: a Unity frame of
+     him handing Arno the watch, cropped to him.
+     Stentor: Nikolaos's adopted son by the game's own lines in "A
+     Journey into War" ("eventually adopted me into his house"), the
+     novel and press pages; first seen on the Megaris beach, 431 BCE. No
+     link to Kassandra or Alexios: they were never raised together, and
+     "foster brother" would say they were. His birth parents are never
+     named (the wiki's "orphaned" is its alone). "The Fallen", his name
+     on one optional path, and the Cult letter clue are left out.
+     Portrait: a studio render of the game's head model (the wiki's,
+     artist unconfirmed).
+     Tessa Kenway: maiden name Stephenson-Oakley (Initiates' "The Young
+     Eagle", the wiki), not "Oates". In no game (Resynced has a database
+     mention only). Year 1725: Forgotten Temple shows her (episode 86, and
+     the Singapore reunion of 94-96) before Forsaken's 1735 does. Married
+     to Edward (Initiates, Wikipedia's Forgotten Temple article), so he
+     has two wives. No descendant links to William and Desmond, as for
+     Kaniehtí:io; Noa Kim's line to her is under five years old. Not on
+     the Black Flag novel (a mention). Her Forgotten Temple episodes are
+     in volumes not catalogued yet. Kept out: the 1735 attack, her death,
+     and the pregnancy twist. Portrait: a Forgotten Temple panel (266 px,
+     scaled up).
+     Mary Lynch: the film credits "Cal's Mother"; the name is Fox and
+     Ubisoft's FamilyTreeDNA site (archived Oct 2016), Wikipedia's cast
+     list and the wiki. An Assassin (that site's icon; the film's "She
+     died so the Creed may live"). Aguilar is her ancestor: the film
+     implies it, the wiki says "through the maternal line" (and Batch 14
+     below); no official sentence says it outright. Played by Essie
+     Davis. No birth year (the wiki's 1956 is uncited); the wiki's
+     maiden name "McKye", read off the film's genealogy board, left out.
+     Kept out: 1986. Portrait: a film still of her with young Callum,
+     cropped to her.
    - Baptiste is filed as a Templar, like Shay: a former Assassin who
      sides with the Templars. Duncan Walpole stays an Assassin: he dies
      before he can defect. No official births for either, nor for Ojeda.
@@ -1335,7 +1387,7 @@ const CHARACTERS = [
     "year": 1459,
     "image": "images/characters/ezio-auditore-da-firenze.webp",
     "games": ["Assassin's Creed II", "Assassin's Creed II: Discovery", "Assassin's Creed Brotherhood", "Assassin's Creed Revelations"],
-    "family": [{"id": 11, "relation": "father"}, {"id": 89, "relation": "mother"}, {"id": 90, "relation": "brother"}, {"id": 12, "relation": "sister"}, {"id": 10, "relation": "uncle"}, {"id": 13, "relation": "wife"}, {"id": 243, "relation": "daughter"}, {"id": 244, "relation": "son"}, {"id": 52, "relation": "descendant"}, {"id": 3, "relation": "descendant"}, {"id": 54, "relation": "descendant"}],
+    "family": [{"id": 11, "relation": "father"}, {"id": 89, "relation": "mother"}, {"id": 90, "relation": "brother"}, {"id": 257, "relation": "brother"}, {"id": 12, "relation": "sister"}, {"id": 10, "relation": "uncle"}, {"id": 13, "relation": "wife"}, {"id": 243, "relation": "daughter"}, {"id": 244, "relation": "son"}, {"id": 52, "relation": "descendant"}, {"id": 3, "relation": "descendant"}, {"id": 54, "relation": "descendant"}],
     "description": "A young Florentine nobleman whose carefree life ends when his family is betrayed. Trained by his uncle Mario, he grows into a master Assassin who will one day lead the Brotherhood in Italy."
   },
   {
@@ -1443,7 +1495,7 @@ const CHARACTERS = [
     "year": 1476,
     "image": "images/characters/mario-auditore.webp",
     "games": ["Assassin's Creed II", "Assassin's Creed Brotherhood"],
-    "family": [{"id": 11, "relation": "brother"}, {"id": 90, "relation": "nephew"}, {"id": 1, "relation": "nephew"}, {"id": 12, "relation": "niece"}, {"id": 243, "relation": "great-niece"}, {"id": 244, "relation": "great-nephew"}],
+    "family": [{"id": 11, "relation": "brother"}, {"id": 90, "relation": "nephew"}, {"id": 1, "relation": "nephew"}, {"id": 257, "relation": "nephew"}, {"id": 12, "relation": "niece"}, {"id": 243, "relation": "great-niece"}, {"id": 244, "relation": "great-nephew"}],
     "description": "Ezio's uncle, a gruff condottiere who runs the family's villa at Monteriggioni and teaches his nephew how to fight.",
     "aside": "And yes, he says it: \"It's-a me, Mario!\""
   },
@@ -1456,7 +1508,7 @@ const CHARACTERS = [
     "year": 1459,
     "image": "images/characters/giovanni-auditore-da-firenze.webp",
     "games": ["Assassin's Creed II"],
-    "family": [{"id": 89, "relation": "wife"}, {"id": 90, "relation": "son"}, {"id": 1, "relation": "son"}, {"id": 12, "relation": "daughter"}, {"id": 10, "relation": "brother"}, {"id": 243, "relation": "granddaughter"}, {"id": 244, "relation": "grandson"}],
+    "family": [{"id": 89, "relation": "wife"}, {"id": 90, "relation": "son"}, {"id": 1, "relation": "son"}, {"id": 257, "relation": "son"}, {"id": 12, "relation": "daughter"}, {"id": 10, "relation": "brother"}, {"id": 243, "relation": "granddaughter"}, {"id": 244, "relation": "grandson"}],
     "description": "Ezio's father, a respected Florentine banker who leads a secret second life in the service of the Assassins."
   },
   {
@@ -1468,7 +1520,7 @@ const CHARACTERS = [
     "year": 1476,
     "image": "images/characters/claudia-auditore-da-firenze.webp",
     "games": ["Assassin's Creed II", "Assassin's Creed Brotherhood"],
-    "family": [{"id": 11, "relation": "father"}, {"id": 89, "relation": "mother"}, {"id": 90, "relation": "brother"}, {"id": 1, "relation": "brother"}, {"id": 10, "relation": "uncle"}, {"id": 243, "relation": "niece"}, {"id": 244, "relation": "nephew"}],
+    "family": [{"id": 11, "relation": "father"}, {"id": 89, "relation": "mother"}, {"id": 90, "relation": "brother"}, {"id": 1, "relation": "brother"}, {"id": 257, "relation": "brother"}, {"id": 10, "relation": "uncle"}, {"id": 243, "relation": "niece"}, {"id": 244, "relation": "nephew"}],
     "description": "Ezio's younger sister, quick-witted and capable, who keeps the family's affairs in order and refuses to be left on the sidelines."
   },
   {
@@ -1492,7 +1544,7 @@ const CHARACTERS = [
     "year": 1715,
     "image": "images/characters/edward-kenway.webp",
     "games": ["Assassin's Creed IV: Black Flag", "Assassin's Creed Black Flag Resynced"],
-    "family": [{"id": 245, "relation": "wife"}, {"id": 246, "relation": "daughter"}, {"id": 15, "relation": "son"}, {"id": 16, "relation": "grandson"}, {"id": 52, "relation": "descendant"}, {"id": 3, "relation": "descendant"}, {"id": 223, "relation": "descendant"}, {"id": 224, "relation": "descendant"}],
+    "family": [{"id": 245, "relation": "wife"}, {"id": 260, "relation": "wife"}, {"id": 246, "relation": "daughter"}, {"id": 15, "relation": "son"}, {"id": 16, "relation": "grandson"}, {"id": 52, "relation": "descendant"}, {"id": 3, "relation": "descendant"}, {"id": 223, "relation": "descendant"}, {"id": 224, "relation": "descendant"}],
     "description": "A Welsh privateer turned pirate captain in the Caribbean, more interested in fortune and fame than in the war between Assassins and Templars he stumbles into."
   },
   {
@@ -1504,7 +1556,7 @@ const CHARACTERS = [
     "year": 1754,
     "image": "images/characters/haytham-kenway.webp",
     "games": ["Assassin's Creed III", "Assassin's Creed IV: Black Flag", "Assassin's Creed Rogue"],
-    "family": [{"id": 14, "relation": "father"}, {"id": 246, "relation": "half-sister"}, {"id": 16, "relation": "son"}, {"id": 52, "relation": "descendant"}, {"id": 3, "relation": "descendant"}],
+    "family": [{"id": 14, "relation": "father"}, {"id": 260, "relation": "mother"}, {"id": 246, "relation": "half-sister"}, {"id": 16, "relation": "son"}, {"id": 52, "relation": "descendant"}, {"id": 3, "relation": "descendant"}],
     "description": "Son of Edward Kenway, raised in London and trained from childhood with the sword. He sails to the American colonies to build the Templar Order there."
   },
   {
@@ -1517,7 +1569,7 @@ const CHARACTERS = [
     "year": 1760,
     "image": "images/characters/ratonhnhake-ton.webp",
     "games": ["Assassin's Creed III", "Assassin's Creed III: Liberation"],
-    "family": [{"id": 15, "relation": "father"}, {"id": 112, "relation": "mother"}, {"id": 14, "relation": "grandfather"}, {"id": 246, "relation": "aunt"}, {"id": 52, "relation": "descendant"}, {"id": 3, "relation": "descendant"}],
+    "family": [{"id": 15, "relation": "father"}, {"id": 112, "relation": "mother"}, {"id": 14, "relation": "grandfather"}, {"id": 260, "relation": "grandmother"}, {"id": 246, "relation": "aunt"}, {"id": 52, "relation": "descendant"}, {"id": 3, "relation": "descendant"}],
     "description": "A Kanien'kehá:ka (Mohawk) man who takes the name Connor and joins the Assassins to protect his people during the American Revolution.",
     "aside": "Where is Charles Lee?"
   },
@@ -1753,7 +1805,7 @@ const CHARACTERS = [
     "year": 1776,
     "image": "images/characters/arno-dorian.webp",
     "games": ["Assassin's Creed Rogue", "Assassin's Creed Unity"],
-    "family": [{"id": 130, "relation": "adoptive father"}],
+    "family": [{"id": 258, "relation": "father"}, {"id": 130, "relation": "adoptive father"}],
     "description": "A charming young Frenchman raised in a noble household at Versailles, who is drawn into the Assassins' fight amid the chaos of the French Revolution."
   },
   {
@@ -2006,7 +2058,7 @@ const CHARACTERS = [
     "image": "images/characters/callum-lynch.webp",
     "games": [],
     "stories": "Film: Assassin's Creed (2016)",
-    "family": [{"id": 193, "relation": "father"}, {"id": 58, "relation": "ancestor"}],
+    "family": [{"id": 193, "relation": "father"}, {"id": 261, "relation": "mother"}, {"id": 58, "relation": "ancestor"}],
     "description": "A death-row prisoner who is taken by Abstergo and made to relive the memories of his ancestor Aguilar in the Animus."
   },
   {
@@ -2018,7 +2070,7 @@ const CHARACTERS = [
     "image": "images/characters/aguilar-de-nerha.webp",
     "games": [],
     "stories": "Film: Assassin's Creed (2016)",
-    "family": [{"id": 57, "relation": "descendant"}],
+    "family": [{"id": 57, "relation": "descendant"}, {"id": 261, "relation": "descendant"}],
     "description": "An Assassin in fifteenth-century Andalusia, sworn to keep the Apple of Eden out of the hands of the Spanish Inquisition."
   },
   {
@@ -2388,7 +2440,7 @@ const CHARACTERS = [
     "image": "images/characters/maria-auditore-da-firenze.webp",
     "games": ["Assassin's Creed II", "Assassin's Creed Brotherhood"],
     "stories": "Short film: Assassin's Creed: Lineage",
-    "family": [{"id": 11, "relation": "husband"}, {"id": 90, "relation": "son"}, {"id": 1, "relation": "son"}, {"id": 12, "relation": "daughter"}, {"id": 243, "relation": "granddaughter"}, {"id": 244, "relation": "grandson"}],
+    "family": [{"id": 11, "relation": "husband"}, {"id": 90, "relation": "son"}, {"id": 1, "relation": "son"}, {"id": 257, "relation": "son"}, {"id": 12, "relation": "daughter"}, {"id": 243, "relation": "granddaughter"}, {"id": 244, "relation": "grandson"}],
     "description": "Ezio's mother, a gracious Florentine noblewoman and patron of artists, and the warm heart of the Auditore household."
   },
   {
@@ -2401,7 +2453,7 @@ const CHARACTERS = [
     "image": "images/characters/federico-auditore-da-firenze.webp",
     "games": ["Assassin's Creed II"],
     "stories": "Short film: Assassin's Creed: Lineage",
-    "family": [{"id": 11, "relation": "father"}, {"id": 89, "relation": "mother"}, {"id": 1, "relation": "brother"}, {"id": 12, "relation": "sister"}, {"id": 10, "relation": "uncle"}, {"id": 243, "relation": "niece"}, {"id": 244, "relation": "nephew"}],
+    "family": [{"id": 11, "relation": "father"}, {"id": 89, "relation": "mother"}, {"id": 1, "relation": "brother"}, {"id": 257, "relation": "brother"}, {"id": 12, "relation": "sister"}, {"id": 10, "relation": "uncle"}, {"id": 243, "relation": "niece"}, {"id": 244, "relation": "nephew"}],
     "description": "Ezio's carefree older brother, quick with a joke and a fist, who leads him on races across the rooftops of Florence."
   },
   {
@@ -3366,7 +3418,7 @@ const CHARACTERS = [
     "image": "images/characters/nikolaos.webp",
     "games": ["Assassin's Creed Odyssey"],
     "stories": "Novel: Odyssey",
-    "family": [{"id": 173, "relation": "wife"}, {"id": 31, "relation": "son"}, {"id": 30, "relation": "stepdaughter"}],
+    "family": [{"id": 173, "relation": "wife"}, {"id": 31, "relation": "son"}, {"id": 30, "relation": "stepdaughter"}, {"id": 259, "relation": "adopted son"}],
     "description": "A feared Spartan general known as the Wolf of Sparta, the man who raised Kassandra, and the target of her first great contract."
   },
   {
@@ -3600,7 +3652,7 @@ const CHARACTERS = [
     "image": "images/characters/joseph-lynch.webp",
     "games": [],
     "stories": "Film: Assassin's Creed (2016)",
-    "family": [{"id": 57, "relation": "son"}],
+    "family": [{"id": 261, "relation": "wife"}, {"id": 57, "relation": "son"}],
     "description": "Callum Lynch's father, an Irish-born Assassin of the modern Brotherhood whom his son has not seen since he was a boy."
   },
   {
@@ -4204,7 +4256,7 @@ const CHARACTERS = [
     "image": "images/characters/flavia-auditore.webp",
     "games": [],
     "stories": "Short film: Assassin's Creed: Embers; novel: Revelations",
-    "family": [{"id": 1, "relation": "father"}, {"id": 13, "relation": "mother"}, {"id": 244, "relation": "brother"}, {"id": 11, "relation": "grandfather"}, {"id": 89, "relation": "grandmother"}, {"id": 90, "relation": "uncle"}, {"id": 12, "relation": "aunt"}, {"id": 10, "relation": "great-uncle"}],
+    "family": [{"id": 1, "relation": "father"}, {"id": 13, "relation": "mother"}, {"id": 244, "relation": "brother"}, {"id": 11, "relation": "grandfather"}, {"id": 89, "relation": "grandmother"}, {"id": 90, "relation": "uncle"}, {"id": 257, "relation": "uncle"}, {"id": 12, "relation": "aunt"}, {"id": 10, "relation": "great-uncle"}],
     "description": "Ezio and Sofia's daughter, born after her father left the Brotherhood. A playful girl who hides from him among the barrels of the family's villa in Tuscany, and who takes at once to the hooded stranger who comes looking for him."
   },
   {
@@ -4216,7 +4268,7 @@ const CHARACTERS = [
     "year": 1524,
     "games": [],
     "stories": "Short film: Assassin's Creed: Embers; novel: Revelations",
-    "family": [{"id": 1, "relation": "father"}, {"id": 13, "relation": "mother"}, {"id": 243, "relation": "sister"}, {"id": 11, "relation": "grandfather"}, {"id": 89, "relation": "grandmother"}, {"id": 90, "relation": "uncle"}, {"id": 12, "relation": "aunt"}, {"id": 10, "relation": "great-uncle"}],
+    "family": [{"id": 1, "relation": "father"}, {"id": 13, "relation": "mother"}, {"id": 243, "relation": "sister"}, {"id": 11, "relation": "grandfather"}, {"id": 89, "relation": "grandmother"}, {"id": 90, "relation": "uncle"}, {"id": 257, "relation": "uncle"}, {"id": 12, "relation": "aunt"}, {"id": 10, "relation": "great-uncle"}],
     "description": "Ezio and Sofia's son, a year younger than his sister Flavia, growing up at the family's villa in Tuscany. Embers shows him only asleep; the Revelations novel has him at his sister's side."
   },
   {
@@ -4243,7 +4295,7 @@ const CHARACTERS = [
     "image": "images/characters/jennifer-scott.webp",
     "games": ["Assassin's Creed IV: Black Flag", "Assassin's Creed Black Flag Resynced"],
     "stories": "Novels: Forsaken, Black Flag; webtoon: Forgotten Temple",
-    "family": [{"id": 14, "relation": "father"}, {"id": 245, "relation": "mother"}, {"id": 15, "relation": "half-brother"}, {"id": 16, "relation": "nephew"}],
+    "family": [{"id": 14, "relation": "father"}, {"id": 245, "relation": "mother"}, {"id": 260, "relation": "stepmother"}, {"id": 15, "relation": "half-brother"}, {"id": 16, "relation": "nephew"}],
     "description": "Edward Kenway and Caroline Scott's daughter, born in Bristol after her father had gone to sea and raised under her mother's name. She meets him for the first time as a girl, at the end of his pirate years, and is Haytham Kenway's older half-sister."
   },
   {
@@ -4360,5 +4412,65 @@ const CHARACTERS = [
     "games": ["Assassin's Creed Valhalla"],
     "family": [{"id": 191, "relation": "daughter"}],
     "description": "The Raven Clan's old seer and Valka's mother, cared for by her daughter in their hut near Fornburg. Lost in her visions, she is said to speak with spirits."
+  },
+  {
+    "id": 257,
+    "name": "Petruccio Auditore da Firenze",
+    "group": "other",
+    "historical": false,
+    "born": "1463",
+    "year": 1476,
+    "image": "images/characters/petruccio-auditore-da-firenze.webp",
+    "games": ["Assassin's Creed II"],
+    "family": [{"id": 11, "relation": "father"}, {"id": 89, "relation": "mother"}, {"id": 90, "relation": "brother"}, {"id": 1, "relation": "brother"}, {"id": 12, "relation": "sister"}, {"id": 10, "relation": "uncle"}, {"id": 243, "relation": "niece"}, {"id": 244, "relation": "nephew"}],
+    "description": "Ezio's youngest brother, a sickly boy who ought to be in bed, yet slips out of the family palazzo to ask Ezio to fetch the eagle feathers he has spotted on the rooftops of Florence, and won't say what they are for."
+  },
+  {
+    "id": 258,
+    "name": "Charles Dorian",
+    "group": "assassin",
+    "historical": false,
+    "year": 1776,
+    "image": "images/characters/charles-dorian.webp",
+    "games": ["Assassin's Creed Rogue", "Assassin's Creed Unity"],
+    "family": [{"id": 36, "relation": "son"}],
+    "description": "Arno's father, a French Assassin raising his son alone, who brings the boy along to the Palace of Versailles in 1776 and leaves him waiting with his pocket watch while he goes about the Brotherhood's business."
+  },
+  {
+    "id": 259,
+    "name": "Stentor",
+    "group": "other",
+    "historical": false,
+    "year": -431,
+    "image": "images/characters/stentor.webp",
+    "games": ["Assassin's Creed Odyssey"],
+    "stories": "Novel: Odyssey",
+    "family": [{"id": 174, "relation": "adoptive father"}],
+    "description": "A Spartan officer and the adopted son of Nikolaos, the Wolf of Sparta, fighting at his side in Megaris. Fiercely loyal to the man who raised him, he has little patience for mercenaries."
+  },
+  {
+    "id": 260,
+    "name": "Tessa Kenway",
+    "aka": ["Tessa Stephenson-Oakley"],
+    "group": "other",
+    "historical": false,
+    "year": 1725,
+    "image": "images/characters/tessa-kenway.webp",
+    "games": [],
+    "stories": "Novel: Forsaken; webtoon: Forgotten Temple",
+    "family": [{"id": 14, "relation": "husband"}, {"id": 15, "relation": "son"}, {"id": 246, "relation": "stepdaughter"}, {"id": 16, "relation": "grandson"}],
+    "description": "A landowner's daughter who marries the retired pirate Edward Kenway in London, against her family's wishes. Spirited and quick with a pistol, she is Haytham Kenway's mother and a loving stepmother to Edward's daughter Jennifer."
+  },
+  {
+    "id": 261,
+    "name": "Mary Lynch",
+    "group": "assassin",
+    "historical": false,
+    "year": 1986,
+    "image": "images/characters/mary-lynch.webp",
+    "games": [],
+    "stories": "Film: Assassin's Creed (2016)",
+    "family": [{"id": 193, "relation": "husband"}, {"id": 57, "relation": "son"}, {"id": 58, "relation": "ancestor"}],
+    "description": "Callum Lynch's mother and Joseph Lynch's wife, an Assassin of the modern Brotherhood who is raising her young son when the film opens in 1986."
   }
 ]

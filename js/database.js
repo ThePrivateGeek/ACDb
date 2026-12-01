@@ -2186,7 +2186,7 @@ const AC_DATABASE = [
     "contents": "Paperback novel",
     "type": "Novel",
     "series": "Oliver Bowden Novels",
-    "characters": [1, 4, 5, 10, 9, 11, 8, 91, 97, 12, 95, 93, 94, 92, 90, 98, 96, 89, 24]
+    "characters": [1, 4, 5, 10, 9, 11, 8, 91, 97, 12, 95, 93, 94, 92, 90, 98, 96, 89, 257, 24]
   },
   {
     "id": 207,
@@ -2234,7 +2234,7 @@ const AC_DATABASE = [
     "contents": "Paperback novel",
     "type": "Novel",
     "series": "Oliver Bowden Novels",
-    "characters": [15, 113, 246, 16, 22, 14, 112, 117, 23, 114, 116]
+    "characters": [15, 113, 246, 16, 22, 14, 260, 112, 117, 23, 114, 116]
   },
   {
     "id": 211,
@@ -2352,7 +2352,7 @@ const AC_DATABASE = [
     "description": "Novelization following the Eagle Bearer during the Peloponnesian War in ancient Greece, uncovering the Cult of Kosmos and her family's legacy. By Gordon Doherty.",
     "contents": "Paperback novel",
     "type": "Novel",
-    "characters": [30, 31, 173, 174, 175, 181, 176, 177, 180, 179, 178, 204]
+    "characters": [30, 31, 173, 174, 175, 181, 176, 259, 177, 180, 179, 178, 204]
   },
   {
     "id": 221,
@@ -4649,7 +4649,7 @@ const AC_DATABASE = [
     "description": "Official novelization of the 2016 Assassin's Creed film starring Michael Fassbender. Follows Callum Lynch as he relives the memories of his ancestor Aguilar during the Spanish Inquisition.",
     "contents": "Paperback novel",
     "type": "Novel",
-    "characters": [57, 58, 192, 157, 59, 193, 199, 211, 212, 213, 214, 194, 42, 99, 196]
+    "characters": [57, 58, 192, 157, 59, 193, 261, 199, 211, 212, 213, 214, 194, 42, 99, 196]
   },
   {
     "id": 413,
@@ -8166,7 +8166,7 @@ const AC_DATABASE = [
     "description": "Replica of Arno Dorian's pocket watch from Assassin's Creed Unity, made for Ubisoft and sold only with the game in the Pocket Watch Bundle, an Amazon exclusive in the UK, Germany and France released on 13 November 2014 (£69.99 in the UK). The bundle also unlocked the Chemical Revolution mission and the Parade Pistol in the game. The hunter case is zinc alloy with an antique silver finish, and its lid is engraved with the Assassin crest inside baroque scrollwork and lined with red fabric. The skeleton dial shows the gears behind copper Roman numerals, and the watch hangs from a chain with a T-bar. It came in a black box with the Unity crest in silver.",
     "contents": "Pocket watch on a chain, black presentation box",
     "type": "Watch",
-    "characters": [36]
+    "characters": [36, 258]
   },
   {
     "id": 729,
