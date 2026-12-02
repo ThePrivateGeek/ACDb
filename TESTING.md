@@ -229,7 +229,7 @@ The catalogue's categories are the Category options of the "Suggest a missing it
 - [ ] Scrolling a long item modal keeps the share and close buttons in view (desktop and phone)
 - [ ] A long item (Assassin's Creed: Renaissance) on a desktop window: it opens with the whole cover on screen, centred in the left half, and the cover stays there while the details scroll. A short item (a statue) looks as before, photo centred, and its arrows and dots stay with the photo. Below 1024px the photo scrolls away with the rest
 - [ ] Timeline scrolls horizontally
-- [ ] On phones the account menu opens centred under the button row and stays on screen at 360px
+- [ ] On phones the account menu opens centred under the button row (not under the Account button) and stays on screen at 390, 360 and 320px, signed in and signed out: both its side borders show, and with it open the page is no wider than the screen (in DevTools device mode, `window.innerWidth` still equals the device's width)
 - [ ] Back to Top button appears on scroll, works on tap
 
 ## 16. Data Integrity

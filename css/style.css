@@ -5522,12 +5522,15 @@ a.ftree-node:hover .ftree-name {
         gap: 0.3rem;
     }
 
-    /* Menu centred under the button row, so it never runs off-screen */
-    .account-control {
+    /* Menu centred under the button row, so it never runs off-screen.
+       Two classes each: the menu's own rules come later in this file and
+       would win over a single class (they did: the menu centred on the
+       Account button and ran off the right edge) */
+    .collection-actions .account-control {
         position: static;
     }
 
-    .account-menu {
+    .collection-actions .account-menu {
         left: 50%;
         right: auto;
         width: min(280px, calc(100vw - 2rem));
