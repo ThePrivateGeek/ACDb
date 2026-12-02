@@ -1910,10 +1910,34 @@ window.ACDB = window.ACDB || {};
         return lines.join(' ');
     }
 
+    // ---- The festive season: a hat on the logo and snow in the header ----
+    // 1 December to 5 January, by the visitor's own calendar. The look is
+    // in css/style.css, under .festive; the browser tab's icon can't be
+    // styled, so it is drawn again here: the emblem with the logo's hat
+    // (the same shapes as in index.html), in a box a little larger than
+    // the emblem's so the hat fits.
+    const FESTIVE_ICON = 'data:image/svg+xml,' + encodeURIComponent(
+        "<svg xmlns='http://www.w3.org/2000/svg' viewBox='-6 -10 112 112'>" +
+        "<path d='M50 5 L30 55 L5 95 L25 95 L50 55 L75 95 L95 95 L70 55 Z' fill='#c9a84c'/>" +
+        "<g transform='rotate(12 50 22)'>" +
+        "<path d='M35.5 19 C37 4 46 -7 57 -7 C69 -7 79 1 83 13 L76.5 14.5 C73 7 68 4 64.5 6.5 C65 10 65 14 64.5 19 Z' fill='#d5372c'/>" +
+        "<rect x='32' y='17' width='36' height='9.5' rx='4.75' fill='#eef3f8'/>" +
+        "<circle cx='80.5' cy='15.5' r='5.75' fill='#eef3f8'/>" +
+        '</g></svg>');
+
+    function isFestive(now) {
+        return now.getMonth() === 11 || (now.getMonth() === 0 && now.getDate() <= 5);
+    }
+
     function init() {
         // Coming back from Google's sign-in page: restore the address before
         // anything reads the hash.
         ACDB.consumeAuthRedirect();
+
+        if (isFestive(new Date())) {
+            document.documentElement.classList.add('festive');
+            document.querySelector('link[rel="icon"]').href = FESTIVE_ICON;
+        }
 
         // The toolbar sticks just under the header, whose height changes with
         // the layout (tabs wrap to their own row on narrower screens). The

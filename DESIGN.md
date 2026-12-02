@@ -35,6 +35,7 @@ Contents: [1. Principles](#1-principles) · [2. Colour](#2-colour) · [3. Type](
 | **Red**, danger | `--danger`, `--danger-text`, `--danger-solid` | Delete or destructive buttons, error toasts, the NEW sticker | Emphasis, prices, warnings that aren't destructive |
 | Condition | `--cond-mint` … `--cond-poor` | Only the condition badges (`.condition-*`) | Anything else |
 | Paper | `--print-paper` (white page), `--print-ink` (black text and the header rule), `--print-line` (grey rule under each row) | Only inside the print block at the end of `style.css` | Anything on screen |
+| Snow | `--snow` | Only the festive season ([section 6](#6-components)): the hat's fur, the flakes, the drifts and the frosty edge | Text, or anything outside the season |
 
 ### Which variant of a status colour
 
@@ -392,8 +393,18 @@ Small surprises for fans, never needed to use the site. Keep them few, spoiler-f
   - **V is a letter first:** ignored while typing in a field, with Ctrl, Alt or Cmd, with a dialog, the lightbox, the account menu or a dropdown open, and on any other view.
   - **The start** lasts about a second, so the change can't be missed: the page under the header goes dark and clears (the veil, `.eagle-pulse::before`), two pale rings open from the middle of the window one after the other (`.eagle-pulse span`), and the lit cards on screen flare before they settle (`.eagle-flare`, a stronger light in the card's status colour that only fades). All of it is left out under reduced motion, where the grid simply changes. Nothing loops, and turning it off has no animation.
   - **Only the collection's grid:** not a profile, and not the item cards on a game's or a character's page.
-- **The console:** opening the developer tools shows the Creed in gold, the repository and the missing-item form. Two `console.log` lines in `init()` (`js/app.js`); the only place a colour is written outside the stylesheet.
+- **The console:** opening the developer tools shows the Creed in gold, the repository and the missing-item form. Two `console.log` lines in `init()` (`js/app.js`); with the festive tab icon below, the only places a colour is written outside the stylesheet.
 - **The 404 page** above.
+
+### The festive season
+
+From 1 December to 5 January, by the visitor's own calendar, `init()` puts `.festive` on `<html>` (`isFestive` in `js/app.js`) and the header dresses up. It switches itself on and off, stores nothing, and like the Easter eggs stays out of the feature list and the changelog. Only the app (`index.html`) does it: the privacy page, the 404 page and the item pages keep the plain logo and icon.
+
+- **The hat:** a red hat with white fur and a bobble, tilted on the emblem's peak: `g.festive-hat` inside the logo's SVG, hidden outside the season. Its tip pokes out of the emblem's box (`overflow: visible`), so the logo keeps its size and place. The red is a literal, as the logo's colours may be ([section 11](#11-allowed-exceptions)); it is an illustration, not a danger colour.
+- **The tab icon** wears the same hat: `FESTIVE_ICON` in `js/app.js` replaces the icon link's address, drawn in a box a little larger than the emblem's so the hat fits. The hat's shapes are written twice (there and in `index.html`); change both.
+- **The flurry:** as the page opens, snow falls in the header for eight seconds and stops. `div.festive-snow` (`aria-hidden`, first in the header) holds two sheets of flakes that slide down once, behind the header's contents, thinning out towards the bottom edge. It plays once per page load, never loops, and never falls over the collection. Under reduced motion it is left out.
+- **The drifts:** while the flurry falls, low drifts of snow fade in along the header's bottom edge (`.main-header::after`), and the edge itself turns frosty (`--snow` mixed into `--line`). They stay for the visit. Wide and low on purpose: small bumps on a white line looked like a rendering fault.
+- **Nothing moves or takes room:** the header's height is the same in and out of the season, so the toolbar and the grid stay where they are.
 
 ### Dialogs
 
@@ -677,7 +688,7 @@ None of these are optional for new UI:
 
 These keep literal values on purpose. Don't "fix" them, and don't copy them elsewhere:
 
-- The **logo**, the **header meter's numbers**, the **Google sign-in button** (Google's brand colours), the **lightbox**.
+- The **logo** (and its festive hat), the **header meter's numbers**, the **Google sign-in button** (Google's brand colours), the **lightbox**.
 - The **NEW sticker** (`.badge-new`): a red gradient, rotated and poking outside the card.
 - **Leaderboard medals** (`.medal.gold/.silver/.bronze`): metal colours, and their sizes in px (28, or 20 for `.medal-sm`).
 - The **empty-state line** (`.no-results p`, on every tab that has the empty state): `#666`, italic, 1.1rem. The owner chose to keep the original look (3.4:1 contrast).
@@ -819,4 +830,9 @@ Owner decisions this book rests on, so they aren't reopened:
   - "Most wished for" waits: on 1 Dec 2026 only 2 of the 14 signed-in collectors used the wishlist, so no item reached 3 and the list would have opened empty. The Worker already counts wishlists, so showing them later is a site change only.
   - "Least owned" was dropped: with about 700 of 730 items in nobody's collection, it would be a list of ties at zero. It may come back once there are many more collectors.
   - On the leaderboard, under the collectors, rather than on the collection: it is about everyone, like the board. The counts are not live: the Worker and the browser each keep them for ten minutes.
+- **2 Dec 2026, the festive season:** the owner's idea: a Christmas hat on the logo, and a little frost or snow.
+  - The season is 1 December to 5 January (Twelfth Night), and the tab icon wears the hat too; both the owner's calls.
+  - The snow stays in the header: a flurry as the page opens, then drifts left on the bottom edge. Snow falling over the collection for a whole visit would sit between the visitor and the cards, and anything that keeps moving needs a pause control.
+  - The flurry lasts eight seconds, the owner's call (it was first five). That is three seconds past the five after which the accessibility guidelines ask for a way to pause movement; it is accepted here because the flurry ends by itself, plays once per page load, sits behind the header's contents and is left out under reduced motion. Don't lengthen or loop it without adding a way to stop it.
+  - The hat is red although red means danger here: it is a drawing on the logo, which keeps its own colours, and no control or message uses it.
 - **11 Nov 2026, DLC cards:** a game's page shows its DLCs as cover cards rather than rows with a 36 px cover, which made the art hard to see. Elsewhere the DLC rows keep their shape with bigger covers: 64 px in the Games tab's story order (smaller than the game cards' 88 px) and 48 px in Complete Lore (a book cover's width; the gold stripe, kind line and missing number still keep them from passing for books). A DLC without a cover of its own (32 of 72 at the time) shows its game's art, blurred and darkened, under the controller icon, so a page like Shadows' isn't a wall of empty boxes.

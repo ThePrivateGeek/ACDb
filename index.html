@@ -79,11 +79,21 @@
 
     <!-- Header -->
     <header class="main-header">
+        <!-- The festive season (1 Dec to 5 Jan, .festive on <html>): an
+             eight-second flurry as the page opens, and snow left on the
+             bar's bottom edge -->
+        <div class="festive-snow" aria-hidden="true"></div>
         <div class="header-inner">
             <a href="./" class="logo-area" id="logoLink">
                 <div class="ac-symbol">
                     <svg viewBox="0 0 100 100" class="ac-logo-svg">
                         <path d="M50 5 L30 55 L5 95 L25 95 L50 55 L75 95 L95 95 L70 55 Z" fill="currentColor"/>
+                        <!-- Shown in the festive season only; FESTIVE_ICON in js/app.js draws the same hat on the tab's icon -->
+                        <g class="festive-hat" transform="rotate(12 50 22)">
+                            <path class="festive-hat-cap" d="M35.5 19 C37 4 46 -7 57 -7 C69 -7 79 1 83 13 L76.5 14.5 C73 7 68 4 64.5 6.5 C65 10 65 14 64.5 19 Z"/>
+                            <rect class="festive-hat-fur" x="32" y="17" width="36" height="9.5" rx="4.75"/>
+                            <circle class="festive-hat-fur" cx="80.5" cy="15.5" r="5.75"/>
+                        </g>
                     </svg>
                 </div>
                 <div class="logo-text">

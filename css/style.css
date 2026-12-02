@@ -107,6 +107,9 @@
     /* Keyboard focus */
     --focus: 2px solid var(--gold);
 
+    /* The festive season only: the hat's fur and the snow in the header */
+    --snow: #eef3f8;
+
     /* Paper: only inside the print block at the end of this file */
     --print-paper: #fff;             /* the page */
     --print-ink: #000;               /* text and the header rule */
@@ -195,6 +198,11 @@ textarea:focus-visible {
 
     .confetti-container {
         display: none;
+    }
+
+    /* The festive flurry doesn't fall; the hat and the lying snow stay */
+    .festive .festive-snow {
+        display: none !important;
     }
 }
 
@@ -889,6 +897,122 @@ textarea:focus-visible {
 .ac-logo-svg {
     width: 100%;
     height: 100%;
+}
+
+/* ---- The festive season ----
+   1 December to 5 January, .festive on <html> (isFestive in js/app.js): a
+   hat on the emblem, an eight-second flurry in the header as the page opens,
+   and snow left lying on the header's bottom edge. Nothing loops, nothing
+   takes up room, and the collection under the header is untouched. */
+.ac-logo-svg {
+    overflow: visible;   /* the hat's tip pokes out of the emblem's box */
+}
+
+.festive-hat,
+.festive-snow {
+    display: none;
+}
+
+.festive .festive-hat {
+    display: inline;
+}
+
+.festive-hat-cap {
+    fill: #d5372c;
+}
+
+.festive-hat-fur {
+    fill: var(--snow);
+}
+
+/* The flurry: two sheets of flakes slide down once behind the header's
+   contents and thin out towards the bottom edge */
+.festive .festive-snow {
+    display: block;
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    overflow: hidden;
+    pointer-events: none;
+    opacity: 0;
+    animation: festiveFlurry 8s linear forwards;
+    -webkit-mask-image: linear-gradient(to bottom, #000 50%, transparent 96%);
+    mask-image: linear-gradient(to bottom, #000 50%, transparent 96%);
+}
+
+.festive-snow::before,
+.festive-snow::after {
+    content: '';
+    position: absolute;
+    top: -210px;
+    right: -60px;
+    bottom: 0;
+    left: 0;
+    background-repeat: repeat;
+    animation: festiveFall 8s linear forwards;
+}
+
+.festive-snow::before {
+    background-image:
+        radial-gradient(circle at 22px 28px, var(--snow) 0 1.5px, transparent 2.2px),
+        radial-gradient(circle at 104px 84px, var(--snow) 0 1.7px, transparent 2.4px),
+        radial-gradient(circle at 168px 14px, var(--snow) 0 1.3px, transparent 2px),
+        radial-gradient(circle at 66px 108px, var(--snow) 0 1.5px, transparent 2.2px);
+    background-size: 190px 124px;
+    opacity: 0.8;
+}
+
+.festive-snow::after {
+    background-image:
+        radial-gradient(circle at 14px 62px, var(--snow) 0 1px, transparent 1.6px),
+        radial-gradient(circle at 78px 18px, var(--snow) 0 1px, transparent 1.6px),
+        radial-gradient(circle at 121px 77px, var(--snow) 0 0.9px, transparent 1.5px);
+    background-size: 137px 92px;
+    opacity: 0.45;
+    animation-name: festiveFallFar;
+}
+
+@keyframes festiveFlurry {
+    0% { opacity: 0; }
+    5%, 80% { opacity: 1; }
+    100% { opacity: 0; }
+}
+
+@keyframes festiveFall {
+    to { transform: translate(-44px, 196px); }
+}
+
+@keyframes festiveFallFar {
+    to { transform: translate(-28px, 128px); }
+}
+
+/* What the flurry leaves: low drifts of snow lying on the bottom edge,
+   which turns frosty */
+.festive .main-header {
+    border-bottom-color: color-mix(in srgb, var(--snow) 30%, var(--line));
+}
+
+.festive .main-header::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: 6px;
+    pointer-events: none;
+    background-image:
+        radial-gradient(ellipse 64px 4px at 70px 100%, var(--snow) 96%, transparent),
+        radial-gradient(ellipse 110px 3px at 290px 100%, var(--snow) 96%, transparent),
+        radial-gradient(ellipse 40px 5px at 455px 100%, var(--snow) 96%, transparent),
+        radial-gradient(ellipse 86px 3.5px at 610px 100%, var(--snow) 96%, transparent);
+    background-size: 743px 6px;
+    background-repeat: repeat-x;
+    opacity: 0.8;
+    animation: festiveSettle 8s var(--ease) backwards;
+}
+
+@keyframes festiveSettle {
+    0%, 30% { opacity: 0; }
 }
 
 .logo-text h1 {
