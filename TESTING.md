@@ -9,6 +9,7 @@ For simple item additions or image updates, skip to the "Data" section only.
 - [ ] Page loads without console errors (F12 > Console)
 - [ ] Header shows the Collection / Reading Order / Leaderboard tabs (Collection active) and the progress meter (owned / total, %, bar)
 - [ ] Click the progress meter — grid filters to owned items
+- [ ] **My collection**, the first entry in the account menu (signed in and signed out), does the same from any tab: the menu closes, the collection opens at the top with the status filter on "Owned Only", the search and the other filters stay as they were, and focus is on the account button. With nothing owned it shows the empty state
 - [ ] Header layout: tabs inline above 1360px; own full-width row at 1360px and below; the logo subtitle shows above 1600px only; on a phone the rows are logo + meter, action buttons, tabs; no sideways scroll at 360px
 - [ ] The header never stacks the progress meter above the buttons. Check signed out, signed in before publishing (both show "Publish collection") and published, at 1920, 1601, 1600, 1361 and 1360px: one row above 1360px, and at 1360px and below the tabs alone on the second row
 - [ ] On a window wider than 1664px (1920): the header's logo, the search box, the first game chip, "Collection Insights" and the first card all start at the same left edge, and the account button, the grid/list control and the last card end at the same right edge. The sign-in banner lines up too

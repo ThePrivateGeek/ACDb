@@ -1679,13 +1679,21 @@ window.ACDB = window.ACDB || {};
             }
         });
 
-        // Progress meter — show owned items
-        document.getElementById('statOwned').addEventListener('click', () => {
+        // Progress meter, and "My collection" in the account menu — show
+        // owned items (the search and the other filters stay as they are)
+        const showOwned = () => {
             showMainContent();
             clearHash();
             dom.filterOwned.value = 'owned';
             renderItems();
             window.scrollTo({ top: 0, behavior: ACDB.scrollBehavior() });
+        };
+        document.getElementById('statOwned').addEventListener('click', showOwned);
+        // The menu closes on this click and takes the item with it, so focus
+        // goes to the button that opened it
+        document.getElementById('accountCollection').addEventListener('click', () => {
+            showOwned();
+            document.getElementById('accountBtn').focus();
         });
 
         // Collection tab — back to the grid with filters kept (the logo resets them)
