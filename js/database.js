@@ -8210,4 +8210,15 @@ const AC_DATABASE = [
     "type": "Bag",
     "characters": [1]
   },
+  {
+    "id": 733,
+    "name": "Assassin's Creed: A Walk Through History (1189-1868)",
+    "game": "General",
+    "year": 2016,
+    "category": "Art & Reference",
+    "description": "Nonfiction illustrated guide to the historical periods of the games, from Assassin's Creed to Assassin's Creed Syndicate, written for middle-grade and young adult fans by Rick Barba and published by Scholastic on 25 October 2016. Each period first shows how the games' characters fit into it, then turns to the real history: the Crusades, the Italian Renaissance, Colonial America, the French Revolution and Victorian England, with the true stories behind battles, assassinations and figures such as George Washington, Leonardo da Vinci and Blackbeard. It is illustrated with game art alongside historical artworks, artifacts and photographs. Jacob Frye and Edward Kenway are on the cover. It was announced as Assassin's Creed: Through the Ages. The trade paperback is ISBN 9781338099140; a school-market edition sold through Scholastic's school channels at $9.99 carries ISBN 9781338133769.",
+    "contents": "Paperback book (128 pages, 8 x 10 in)",
+    "type": "Companion Book",
+    "characters": [38, 14]
+  },
 ];

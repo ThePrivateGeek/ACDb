@@ -34,6 +34,7 @@ const AC_THUMBS = new Set([
     "images/art-books/guide-shadows.webp",
     "images/art-books/guide-unity-chalice-initiate.webp",
     "images/art-books/making-of-ac-15th-anniversary-ue.webp",
+    "images/art-books/walk-through-history.webp",
     "images/art-books/world-of-ac-valhalla-journey-north-deluxe.webp",
     "images/art-books/world-of-ac-valhalla-journey-north.webp",
     "images/collectors-editions/ac-anthology.webp",

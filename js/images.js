@@ -626,6 +626,10 @@ const AC_IMAGES = {
         "images/art-books/discovery-book-japon_01.webp",
         "images/art-books/discovery-book-japon_02.webp",
     ],
+    "Assassin's Creed: A Walk Through History (1189-1868)": [
+        "images/art-books/walk-through-history.webp",
+        "images/art-books/walk-through-history_01.webp",
+    ],
     "The Art of Assassin's Creed Mirage": ["images/art-books/art-of-ac-mirage.webp"],
     "The Art of Assassin's Creed Mirage (Deluxe Edition)": [
         "images/art-books/art-of-ac-mirage_deluxe.webp",
