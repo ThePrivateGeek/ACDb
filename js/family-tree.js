@@ -85,7 +85,7 @@
                               // above the line to that row's children (half a ROW_GAP down)
     const TALL = 1.5;         // a tree more than this many windows tall starts closed
 
-    const EMBLEM = '<svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M50 5 L30 55 L5 95 L25 95 L50 55 L75 95 L95 95 L70 55 Z" fill="currentColor"/></svg>';
+    const EMBLEM = '<svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use href="' + A.EMBLEM_HREF + '"/></svg>';
 
     const byId = new Map(CHARACTERS.map(c => [c.id, c]));
     const mean = values => values.reduce((sum, v) => sum + v, 0) / values.length;

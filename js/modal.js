@@ -328,7 +328,7 @@
         const modal = document.getElementById('itemModal');
 
         if (galleryImages.length === 0) {
-            dom.modalImage.innerHTML = '<svg viewBox="0 0 100 100" class="placeholder-icon"><path d="M50 5 L30 55 L5 95 L25 95 L50 55 L75 95 L95 95 L70 55 Z" fill="currentColor"/></svg>';
+            dom.modalImage.innerHTML = '<svg viewBox="0 0 100 100" class="placeholder-icon"><use href="' + A.EMBLEM_HREF + '"/><use href="' + A.EMBLEM_DB_HREF + '"/></svg>';
             modal.classList.remove('landscape');
         } else {
             const src = galleryImages[galleryIndex];
@@ -342,7 +342,7 @@
             };
             img.src = src;
             img.onerror = function () {
-                dom.modalImage.innerHTML = '<svg viewBox="0 0 100 100" class="placeholder-icon"><path d="M50 5 L30 55 L5 95 L25 95 L50 55 L75 95 L95 95 L70 55 Z" fill="currentColor"/></svg>';
+                dom.modalImage.innerHTML = '<svg viewBox="0 0 100 100" class="placeholder-icon"><use href="' + A.EMBLEM_HREF + '"/><use href="' + A.EMBLEM_DB_HREF + '"/></svg>';
             };
             img.style.cursor = 'zoom-in';
             img.addEventListener('click', (e) => {

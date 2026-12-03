@@ -73,6 +73,8 @@ Checks:
              catalog
   preloads   a warning when a script tag in index.html has no preload line
              in the head, or a preload line has no script tag
+  emblem     a warning when the brand mark in images/emblem-festive.svg
+             (the December tab icon) isn't the one in images/emblem.svg
   item pages the pages in item/ and items/ and sitemap.xml match what
              tools/build-item-pages.py would write now: none missing, out
              of date or left over
@@ -744,6 +746,23 @@ def check_script_preloads(warnings):
             warnings.append(f"index.html: the preload line for {href} has no script tag")
 
 
+def check_emblem_copies(warnings):
+    """The brand mark is drawn once, in images/emblem.svg, and every page
+    draws from that file. The December tab icon can't, so
+    images/emblem-festive.svg repeats the path; the two must stay alike."""
+    paths = []
+    for name in ("emblem.svg", "emblem-festive.svg"):
+        file = ROOT / "images" / name
+        if not file.exists():
+            warnings.append(f"images/{name} is missing: the logo or the tab icon won't show")
+            return
+        found = re.search(r'<path\b[^>]*\bd="([^"]+)"', file.read_text(encoding="utf-8"))
+        paths.append(found.group(1) if found else None)
+    if None in paths or paths[0] != paths[1]:
+        warnings.append("images/emblem-festive.svg: its brand mark differs from the one in images/emblem.svg; "
+                        "copy that path's d into it")
+
+
 def check_thumbs(images, errors, warnings):
     advice = "run python3 tools/build-thumbs.py"
     manifest = thumbs.load_manifest()
@@ -937,6 +956,7 @@ def main():
     check_new_image_sizes(errors, warnings)
     check_item_count_claims(items, warnings)
     check_script_preloads(warnings)
+    check_emblem_copies(warnings)
     check_item_pages(errors)
 
     for w in warnings:

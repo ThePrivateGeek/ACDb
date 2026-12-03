@@ -255,7 +255,7 @@
     // Head-and-shoulders portrait (300x400 WebP), or the emblem on a gold
     // tint until the character has one, like an item card without a photo.
     // Next to a visible name, so the alt text stays empty.
-    const EMBLEM = '<svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M50 5 L30 55 L5 95 L25 95 L50 55 L75 95 L95 95 L70 55 Z" fill="currentColor"/></svg>';
+    const EMBLEM = '<svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use href="' + A.EMBLEM_HREF + '"/></svg>';
 
     function portraitHTML(character, cls, lazy) {
         return character.image

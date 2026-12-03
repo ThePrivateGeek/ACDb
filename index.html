@@ -26,7 +26,7 @@
     <meta name="twitter:image" content="https://acdb.theprivategeek.com/images/acdb-og-v4.jpg">
 
     <link rel="canonical" href="https://acdb.theprivategeek.com">
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 5 L30 55 L5 95 L25 95 L50 55 L75 95 L95 95 L70 55 Z' fill='%23c9a84c'/%3E%3C/svg%3E">
+    <link rel="icon" type="image/svg+xml" href="images/emblem.svg">
     <link rel="stylesheet" href="css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -87,8 +87,8 @@
             <a href="./" class="logo-area" id="logoLink">
                 <div class="ac-symbol">
                     <svg viewBox="0 0 100 100" class="ac-logo-svg">
-                        <path d="M50 5 L30 55 L5 95 L25 95 L50 55 L75 95 L95 95 L70 55 Z" fill="currentColor"/>
-                        <!-- Shown in the festive season only; FESTIVE_ICON in js/app.js draws the same hat on the tab's icon -->
+                        <use href="images/emblem.svg#mark"/><use href="images/emblem.svg#db"/>
+                        <!-- Shown in the festive season only; images/emblem-festive.svg has the same hat for the tab's icon -->
                         <g class="festive-hat" transform="rotate(12 50 22)">
                             <path class="festive-hat-cap" d="M35.5 19 C37 4 46 -7 57 -7 C69 -7 79 1 83 13 L76.5 14.5 C73 7 68 4 64.5 6.5 C65 10 65 14 64.5 19 Z"/>
                             <rect class="festive-hat-fur" x="32" y="17" width="36" height="9.5" rx="4.75"/>
@@ -344,12 +344,12 @@
     <main class="main-content">
         <!-- An Easter egg: a search that is a line of the Creed gets the next line here (js/search.js) -->
         <p class="search-reply" id="searchReply" hidden>
-            <svg class="search-reply-mark" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 5 L30 55 L5 95 L25 95 L50 55 L75 95 L95 95 L70 55 Z" fill="currentColor"/></svg>
+            <svg class="search-reply-mark" viewBox="0 0 100 100" aria-hidden="true"><use href="images/emblem.svg#mark"/></svg>
             <span id="searchReplyText"></span>
         </p>
         <!-- Another: while Eagle Vision is on (V, or "eagle vision" in the search; js/app.js) this line names it and is the way out. It floats in the window's bottom left corner, and is here so it comes before the grid for the keyboard and hides with the collection -->
         <p class="search-reply eagle-line" id="eagleLine" hidden>
-            <svg class="search-reply-mark" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 5 L30 55 L5 95 L25 95 L50 55 L75 95 L95 95 L70 55 Z" fill="currentColor"/></svg>
+            <svg class="search-reply-mark" viewBox="0 0 100 100" aria-hidden="true"><use href="images/emblem.svg#mark"/></svg>
             <span>Eagle Vision</span>
             <button type="button" class="link link-quiet" id="eagleOff">Turn off</button>
         </p>
@@ -370,7 +370,7 @@
         </div>
         <div class="no-results" id="noResults" style="display:none;">
             <svg viewBox="0 0 100 100" class="no-results-icon" aria-hidden="true">
-                <path d="M50 5 L30 55 L5 95 L25 95 L50 55 L75 95 L95 95 L70 55 Z" fill="currentColor" opacity="0.2"/>
+                <use href="images/emblem.svg#mark" opacity="0.2"/><use href="images/emblem.svg#db" opacity="0.2"/>
             </svg>
             <p>Nothing is true, everything is permitted... but no items match your search.</p>
             <button class="btn btn-secondary btn-sm" id="clearFilters" type="button">Clear search and filters</button>
@@ -397,7 +397,7 @@
                     <div class="modal-gallery" id="modalGallery">
                         <div class="gallery-image-wrapper" id="modalImage">
                             <svg viewBox="0 0 100 100" class="placeholder-icon">
-                                <path d="M50 5 L30 55 L5 95 L25 95 L50 55 L75 95 L95 95 L70 55 Z" fill="currentColor"/>
+                                <use href="images/emblem.svg#mark"/><use href="images/emblem.svg#db"/>
                             </svg>
                         </div>
                         <button class="gallery-nav gallery-prev" id="galleryPrev" title="Previous image" aria-label="Previous image">
@@ -764,7 +764,7 @@
 
     <!-- Back to Top -->
     <button class="icon-btn back-to-top" id="backToTop" title="Back to top" aria-label="Back to top">
-        <svg viewBox="0 0 100 100" fill="currentColor"><path d="M50 5 L30 55 L5 95 L25 95 L50 55 L75 95 L95 95 L70 55 Z"/></svg>
+        <svg viewBox="0 0 100 100" fill="currentColor"><use href="images/emblem.svg#mark"/></svg>
     </button>
 
     <!-- Each script here has a preload line in the head -->

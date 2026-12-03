@@ -301,6 +301,17 @@
         return `<button class="icon-btn head-card-share" title="${label}" aria-label="${label}">${SHARE_ICON}</button>`;
     }
 
+    // ---- The brand mark ----
+    // Drawn once, in images/emblem.svg: the Assassin insignia (#mark) and
+    // the database that stands in its opening (#db). Markup built in a
+    // script shows the logo with
+    //   <svg viewBox="0 0 100 100"><use href="${ACDB.EMBLEM_HREF}"/><use href="${ACDB.EMBLEM_DB_HREF}"/></svg>
+    // and leaves the second <use> out where the mark is drawn smaller than
+    // about 40 px (DESIGN.md, "Icons"). It takes the colour of the text
+    // around it.
+    const EMBLEM_HREF = 'images/emblem.svg#mark';
+    const EMBLEM_DB_HREF = 'images/emblem.svg#db';
+
     // ---- Empty state (DESIGN.md, "Empty state") ----
     // What a searched or filtered list shows when nothing matches: the
     // emblem, the Creed line and "Clear search and filters". The same markup
@@ -312,7 +323,7 @@
         return `
             <div class="no-results">
                 <svg viewBox="0 0 100 100" class="no-results-icon" aria-hidden="true" focusable="false">
-                    <path d="M50 5 L30 55 L5 95 L25 95 L50 55 L75 95 L95 95 L70 55 Z" fill="currentColor" opacity="0.2"/>
+                    <use href="${EMBLEM_HREF}" opacity="0.2"/><use href="${EMBLEM_DB_HREF}" opacity="0.2"/>
                 </svg>
                 <p>Nothing is true, everything is permitted... but no ${things} match your ${by}.</p>
                 <button class="btn btn-secondary btn-sm" type="button" ${clearAttr}>Clear search and filters</button>
@@ -345,6 +356,8 @@
     A.canWebShare = canWebShare;
     A.shareLink = shareLink;
     A.headShareHTML = headShareHTML;
+    A.EMBLEM_HREF = EMBLEM_HREF;
+    A.EMBLEM_DB_HREF = EMBLEM_DB_HREF;
     A.noResultsHTML = noResultsHTML;
 
 })();

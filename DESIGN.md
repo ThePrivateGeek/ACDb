@@ -401,7 +401,7 @@ Small surprises for fans, never needed to use the site. Keep them few, spoiler-f
 From 1 December to 5 January, by the visitor's own calendar, `init()` puts `.festive` on `<html>` (`isFestive` in `js/app.js`) and the header dresses up. It switches itself on and off, stores nothing, and like the Easter eggs stays out of the feature list and the changelog. Only the app (`index.html`) does it: the privacy page, the 404 page and the item pages keep the plain logo and icon.
 
 - **The hat:** a red hat with white fur and a bobble, tilted on the emblem's peak: `g.festive-hat` inside the logo's SVG, hidden outside the season. Its tip pokes out of the emblem's box (`overflow: visible`), so the logo keeps its size and place. The red is a literal, as the logo's colours may be ([section 11](#11-allowed-exceptions)); it is an illustration, not a danger colour.
-- **The tab icon** wears the same hat: `FESTIVE_ICON` in `js/app.js` replaces the icon link's address, drawn in a box a little larger than the emblem's so the hat fits. The hat's shapes are written twice (there and in `index.html`); change both.
+- **The tab icon** wears the same hat: in the season `js/app.js` points the icon link at `images/emblem-festive.svg`, the brand mark and the hat in a box a little larger than the emblem's so the hat fits. The hat's shapes are written twice (there and in `index.html`); change both.
 - **The flurry:** as the page opens, snow falls in the header for eight seconds and stops. `div.festive-snow` (`aria-hidden`, first in the header) holds two sheets of flakes that slide down once, behind the header's contents, thinning out towards the bottom edge. It plays once per page load, never loops, and never falls over the collection. Under reduced motion it is left out.
 - **The drifts:** while the flurry falls, low drifts of snow fade in along the header's bottom edge (`.main-header::after`), and the edge itself turns frosty (`--snow` mixed into `--line`). They stay for the visit. Wide and low on purpose: small bumps on a white line looked like a rendering fault.
 - **Nothing moves or takes room:** the header's height is the same in and out of the season, so the toolbar and the grid stay where they are.
@@ -483,7 +483,7 @@ From 1 December to 5 January, by the visitor's own calendar, `init()` puts `.fes
 ```html
 <div class="no-results">
   <svg viewBox="0 0 100 100" class="no-results-icon" aria-hidden="true" focusable="false">
-    <path d="M50 5 L30 55 L5 95 L25 95 L50 55 L75 95 L95 95 L70 55 Z" fill="currentColor" opacity="0.2"/>
+    <use href="images/emblem.svg#mark" opacity="0.2"/><use href="images/emblem.svg#db" opacity="0.2"/>
   </svg>
   <p>Nothing is true, everything is permitted... but no games match your search.</p>
   <button class="btn btn-secondary btn-sm" type="button" data-games-clear>Clear search and filters</button>
@@ -577,7 +577,19 @@ Anonymous counts from the Worker's `/item-stats`, read once per page load by `js
 - Icons are inline SVG, `viewBox="0 0 24 24"`, `fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"`. They take their colour from the text.
 - No icon fonts or libraries.
 - A decorative icon gets `aria-hidden="true"`. An icon-only control gets an `aria-label` on the control.
-- The Assassin emblem (`M50 5 L30 55 L5 95 L25 95 L50 55 L75 95 L95 95 L70 55 Z`, viewBox 0 0 100 100) is the brand mark: logo, favicon, footer watermark and Back to Top.
+- The brand mark is the Assassin insignia with a database, two discs, standing in its opening: logo, favicon, footer watermark, Back to Top, the empty state and every placeholder.
+  - **Drawn once, in `images/emblem.svg`,** in `viewBox="0 0 100 100"`: `#mark` is the insignia, the blades (peak at 50, 5) and the arc beneath them (bottom at 50, 95); `#db` is the database. A new logo is a change to that file and to `images/emblem-festive.svg`, nothing else.
+  - **Showing it:** `<svg viewBox="0 0 100 100"><use href="images/emblem.svg#mark"/><use href="images/emblem.svg#db"/></svg>`. It takes the colour of the text around it, so set `color` on the `<svg>` or a parent; `opacity` goes on both `<use>`s.
+  - **With the database or without:** the discs blur into a dot when small, so the second `<use>` is left out wherever the mark is drawn under about 40 px or its size varies.
+    - With: the header logo on every page, the empty state, an item without a photo (card and item window) and the 404 page's mark.
+    - Without: Back to Top, the Creed and Eagle Vision lines' mark, and a character without a portrait (it shrinks with the family tree).
+  - **Where the address comes from:**
+    - `index.html` and `privacy.html` write the address as above. `404.html` and the generated pages start it with `/`, since they are served from other folders.
+    - Markup built in a script uses `ACDB.EMBLEM_HREF` and `ACDB.EMBLEM_DB_HREF` (`js/utils.js`) for the two addresses.
+    - Opened by itself the file is gold, and decides about the database itself: shown when drawn larger than 64 px (the footer watermark, a CSS background), left out at 64 px and under (the tab icon, `<link rel="icon" href="images/emblem.svg">`).
+    - Never paste the path into a page, a script or the stylesheet again.
+  - **The one other copy** is `images/emblem-festive.svg`, the December tab icon: a tab icon can't draw from another file. It has `#mark` and the hat, no database. The validator warns when its path differs.
+  - It is drawn heavier than Ubisoft's own so it holds at 48 px and below. Keep the peak at (50, 5): the festive hat sits on it.
 
 ## 7. Patterns
 
@@ -830,6 +842,12 @@ Owner decisions this book rests on, so they aren't reopened:
   - "Most wished for" waits: on 1 Dec 2026 only 2 of the 14 signed-in collectors used the wishlist, so no item reached 3 and the list would have opened empty. The Worker already counts wishlists, so showing them later is a site change only.
   - "Least owned" was dropped: with about 700 of 730 items in nobody's collection, it would be a list of ties at zero. It may come back once there are many more collectors.
   - On the leaderboard, under the collectors, rather than on the collection: it is about everyone, like the board. The counts are not live: the Worker and the browser each keep them for ten minutes.
+- **3 Dec 2026, the logo:** the brand mark became the Assassin insignia itself, blades and arc, in place of the plain chevron that only hinted at it. The owner checked that drawing and using the insignia is fine with Ubisoft, and picked the bold drawing out of four (blades alone, an angular one, bold, and one faithful to the original).
+  - Bold rather than faithful: the original's slim legs and thin arc look wiry in the 48 px header. In a 16 px browser tab the arc all but disappears and the mark reads as a small spade; accepted.
+  - It keeps the chevron's box and peak, so nothing around it moved and the festive hat fits as it did.
+  - The same day the drawing moved into a file of its own, `images/emblem.svg`, which every page draws from. It had been pasted into about 25 places, and changing it rewrote every item page. The cost, accepted: the logo comes in a small request of its own, and is missing from a page opened straight from disk (use `tools/serve.py`).
+- **3 Dec 2026, the database in the logo:** the owner's idea: a database symbol in the insignia's opening, so the mark says both halves of the name. Out of four drawings the owner picked two thick discs: three discs, an outline and a version with opened blades all closed up or thinned out at the header's 48 px.
+  - It is left out of the small marks (the tab icon, Back to Top, the 16 px line marks), where it is a dot that only muddies the opening. Claude's recommendation, built without an explicit yes; reopen it if the owner wants the database everywhere.
 - **2 Dec 2026, the festive season:** the owner's idea: a Christmas hat on the logo, and a little frost or snow.
   - The season is 1 December to 5 January (Twelfth Night), and the tab icon wears the hat too; both the owner's calls.
   - The snow stays in the header: a flurry as the page opens, then drifts left on the bottom edge. Snow falling over the collection for a whole visit would sit between the visitor and the cards, and anything that keeps moving needs a pause control.

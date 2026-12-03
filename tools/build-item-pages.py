@@ -196,8 +196,7 @@ CSP = ("default-src 'self'; script-src 'self' https://static.cloudflareinsights.
        "base-uri 'none'; form-action 'none'; style-src 'self' https://fonts.googleapis.com 'unsafe-inline'; "
        "font-src https://fonts.gstatic.com; img-src 'self' data:; "
        "connect-src 'self' https://cloudflareinsights.com https://static.cloudflareinsights.com")
-FAVICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath "
-           "d='M50 5 L30 55 L5 95 L25 95 L50 55 L75 95 L95 95 L70 55 Z' fill='%23c9a84c'/%3E%3C/svg%3E")
+FAVICON = "/images/emblem.svg"   # the brand mark; the header draws from the same file
 
 HEAD = """<!DOCTYPE html>
 <html lang="en">
@@ -240,7 +239,7 @@ HEAD = """<!DOCTYPE html>
             <a href="/" class="logo-area">
                 <div class="ac-symbol">
                     <svg viewBox="0 0 100 100" class="ac-logo-svg" aria-hidden="true">
-                        <path d="M50 5 L30 55 L5 95 L25 95 L50 55 L75 95 L95 95 L70 55 Z" fill="currentColor"/>
+                        <use href="/images/emblem.svg#mark"/><use href="/images/emblem.svg#db"/>
                     </svg>
                 </div>
                 <div class="logo-text">
