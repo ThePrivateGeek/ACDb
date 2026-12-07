@@ -32,6 +32,7 @@ const AC_THUMBS = new Set([
     "images/art-books/guide-rogue.webp",
     "images/art-books/guide-shadows-ce.webp",
     "images/art-books/guide-shadows.webp",
+    "images/art-books/guide-syndicate-ce.webp",
     "images/art-books/guide-unity-chalice-initiate.webp",
     "images/art-books/making-of-ac-15th-anniversary-ue.webp",
     "images/art-books/walk-through-history.webp",
