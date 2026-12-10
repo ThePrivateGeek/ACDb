@@ -8265,4 +8265,26 @@ const AC_DATABASE = [
     "type": "TUBBZ",
     "characters": [30]
   },
+  {
+    "id": 738,
+    "name": "Assassin's Creed: Animus - Standard Edition",
+    "game": "General",
+    "year": 2026,
+    "category": "Board & Card Games",
+    "description": "Competitive board game from Mantic Games in which each player relives one Assassin's memories on their own era board, moving through historic locations, gaining equipment and taking on targets drawn from a shared Memory deck. Every assassination is a stealth or combat challenge that rivals can make harder with Animus cards, and failure costs desync. The game ends when a player has eliminated four targets, and the highest score earns the title of Master Assassin. The Standard Edition covers four eras, each with a sculpted plastic bust: Assassin's Creed (Altaïr), Assassin's Creed II (Ezio), Assassin's Creed III (Connor) and Valhalla (Eivor). Designed by Jack Caesar for 2-4 players aged 12+, about 30 minutes or more a game. Funded on Kickstarter in 2025 and released in 2026 at £40 / US$65.",
+    "contents": "4 Assassin busts (Altaïr, Ezio, Connor, Eivor), 4 player boards, 100 Memory cards, 64 Assassin cards, 30 Animus cards, Animus Cloud, 4 score markers, 4 reference booklets, 35 desync tokens",
+    "type": "Board Game",
+    "characters": [2, 1, 16, 32]
+  },
+  {
+    "id": 739,
+    "name": "Assassin's Creed: Animus - Limited Collector's Edition",
+    "game": "General",
+    "year": 2026,
+    "category": "Board & Card Games",
+    "description": "Limited Collector's Edition of Mantic Games' Assassin's Creed: Animus, the competitive board game in which each player relives an Assassin's memories and races to eliminate four targets. It comes in the Master Assassin's chest, a storage box modelled on an Assassin's chest with pull-out drawers, and covers ten eras with 16 sculpted plastic busts: Altaïr, Ezio, Connor, Aveline, Edward, Adéwalé, Arno, Evie, Jacob, Bayek, Kassandra, Alexios, Eivor (female and male), Naoe and Yasuke. It adds a Special Event deck, acrylic desync tokens in a cloth bag, a metal Piece of Eden first-player coin and a 3D Animus card holder. Designed by Jack Caesar for 2-4 players aged 12+. Released in October 2026 at £175; no edition size was announced.",
+    "contents": "Master Assassin's chest with drawers, 16 Assassin busts, 10 Assassin player boards, character booklets and cards for 16 Assassins, Animus cards, Subject 16 cards, Special Event cards, central scoring board, acrylic desync tokens, cloth bag, metal Piece of Eden first-player coin, 3D Animus card holder, rulebook",
+    "type": "Board Game",
+    "characters": [2, 1, 16, 19, 14, 18, 36, 39, 38, 26, 30, 31, 32, 45, 46]
+  },
 ];

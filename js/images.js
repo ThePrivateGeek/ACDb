@@ -1572,6 +1572,17 @@ const AC_IMAGES = {
         "images/other/ac-bov-apocalypse.webp",
         "images/other/ac-bov-apocalypse_01.webp",
     ],
+    "Assassin's Creed: Animus - Standard Edition": [
+        "images/other/mantic-ac-animus-standard.webp",
+        "images/other/mantic-ac-animus-standard_01.webp",
+        "images/other/mantic-ac-animus-standard_02.webp",
+    ],
+    "Assassin's Creed: Animus - Limited Collector's Edition": [
+        "images/other/mantic-ac-animus-collectors.webp",
+        "images/other/mantic-ac-animus-collectors_01.webp",
+        "images/other/mantic-ac-animus-collectors_02.webp",
+        "images/other/mantic-ac-animus-collectors_03.webp",
+    ],
     "Assassin's Creed: Assassin or Templar? (300 Questions)": ["images/other/ac-assassin-or-templar.webp"],
     "Assassin's Creed: The Last Quest of Leonardo da Vinci (Escape Game)": [
         "images/other/ac-escape-game-leonardo.webp",

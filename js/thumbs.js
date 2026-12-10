@@ -233,6 +233,8 @@ const AC_THUMBS = new Set([
     "images/other/leap-into-history-vinyl.webp",
     "images/other/lootcrate-black-flag-flask.webp",
     "images/other/lootcrate-shot-glass-set.webp",
+    "images/other/mantic-ac-animus-collectors.webp",
+    "images/other/mantic-ac-animus-standard.webp",
     "images/other/mcfarlane-cane-sword.webp",
     "images/other/mcfarlane-hidden-blade-movie.webp",
     "images/other/mcfarlane-hidden-blade-syndicate.webp",
