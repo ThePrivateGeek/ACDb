@@ -1620,6 +1620,18 @@ const AC_IMAGES = {
         "images/other/ac-revelations-playing-cards-light_05.webp",
         "images/other/ac-revelations-playing-cards-light_06.webp",
     ],
+    "Room One Assassin's Creed Legacy Playing Cards (Version I)": [
+        "images/other/room-one-ac-legacy-cards-v1.webp",
+        "images/other/room-one-ac-legacy-cards-v1_01.webp",
+        "images/other/room-one-ac-legacy-cards-v1_02.webp",
+        "images/other/room-one-ac-legacy-cards-v1_03.webp",
+    ],
+    "Room One Assassin's Creed Legacy Playing Cards (Version II)": [
+        "images/other/room-one-ac-legacy-cards-v2.webp",
+        "images/other/room-one-ac-legacy-cards-v2_01.webp",
+        "images/other/room-one-ac-legacy-cards-v2_02.webp",
+        "images/other/room-one-ac-legacy-cards-v2_03.webp",
+    ],
 
     // ── Puzzles ──
     "Good Loot Gaming Puzzle: Assassin's Creed Legacy (1000 pieces)": [

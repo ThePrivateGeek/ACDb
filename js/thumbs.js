@@ -270,6 +270,8 @@ const AC_THUMBS = new Set([
     "images/other/ravenforge-shadows-flask.webp",
     "images/other/ravenforge-yasuke-wakizashi.webp",
     "images/other/risk-assassins-creed.webp",
+    "images/other/room-one-ac-legacy-cards-v1.webp",
+    "images/other/room-one-ac-legacy-cards-v2.webp",
     "images/other/stratego-assassins-creed.webp",
     "images/other/syndicate-cane-handle-power-bank.webp",
     "images/other/trefl-ac-movie-kolaz.webp",

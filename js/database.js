@@ -8287,4 +8287,26 @@ const AC_DATABASE = [
     "type": "Board Game",
     "characters": [2, 1, 16, 19, 14, 18, 36, 39, 38, 26, 30, 31, 32, 45, 46]
   },
+  {
+    "id": 740,
+    "name": "Room One Assassin's Creed Legacy Playing Cards (Version I)",
+    "game": "General",
+    "year": 2024,
+    "category": "Board & Card Games",
+    "description": "Luxury playing cards from Room One, officially licensed by Ubisoft, in four editions: Black Signature, White Signature, Black Hidden Blade and White Hidden Blade. Each deck has 55 custom cards. The court cards are twelve Assassins (Altaïr, Ezio, Shao Jun, Adéwalé, Edward, Bayek, Aveline, Connor, Arno, Kassandra, Evie and Jacob), the pips are drawn from franchise symbols, and a running Assassin in the card corners moves when the deck is riffled. The Signature Editions come in a layered 3D tuck box showing Ezio on the rooftops of Florence with the Duomo behind him, have patterned gilded edges and are limited to 2,500 decks per colour; the Hidden Blade Editions come in a tuck box with a pull-out paper hidden blade inside an embossed slipcase. Funded on Kickstarter in October 2024 and released that December, at US$16 a Hidden Blade deck and US$28 a Signature deck. Also sold in sets with a gold and silver collector's coin, including the six-deck Half Brick Set.",
+    "contents": "Four 55-card decks (Black Signature, White Signature, Black Hidden Blade, White Hidden Blade), sold singly or in sets with a collector's coin",
+    "type": "Card Game",
+    "characters": [2, 1, 42, 18, 14, 26, 19, 16, 36, 30, 39, 38]
+  },
+  {
+    "id": 741,
+    "name": "Room One Assassin's Creed Legacy Playing Cards (Version II)",
+    "game": "General",
+    "year": 2026,
+    "category": "Board & Card Games",
+    "description": "Second series of Room One's officially licensed Assassin's Creed playing cards: a remastered, recoloured version of the first, with the same twelve Assassins on the court cards (Altaïr, Ezio, Shao Jun, Adéwalé, Edward, Bayek, Aveline, Connor, Arno, Kassandra, Evie and Jacob), in four editions: Onyx Signature, Garnet Signature, Onyx Hidden Blade and Garnet Hidden Blade. Each deck has 55 custom cards with cold-foil details. The Signature Editions have holographic gilded edges in onyx black or garnet red and a layered 3D tuck box showing Ezio climbing a window by moonlight in Venice; the Hidden Blade Editions have a two-way back and a tuck box with a pull-out paper hidden blade inside an embossed slipcase listing the twelve Assassins. The Collector's Set holds one of each deck with a two-tone collector's coin and a numbered certificate of authenticity in a wooden box; the Half-Brick Set adds a second of each Hidden Blade deck. Funded on Kickstarter in November 2025 and released in early 2026, at US$16 a Hidden Blade deck, US$28 a Signature deck and US$99 for the Collector's Set.",
+    "contents": "Four 55-card decks (Onyx Signature, Garnet Signature, Onyx Hidden Blade, Garnet Hidden Blade), sold singly or in sets; the Collector's Set adds a collector's coin, wooden box and certificate of authenticity",
+    "type": "Card Game",
+    "characters": [2, 1, 42, 18, 14, 26, 19, 16, 36, 30, 39, 38]
+  },
 ];
