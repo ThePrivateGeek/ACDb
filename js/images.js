@@ -145,6 +145,12 @@ const AC_IMAGES = {
     // ── PureArts Statues and replicas ──
     "PureArts Animus Altair 1/4 Scale Statue": ["images/statues/purearts-animus-altair-1-4.webp"],
     "PureArts Prestige Line Altair Ibn-La'Ahad 1/2 Scale Statue": ["images/statues/purearts-prestige-altair-1-2.webp"],
+    "PureArts Prestige Line Edward Kenway 1/2 Scale Statue": [
+        "images/statues/purearts-prestige-edward-1-2.webp",
+        "images/statues/purearts-prestige-edward-1-2_01.webp",
+        "images/statues/purearts-prestige-edward-1-2_02.webp",
+        "images/statues/purearts-prestige-edward-1-2_03.webp",
+    ],
     "PureArts Animus Ezio 1/4 Scale Statue": ["images/statues/purearts-animus-ezio-1-4.webp"],
     "PureArts Animus Connor 1/4 Scale Statue (Exclusive Edition)": ["images/statues/purearts-animus-connor-1-4.webp"],
     "PureArts Animus Edward Kenway 1/4 Scale Statue (Exclusive Edition)": ["images/statues/purearts-animus-edward-1-4.webp"],
@@ -227,6 +233,12 @@ const AC_IMAGES = {
     "PureArts Qlectors Assassin's Creed Black Flag Edward Kenway PVC Figure": [
         "images/statues/purearts-qlectors-adward-resynced.webp",
         "images/statues/purearts-qlectors-adward-resynced_01.webp",
+    ],
+    "PureArts x Daytoner Master 9 Eyes 1/12 Scale Vinyl Art Toy (Assassin's Creed Shadows)": [
+        "images/statues/purearts-daytoner-master-9-eyes.webp",
+        "images/statues/purearts-daytoner-master-9-eyes_01.webp",
+        "images/statues/purearts-daytoner-master-9-eyes_02.webp",
+        "images/statues/purearts-daytoner-master-9-eyes_03.webp",
     ],
 
     // ── Ubicollectibles Figurines ──
@@ -836,6 +848,18 @@ const AC_IMAGES = {
     "YouTooz Assassin's Creed #3 - Naoe": [
         "images/statues/youtooz-ac-3-naoe.webp",
         "images/statues/youtooz-ac-3-naoe_01.webp",
+    ],
+    "TUBBZ Assassin's Creed #1 - Ezio Auditore (First Edition)": [
+        "images/statues/tubbz-ezio-first-edition.webp",
+        "images/statues/tubbz-ezio-first-edition_01.webp",
+        "images/statues/tubbz-ezio-first-edition_02.webp",
+        "images/statues/tubbz-ezio-first-edition_03.webp",
+    ],
+    "TUBBZ Assassin's Creed #2 - Kassandra (First Edition)": [
+        "images/statues/tubbz-kassandra-first-edition.webp",
+        "images/statues/tubbz-kassandra-first-edition_01.webp",
+        "images/statues/tubbz-kassandra-first-edition_02.webp",
+        "images/statues/tubbz-kassandra-first-edition_03.webp",
     ],
     "Eivor Mystery Statuette (Qisahn Pre-Order Bonus)": ["images/statues/qisahn-eivor-mystery-statuette.webp"],
 

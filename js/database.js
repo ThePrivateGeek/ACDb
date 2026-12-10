@@ -8221,4 +8221,48 @@ const AC_DATABASE = [
     "type": "Companion Book",
     "characters": [38, 14]
   },
+  {
+    "id": 734,
+    "name": "PureArts Prestige Line Edward Kenway 1/2 Scale Statue",
+    "game": "Assassin's Creed Black Flag Resynced",
+    "year": 2027,
+    "category": "Statue",
+    "description": "Premium 1/2 scale statue of Edward Kenway for Assassin's Creed Black Flag Resynced, the third in PureArts' Prestige Line after Ezio and Altaïr. He stands on a sculpted Jackdaw-inspired base carrying the Black Flag skull crest, holding a flintlock pistol in one hand and a cutlass in the other. Silicone skin, glass eyes and individually punched hair, with a tailored outfit of fabric, leather and metal. 110 cm (43\") tall, 39 cm wide and 36 cm deep, weighing about 19 kg. Limited to 500 pieces, each with a numbered base plate and a certificate of authenticity with the matching number. Pre-orders opened in July 2026 at US$2,999; delivery is estimated for the second quarter of 2027.",
+    "contents": "1/2 scale polyresin statue with silicone head and fabric and leather outfit, cutlass, flintlock pistol, numbered certificate of authenticity",
+    "type": "PureArts",
+    "characters": [14]
+  },
+  {
+    "id": 735,
+    "name": "PureArts x Daytoner Master 9 Eyes 1/12 Scale Vinyl Art Toy (Assassin's Creed Shadows)",
+    "game": "Assassin's Creed Shadows",
+    "year": 2025,
+    "category": "Figurine",
+    "description": "Designer vinyl art toy of Master 9 Eyes (M9E), the chunky futuristic samurai created by the artist Daytoner, in an Assassin's Creed Shadows colourway: a red and black puffer jacket covered in Assassin insignia, with a katana backpack whose panel shows artwork of Naoe and Yasuke and their names in Japanese. Six samurai swords fit in his hands or the backpack. 1/12 scale, about 15 cm (5.9\") tall and 28 cm wide, on a black display base. Made by PureArts with Daytoner and sold in a lidded box marked \"M9E Prototype Edition, Ubisoft + Daytoner\". Released in 2025 at US$150 as a limited edition; the edition size was never announced.",
+    "contents": "Vinyl figure, display base, six swords, lidded box",
+    "type": "PureArts",
+    "characters": [45, 46]
+  },
+  {
+    "id": 736,
+    "name": "TUBBZ Assassin's Creed #1 - Ezio Auditore (First Edition)",
+    "game": "Assassin's Creed II",
+    "year": 2025,
+    "category": "Figurine",
+    "description": "TUBBZ cosplaying rubber duck by Numskull Designs dressed as Ezio Auditore da Firenze, in his white hood, red sash and brown half-cape, with both hidden blades out. About 9 cm (3.5\") tall, in PVC. Sold in a branded bathtub display box labelled #1, the first Assassin's Creed TUBBZ; a limited First Edition run with \"First Edition\" stamped on the base. Announced in October 2025 at £19.99 / US$24.99.",
+    "contents": "PVC duck figure in a bathtub display box, with printed base and First Edition sticker",
+    "type": "TUBBZ",
+    "characters": [1]
+  },
+  {
+    "id": 737,
+    "name": "TUBBZ Assassin's Creed #2 - Kassandra (First Edition)",
+    "game": "Assassin's Creed Odyssey",
+    "year": 2025,
+    "category": "Figurine",
+    "description": "TUBBZ cosplaying rubber duck by Numskull Designs dressed as Kassandra, in Spartan armour and a red cape, with her braid, a sword on her back and her eagle Ikaros perched on her wing. About 9 cm (3.5\") tall, in PVC. Sold in a branded bathtub display box labelled #2, the second Assassin's Creed TUBBZ after Ezio; a limited First Edition run. Announced in December 2025 at £19.99 / US$24.99.",
+    "contents": "PVC duck figure in a bathtub display box, with printed base and First Edition sticker",
+    "type": "TUBBZ",
+    "characters": [30]
+  },
 ];
