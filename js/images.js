@@ -638,6 +638,12 @@ const AC_IMAGES = {
         "images/art-books/discovery-book-japon_01.webp",
         "images/art-books/discovery-book-japon_02.webp",
     ],
+    "Assassin's Creed: Le cahier de vacances": [
+        "images/art-books/larousse-cahier-de-vacances.webp",
+        "images/art-books/larousse-cahier-de-vacances_01.webp",
+        "images/art-books/larousse-cahier-de-vacances_02.webp",
+        "images/art-books/larousse-cahier-de-vacances_03.webp",
+    ],
     "Assassin's Creed: A Walk Through History (1189-1868)": [
         "images/art-books/walk-through-history.webp",
         "images/art-books/walk-through-history_01.webp",
@@ -1204,6 +1210,13 @@ const AC_IMAGES = {
     "Assassin's Creed: The Piano Collection Vinyl": [
         "images/other/ac-piano-collection-vinyl.webp",
         "images/other/ac-piano-collection-vinyl_01.webp",
+        "images/other/ac-piano-collection-vinyl_02.webp",
+    ],
+    "Assassin's Creed: The Piano Collection Deluxe Edition Vinyl (2LP)": [
+        "images/other/ac-piano-collection-deluxe-2lp.webp",
+        "images/other/ac-piano-collection-deluxe-2lp_01.webp",
+        "images/other/ac-piano-collection-deluxe-2lp_02.webp",
+        "images/other/ac-piano-collection-deluxe-2lp_03.webp",
     ],
     "Assassin's Creed Mirage: Original Soundtrack Vinyl": [
         "images/other/ac-mirage-ost-vinyl.webp",
@@ -1643,6 +1656,12 @@ const AC_IMAGES = {
         "images/other/room-one-ac-legacy-cards-v2_01.webp",
         "images/other/room-one-ac-legacy-cards-v2_02.webp",
         "images/other/room-one-ac-legacy-cards-v2_03.webp",
+    ],
+    "Gold & Crystal: The Lost Treasure of Edward Kenway": [
+        "images/other/unsolved-gold-and-crystal.webp",
+        "images/other/unsolved-gold-and-crystal_01.webp",
+        "images/other/unsolved-gold-and-crystal_02.webp",
+        "images/other/unsolved-gold-and-crystal_03.webp",
     ],
 
     // ── Puzzles ──

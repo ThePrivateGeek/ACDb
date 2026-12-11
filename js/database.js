@@ -4574,8 +4574,8 @@ const AC_DATABASE = [
     "game": "General",
     "year": 2026,
     "category": "Music",
-    "description": "Vinyl release of piano arrangements of iconic Assassin's Creed themes. Published by Black Screen Records.",
-    "contents": "Vinyl LP with piano arrangements",
+    "description": "Standard edition of The Piano Collection: 10 themes from across the series played by Nicolas Horvath on a 1928 Steinway Model A once owned by Nadia Boulanger, from the collection of the Musée de la musique in Paris, recorded at the Philharmonie de Paris in September 2025. Arranged for solo piano by Julie Lamontagne. Side A: Ezio's Family, Paris Suite, Florence Suite, Wessex Suite and Revelations; side B: Boston Suite, Black Flag, Unity, Baghdad Suite and America, with music by Jesper Kyd, Lorne Balfe, Brian Tyler, Chris Tilton, Sarah Schachner, Brendan Angelides and Sherine Tohamy. Harmonia Mundi HMM 335395, released on 22 May 2026 (EAN 3149020957318). A Deluxe Edition 2LP with 19 tracks followed in June 2026.",
+    "contents": "One 180 g black vinyl LP (10 tracks, 41 minutes)",
     "type": "Vinyl Soundtrack"
   },
   {
@@ -8375,5 +8375,37 @@ const AC_DATABASE = [
     "contents": "LED lantern (14 x 14 x 25 cm), power cable with on/off switch",
     "type": "Lamp",
     "characters": [45, 46]
+  },
+  {
+    "id": 748,
+    "name": "Gold & Crystal: The Lost Treasure of Edward Kenway",
+    "game": "Assassin's Creed Black Flag Resynced",
+    "year": 2026,
+    "category": "Board & Card Games",
+    "description": "Real-world treasure hunt by Unsolved Hunts, made with Ubisoft for Assassin's Creed Black Flag Resynced. In the 18th century Edward Kenway went looking for Eldoria, a lost island said to hold a crystal skull and a mountain of gold; Abstergo reopens the case and the player, as an Abstergo operative, works through 15 riddles of rising difficulty to find the exact spot. The riddles are solved at home with the box and an online interface, and the first player to pinpoint the spot wins a real chest buried in the Caribbean: gold coins minted for the hunt and a hand-carved rock-crystal skull set with a fire opal, together worth about US$500,000. The hunt opened in November 2026 and is expected to run for years. French language, for ages 18 and up. Released in French shops on 27 November 2026 at €44.90 (EAN 3760423960127). Unsolved Hunts also sold it directly in tiers up to the €199.99 \"Seigneur Pirate\" pack, which adds a notebook, a Kenway flag, a replica hunt coin, a seal and calligraphy set and two non-Assassin's Creed games.",
+    "contents": "Box with the 15 riddles on parchment, map of the Caribbean, message in a bottle with an encrypted message, Project Eldoria file, access to the online interface",
+    "type": "Board Game",
+    "characters": [14]
+  },
+  {
+    "id": 749,
+    "name": "Assassin's Creed: The Piano Collection Deluxe Edition Vinyl (2LP)",
+    "game": "General",
+    "year": 2026,
+    "category": "Music",
+    "description": "Deluxe edition of The Piano Collection: 19 themes from across the series played by Nicolas Horvath on a 1928 Steinway Model A once owned by Nadia Boulanger, from the collection of the Musée de la musique in Paris, recorded at the Philharmonie de Paris in September 2025. Arranged for solo piano by Julie Lamontagne. Music by Jesper Kyd, Lorne Balfe, Brian Tyler, Chris Tilton, Sarah Schachner, Austin Wintory, The Flight, Mike Georgiades, Brendan Angelides, Sherine Tohamy and Stephanie Economou, from Ezio's Family and the Florence, Rome, Paris, London, Boston and Iga suites to the Black Flag, Valhalla and Ragnarök suites. Two 180 g black LPs in a gold-crested gatefold sleeve with liner notes inside; sides A and B match the 10-track standard LP. Harmonia Mundi HMM 3353952, released on 26 June 2026 (EAN 3149020958520).",
+    "contents": "Two 180 g black vinyl LPs (19 tracks, 82 minutes) in a gatefold sleeve with liner notes",
+    "type": "Vinyl Soundtrack"
+  },
+  {
+    "id": 750,
+    "name": "Assassin's Creed: Le cahier de vacances",
+    "game": "General",
+    "year": 2026,
+    "category": "Art & Reference",
+    "description": "French-language holiday activity book for adults from Larousse, with a double page for each game from Assassin's Creed (2007) to Shadows, each with its own era and region, from Egypt and Greece to Renaissance Italy, revolutionary Paris, Victorian London and feudal Japan. More than 200 quizzes and games: history and game quizzes, crosswords, mazes, sudoku and matching exercises, with a history note and a \"Making of\" note on each spread, Ubisoft artwork throughout and the answers at the back. Texts by Clément Bouhélier. Published on 6 May 2026 at €6.95 (ISBN 9782036091030).",
+    "contents": "Paperback activity book (64 pages, 19.5 x 27 cm), French language",
+    "type": "Companion Book",
+    "characters": [26, 30, 45, 46, 2, 1, 17, 19]
   },
 ];
