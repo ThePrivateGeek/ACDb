@@ -8408,4 +8408,27 @@ const AC_DATABASE = [
     "type": "Companion Book",
     "characters": [26, 30, 45, 46, 2, 1, 17, 19]
   },
+  {
+    "id": 751,
+    "name": "Assassin's Creed: Dynasty (Novel)",
+    "game": "General",
+    "year": 2024,
+    "category": "Novel",
+    "description": "Chinese novelisation of the Assassin's Creed: Dynasty manhua by Xu Xianzhe and Zhang Xiao, written by Fengdiuzi (疯丢子) and officially licensed by Ubisoft, with dozens of illustrations by the manhua's artists. In 755 An Lushan's rebellion sweeps across Hebei and Luoyang while Yang Guozhong's secret court faction, the Golden Turtle Pouch, has loyal generals executed. Li E, a crossbowman of the Anxi army taken in by the Hidden Ones after the Battle of Talas, returns to the Central Plains, fights beside the Yan family and other Tang loyalists, and is guided by the sword saint Pei Min to a hidden armoury that turns the war; Li Bai, Abe no Nakamaro and Yan Zhenqing also appear. Published as 刺客信条：王朝 in two paperback volumes by Beijing United Publishing (Lianhe Diyin imprint) in October 2024, at 99 yuan for the set (ISBN 9787559677662), with a poster and two bookmarks. Chinese language only.",
+    "contents": "Two paperback volumes (Simplified Chinese, 608 pages in all), poster, two bookmarks",
+    "type": "Novel",
+    "series": "Assassin's Creed: Dynasty",
+    "characters": [74, 226, 227]
+  },
+  {
+    "id": 752,
+    "name": "Displate Limited Edition: Under The Black Flag",
+    "game": "Assassin's Creed Black Flag Resynced",
+    "year": 2026,
+    "category": "Home Decor",
+    "description": "Numbered limited edition metal poster from Displate, officially licensed for Assassin's Creed Black Flag Resynced: Edward Kenway swings down on a rope, sword drawn, onto the burning deck of a ship in the middle of a boarding fight, under a fiery orange and blue sky. Edward, the ship and the fighters are 3D-printed in raised relief, with matte-textured details, a holographic background and a glow-in-the-dark effect. Limited to 700, each hand-numbered and signed, with a certificate of authenticity and Displate's limited edition box. M size, 45 x 32 cm, portrait, with the magnetic mount. Released on 9 July 2026 at US$149 and sold out within two weeks.",
+    "contents": "Numbered metal poster (45 x 32 cm), magnetic mounting kit, certificate of authenticity, limited edition box",
+    "type": "Art Print",
+    "characters": [14]
+  },
 ];

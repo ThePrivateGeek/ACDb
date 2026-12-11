@@ -900,6 +900,7 @@ const AC_IMAGES = {
     "Assassin's Creed: Fragments - The Blade of Aizu": ["images/novels/ac-fragments-blade-of-aizu.webp"],
     "Assassin's Creed: The Desert Threat": ["images/novels/ac-desert-threat.webp"],
     "Assassin's Creed: Chang'an Wang (Prophecy of the Emperor)": ["images/novels/ac-changan-wang.webp"],
+    "Assassin's Creed: Dynasty (Novel)": ["images/novels/ac-dynasty-novel.webp"],
     "Assassin's Creed: The Magus Conspiracy": ["images/novels/ac-magus-conspiracy.webp"],
     "Assassin's Creed: The Resurrection Plot": ["images/novels/ac-resurrection-plot.webp"],
     "Assassin's Creed Valhalla: Sword of the White Horse": ["images/novels/ac-sword-white-horse.webp"],
@@ -2263,6 +2264,12 @@ const AC_IMAGES = {
         "images/other/displate-ac-metal-posters_01.webp",
         "images/other/displate-ac-metal-posters_02.webp",
         "images/other/displate-ac-metal-posters_03.webp",
+    ],
+    "Displate Limited Edition: Under The Black Flag": [
+        "images/other/displate-le-under-the-black-flag.webp",
+        "images/other/displate-le-under-the-black-flag_01.webp",
+        "images/other/displate-le-under-the-black-flag_02.webp",
+        "images/other/displate-le-under-the-black-flag_03.webp",
     ],
     "Art4Fans - Assassin's Creed Print Collection": [
         "images/other/art4fans-ac-prints.webp",
