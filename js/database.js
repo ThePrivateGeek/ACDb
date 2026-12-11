@@ -4584,18 +4584,18 @@ const AC_DATABASE = [
     "game": "Assassin's Creed Mirage",
     "year": 2024,
     "category": "Music",
-    "description": "Vinyl release of the AC Mirage original soundtrack. Published by Black Screen Records.",
-    "contents": "Vinyl LP(s) with original soundtrack",
+    "description": "Vinyl release of the Assassin's Creed Mirage soundtrack by Brendan Angelides: 41 tracks on two LPs, ending with OneRepublic's \"Mirage\" featuring Mishaal Tamer. Gatefold sleeve with an obi strip and a 12-inch insert with the credits and a note from the composer. Pressed in two colours: translucent natural for North America (19 April 2024, UPC 196588652714) and translucent amber for the rest of the world (17 May 2024, UPC 196588937514). Released by Milan Records with Ubisoft Music.",
+    "contents": "Two 140 g vinyl LPs (41 tracks) in a gatefold sleeve with obi strip and insert",
     "type": "Vinyl Soundtrack"
   },
   {
     "id": 407,
     "name": "Assassin's Creed Valhalla: Dawn of Ragnarok - Original Soundtrack Vinyl",
     "game": "Assassin's Creed Valhalla",
-    "year": 2023,
+    "year": 2022,
     "category": "Music",
-    "description": "Vinyl release of the Dawn of Ragnarok expansion original soundtrack. Published by Black Screen Records.",
-    "contents": "Vinyl LP(s) with Dawn of Ragnarok soundtrack",
+    "description": "Vinyl release of the Dawn of Ragnarök expansion soundtrack: 28 tracks on two LPs. Side A is Einar Selvik's three-song EP Blood Fire Tears; sides B to D are Stephanie Economou's score, featuring Ari Mason and Wilderun, ending with the bonus track \"The Seeker (Extended)\". Gold vinyl with black smoke, in a gatefold sleeve with printed inner sleeves. Released by Lakeshore Records in partnership with Ubisoft in September 2022 (LKS36217, UPC 780163621723).",
+    "contents": "Two gold and black smoke vinyl LPs (28 tracks) in a gatefold sleeve with printed inner sleeves",
     "type": "Vinyl Soundtrack"
   },
   {
@@ -4604,8 +4604,8 @@ const AC_DATABASE = [
     "game": "Assassin's Creed Shadows",
     "year": 2025,
     "category": "Music",
-    "description": "Collaboration vinyl between Lofi Girl and Assassin's Creed Shadows featuring lo-fi remixes of AC Shadows music. Published by Black Screen Records.",
-    "contents": "Vinyl LP with lo-fi remixes",
+    "description": "Vinyl release of Lofi Girl's collaboration with Assassin's Creed Shadows, issued digitally in March 2025 as \"Stealthy beats to relax to\": 20 lo-fi remixes of the game's themes by The Flight, and of Jesper Kyd's Ezio's Family, by 18 producers including Living Room, Ambulo, Nogymx, Loafy Building and Kainbeats. Limited edition on two red marbled LPs in a gatefold sleeve with printed inner sleeves and a sticker insert. Released by Lofi Records with Ubisoft on 4 July 2025 (LOFICOMP18LP, EAN 3760427310010).",
+    "contents": "Two 180 g red marbled vinyl LPs (20 tracks) in a gatefold sleeve with printed inner sleeves and a sticker insert",
     "type": "Vinyl Soundtrack"
   },
   {
