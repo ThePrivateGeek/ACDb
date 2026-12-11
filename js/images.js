@@ -2271,6 +2271,37 @@ const AC_IMAGES = {
         "images/other/displate-le-under-the-black-flag_02.webp",
         "images/other/displate-le-under-the-black-flag_03.webp",
     ],
+    "Displate Limited Edition: Eivor Rising": [
+        "images/other/displate-le-eivor-rising.webp",
+        "images/other/displate-le-eivor-rising_01.webp",
+        "images/other/displate-le-eivor-rising_02.webp",
+        "images/other/displate-le-eivor-rising_03.webp",
+    ],
+    "Displate Limited Edition: Ezio Auditore": [
+        "images/other/displate-le-ezio-auditore.webp",
+        "images/other/displate-le-ezio-auditore_01.webp",
+        "images/other/displate-le-ezio-auditore_02.webp",
+        "images/other/displate-le-ezio-auditore_03.webp",
+    ],
+    "Displate Lumino: Defying the Gods": [
+        "images/other/displate-le-defying-the-gods.webp",
+        "images/other/displate-le-defying-the-gods_01.webp",
+        "images/other/displate-le-defying-the-gods_02.webp",
+        "images/other/displate-le-defying-the-gods_03.webp",
+        "images/other/displate-le-defying-the-gods_04.webp",
+    ],
+    "Displate Limited Edition: Basim's Path": [
+        "images/other/displate-le-basims-path.webp",
+        "images/other/displate-le-basims-path_01.webp",
+        "images/other/displate-le-basims-path_02.webp",
+        "images/other/displate-le-basims-path_03.webp",
+    ],
+    "Displate Limited Edition: New Creed Rises": [
+        "images/other/displate-le-new-creed-rises.webp",
+        "images/other/displate-le-new-creed-rises_01.webp",
+        "images/other/displate-le-new-creed-rises_02.webp",
+        "images/other/displate-le-new-creed-rises_03.webp",
+    ],
     "Art4Fans - Assassin's Creed Print Collection": [
         "images/other/art4fans-ac-prints.webp",
         "images/other/art4fans-ac-prints_01.webp",

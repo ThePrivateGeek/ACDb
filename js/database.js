@@ -8431,4 +8431,59 @@ const AC_DATABASE = [
     "type": "Art Print",
     "characters": [14]
   },
+  {
+    "id": 753,
+    "name": "Displate Limited Edition: Eivor Rising",
+    "game": "Assassin's Creed Valhalla",
+    "year": 2021,
+    "category": "Home Decor",
+    "description": "Numbered limited edition metal poster from Displate, the first for Assassin's Creed: Eivor stands on a rock with an axe in each hand and the raven Sýnin on his shoulder, a longship and raiders behind him, inside a dark Norse knotwork frame with the Valhalla crossed-axes emblem at its foot. The emblem is 3D-printed, with matte varnish on the clouds, gloss on the axes and buckles and textured leather armour. Limited to 700, each hand-numbered and signed, with a certificate of authenticity and Displate's limited edition box. M size, 45 x 32 cm, portrait, with the magnetic mount. Released on 30 December 2021 at US$139 and sold out in about a week.",
+    "contents": "Numbered metal poster (45 x 32 cm), magnetic mounting kit, certificate of authenticity, limited edition box",
+    "type": "Art Print",
+    "characters": [32]
+  },
+  {
+    "id": 754,
+    "name": "Displate Limited Edition: Ezio Auditore",
+    "game": "Assassin's Creed II",
+    "year": 2022,
+    "category": "Home Decor",
+    "description": "Numbered limited edition metal poster from Displate, made for the 15th anniversary of Assassin's Creed: Ezio in his white robes drops from a Florence rooftop with his arms spread and a hidden blade out, an eagle overhead and the Duomo and its bell tower behind him. Ezio's clothing and the hidden blade are 3D-printed, with a silver overprint in the background, gloss on the eagle's plumage, tactile facades and roofs and the anniversary logo in gold. Limited to 1,000, each hand-numbered and signed, with a certificate of authenticity and Displate's limited edition box. M size, 45 x 32 cm, portrait, with the magnetic mount. Released on 16 June 2022 at US$139.",
+    "contents": "Numbered metal poster (45 x 32 cm), magnetic mounting kit, certificate of authenticity, limited edition box",
+    "type": "Art Print",
+    "characters": [1]
+  },
+  {
+    "id": 755,
+    "name": "Displate Lumino: Defying the Gods",
+    "game": "Assassin's Creed Origins",
+    "year": 2023,
+    "category": "Home Decor",
+    "description": "Light-up limited edition from Displate's Lumino line, the only Assassin's Creed design in it: a towering armoured Anubis under a starry sky, with Bayek standing small on a glowing desert ridge below. Thin animated lights built in between an acrylic front panel and a metal backplate light Anubis's eyes, the core in his chest and the constellations, with a metallic effect on the sand and armour and gloss on Bayek; the animation can be switched to a steady light. Powered over USB from the included power bank. Numbered, with a certificate and hologram; the edition size was not published. M size, portrait, on a drilled wall mount. Sold from 14 July to 6 October 2023 at US$299.",
+    "contents": "Numbered light-up poster (M size), power bank, wall mount, certificate of authenticity",
+    "type": "Art Print",
+    "characters": [26]
+  },
+  {
+    "id": 756,
+    "name": "Displate Limited Edition: Basim's Path",
+    "game": "Assassin's Creed Mirage",
+    "year": 2023,
+    "category": "Home Decor",
+    "description": "Numbered limited edition metal poster from Displate for Assassin's Creed Mirage: a hooded Basim stands on a ledge above Baghdad at sunset, his eagle Enkidu in flight beside him, under the Mirage crest and inside a red and gold patterned frame. The city skyline and details on Basim are 3D-printed, with matte varnish on his robes, gloss on the frame ornaments, golden glitter on the crest and a silver overprint on the sunset. Limited to 1,000, each hand-numbered and signed, with a certificate of authenticity and Displate's limited edition box. M size, 45 x 32 cm, portrait, with the magnetic mount. Released on 12 October 2023 at US$149 and sold out within three weeks.",
+    "contents": "Numbered metal poster (45 x 32 cm), magnetic mounting kit, certificate of authenticity, limited edition box",
+    "type": "Art Print",
+    "characters": [34]
+  },
+  {
+    "id": 757,
+    "name": "Displate Limited Edition: New Creed Rises",
+    "game": "Assassin's Creed Shadows",
+    "year": 2025,
+    "category": "Home Decor",
+    "description": "Numbered limited edition metal poster from Displate for Assassin's Creed Shadows, in red, black and silver: Yasuke stands in full samurai armour before a red sun and a pagoda, with Naoe crouched in front of him, hooded, her blade drawn. Naoe, Yasuke and the architecture are 3D-printed, with gloss on the armour, a subtle metallic background and a silver glitter finish. Limited to 1,500, each hand-numbered and signed, with a certificate of authenticity and Displate's limited edition box. M size, 45 x 32 cm, portrait, with the magnetic mount. Released on 13 February 2025 at US$149 and sold until 11 June 2025.",
+    "contents": "Numbered metal poster (45 x 32 cm), magnetic mounting kit, certificate of authenticity, limited edition box",
+    "type": "Art Print",
+    "characters": [45, 46]
+  },
 ];
