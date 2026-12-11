@@ -100,6 +100,7 @@ const AC_THUMBS = new Set([
     "images/comics/ac-conspiracies-vol2.webp",
     "images/comics/ac-conspiracies.webp",
     "images/comics/ac-dynasty-box-set.webp",
+    "images/comics/ac-dynasty-complete-collection.webp",
     "images/comics/ac-dynasty-vol1.webp",
     "images/comics/ac-fcbd-2016.webp",
     "images/comics/ac-fcbd-2021.webp",

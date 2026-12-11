@@ -1075,6 +1075,7 @@ const AC_IMAGES = {
         "images/comics/ac-dynasty-box-set_02.webp",
         "images/comics/ac-dynasty-box-set_03.webp",
     ],
+    "Assassin's Creed Dynasty: The Complete Collection": ["images/comics/ac-dynasty-complete-collection.webp"],
     "Assassin's Creed: Visionaries - Issue #1": ["images/comics/ac-visionaries-issue-1.webp"],
     "Assassin's Creed: Visionaries - Issue #2": ["images/comics/ac-visionaries-issue-2.webp"],
     "Assassin's Creed: Visionaries - Issue #3": ["images/comics/ac-visionaries-issue-3.webp"],

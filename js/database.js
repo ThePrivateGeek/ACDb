@@ -8332,4 +8332,17 @@ const AC_DATABASE = [
     "series": "Assassin's Creed Shadows: Tales of Iga",
     "characters": [200, 229, 228, 201]
   },
+  {
+    "id": 744,
+    "name": "Assassin's Creed Dynasty: The Complete Collection",
+    "game": "General",
+    "year": 2026,
+    "category": "Comic Book",
+    "description": "Collector's edition that binds all five TOKYOPOP volumes of Assassin's Creed: Dynasty into a single hardcover, with sprayed edges and foil details on the cover. In the 14th year of the Tianbao Era (CE 755) An Lushan, a military governor with ties to the Knights Templar, leads his elite corps to rebel against the Tang Dynasty. As the dynasty starts to crumble, Li E, a shady Assassin trained by the Hidden Ones in the far West, teams up with Tang loyalists to save both the dynasty and the country. By Xu Xianzhe and Zhang Xiao. Published by TOKYOPOP, scheduled for December 15, 2026, at US$44.99. Not to be confused with the 2025 box set of the five paperbacks.",
+    "contents": "1,124-page hardcover collecting Volumes 1-5",
+    "type": "Manga",
+    "series": "Assassin's Creed: Dynasty",
+    "collects": [323, 324, 325, 326, 327],
+    "characters": [74, 226, 227]
+  },
 ];
