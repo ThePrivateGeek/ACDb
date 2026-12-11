@@ -8345,4 +8345,35 @@ const AC_DATABASE = [
     "collects": [323, 324, 325, 326, 327],
     "characters": [74, 226, 227]
   },
+  {
+    "id": 745,
+    "name": "Ubisoft Gear Shop Assassin's Creed Black Flag Resynced Pin",
+    "game": "Assassin's Creed Black Flag Resynced",
+    "year": 2026,
+    "category": "Jewelry & Accessories",
+    "description": "Official pin sold by the Ubisoft Gear Shop for Assassin's Creed Black Flag Resynced: the Black Flag Assassin crest with a skull at its centre, in solid hallmarked 925 sterling silver made from recycled silver, with a polished edge on a darkened, textured background. About 1.3 x 1.6 cm, with a clutch back. Made in the EU by Cloud Factory. Pre-ordered until June 2026 and shipped from July 2026, at US$44.95. Not to be confused with the metal brooch in the game's Collector's Edition.",
+    "contents": "925 sterling silver pin, branded black jewelry box, certificate of authenticity",
+    "type": "Jewelry"
+  },
+  {
+    "id": 746,
+    "name": "Ubisoft Gear Shop Assassin's Creed Black Flag Resynced Necklace",
+    "game": "Assassin's Creed Black Flag Resynced",
+    "year": 2026,
+    "category": "Jewelry & Accessories",
+    "description": "Official necklace sold by the Ubisoft Gear Shop for Assassin's Creed Black Flag Resynced: a pendant of the Black Flag Assassin crest with a skull at its centre, in solid hallmarked 925 sterling silver made from recycled silver, with a polished edge on a darkened, textured background. The pendant is about 1.6 x 2 cm and hangs on an adjustable curb chain of 45 to 50 cm. Made in the EU by Cloud Factory. Pre-ordered until June 2026 and shipped from July 2026, at US$79.95.",
+    "contents": "925 sterling silver pendant on an adjustable chain, branded black jewelry box, certificate of authenticity",
+    "type": "Jewelry"
+  },
+  {
+    "id": 747,
+    "name": "Assassin's Creed Shadows: Lantern (Neamedia Icons)",
+    "game": "Assassin's Creed Shadows",
+    "year": 2025,
+    "category": "Home Decor",
+    "description": "Officially licensed LED table lantern by Neamedia Icons in the style of a Japanese andon: a dark wooden frame and base around four paper-look panels. Two panels carry brush-drawn portraits in a red frame with a red Assassin crest, one of Naoe, hooded with her katana over her shoulder, and one of Yasuke's kabuto helmet; the other two are patterned with red Assassin crests and katanas. Mains powered, with an inline on/off switch. 14 x 14 x 25 cm, wood and PVC. Listed in November 2024 and released for the game's launch in March 2025, at €39.90; later restocks went on into 2027. EAN 3760116368001.",
+    "contents": "LED lantern (14 x 14 x 25 cm), power cable with on/off switch",
+    "type": "Lamp",
+    "characters": [45, 46]
+  },
 ];

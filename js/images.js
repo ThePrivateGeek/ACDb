@@ -751,6 +751,16 @@ const AC_IMAGES = {
         "images/other/king-ice-yasuke-kabuto-necklace.webp",
         "images/other/king-ice-yasuke-kabuto-necklace_01.webp",
     ],
+    "Ubisoft Gear Shop Assassin's Creed Black Flag Resynced Pin": [
+        "images/other/ubisoft-gear-shop-bf-resynced-pin.webp",
+        "images/other/ubisoft-gear-shop-bf-resynced-pin_01.webp",
+        "images/other/ubisoft-gear-shop-bf-resynced-pin_02.webp",
+    ],
+    "Ubisoft Gear Shop Assassin's Creed Black Flag Resynced Necklace": [
+        "images/other/ubisoft-gear-shop-bf-resynced-necklace.webp",
+        "images/other/ubisoft-gear-shop-bf-resynced-necklace_01.webp",
+        "images/other/ubisoft-gear-shop-bf-resynced-necklace_02.webp",
+    ],
     "Assassin's Creed Odyssey Medallion Pendant (Medaglione)": [
         "images/other/odyssey-promo-pendent.webp",
         "images/other/odyssey-promo-pendent_01.webp",
@@ -2190,6 +2200,12 @@ const AC_IMAGES = {
     "Assassin's Creed Mirage: Logo Light (Neamedia Icons)": [
         "images/other/neamedia-ac-mirage-logo-light.webp",
         "images/other/neamedia-ac-mirage-logo-light_01.webp",
+    ],
+    "Assassin's Creed Shadows: Lantern (Neamedia Icons)": [
+        "images/other/neamedia-ac-shadows-lantern.webp",
+        "images/other/neamedia-ac-shadows-lantern_01.webp",
+        "images/other/neamedia-ac-shadows-lantern_02.webp",
+        "images/other/neamedia-ac-shadows-lantern_03.webp",
     ],
 
     // ── Audio / Peripherals ──
