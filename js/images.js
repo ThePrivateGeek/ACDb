@@ -1124,6 +1124,7 @@ const AC_IMAGES = {
          "images/comics/ac-tales-of-iga-vol1_01.webp",
      ],
      "Assassin's Creed Shadows: Tales of Iga, Vol. 2": ["images/comics/ac-tales-of-iga-vol2.webp"],
+     "Assassin's Creed Shadows: Tales of Iga, Vol. 3": ["images/comics/ac-tales-of-iga-vol3.webp"],
      "Assassin's Creed: Valhalla (webcomic)": [
          "images/comics/ac-valhalla-webcomic.webp",
          "images/comics/ac-valhalla-webcomic_01.webp",
@@ -1674,6 +1675,11 @@ const AC_IMAGES = {
     "Good Loot Gaming Puzzle: Assassin's Creed Shadows - Vista of Japan (1000 pieces)": [
         "images/other/goodloot-ac-shadows-vista-japan.webp",
         "images/other/goodloot-ac-shadows-vista-japan_01.webp",
+    ],
+    "Good Loot Gaming Puzzle: Assassin's Creed Black Flag Resynced (1000 pieces)": [
+        "images/other/goodloot-ac-bf-resynced.webp",
+        "images/other/goodloot-ac-bf-resynced_01.webp",
+        "images/other/goodloot-ac-bf-resynced_02.webp",
     ],
     "Dark Horse Deluxe Assassin's Creed Valhalla: Raid Planning Puzzle (1000 pieces)": [
         "images/other/darkhorse-ac-valhalla-raid-planning.webp",

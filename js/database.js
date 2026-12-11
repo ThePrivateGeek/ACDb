@@ -7231,7 +7231,7 @@ const AC_DATABASE = [
     "game": "Assassin's Creed Shadows",
     "year": 2026,
     "category": "Comic Book",
-    "description": "Volume 2 (chapters 9-20). The shinobi war for Iga continues in 1561, from the Imagawa mansion in Mikawa to the mountains of Iga, and a flashback to 1541 shows how Tsuyu met Alvaro. Story and art by regujic. English edition by VIZ Media, scheduled for November 17, 2026; first published in Japanese by Kodansha (March 2026).",
+    "description": "Volume 2 (chapters 9-20). The shinobi war for Iga continues in 1561, from the Imagawa mansion in Mikawa to the mountains of Iga, and a flashback to 1541 shows how Tsuyu met Alvaro. Story and art by regujie. English edition by VIZ Media, scheduled for November 17, 2026; first published in Japanese by Kodansha (March 2026).",
     "contents": "208 pages manga",
     "type": "Manga",
     "series": "Assassin's Creed Shadows: Tales of Iga",
@@ -8308,5 +8308,28 @@ const AC_DATABASE = [
     "contents": "Four 55-card decks (Onyx Signature, Garnet Signature, Onyx Hidden Blade, Garnet Hidden Blade), sold singly or in sets; the Collector's Set adds a collector's coin, wooden box and certificate of authenticity",
     "type": "Card Game",
     "characters": [2, 1, 42, 18, 14, 26, 19, 16, 36, 30, 39, 38]
+  },
+  {
+    "id": 742,
+    "name": "Good Loot Gaming Puzzle: Assassin's Creed Black Flag Resynced (1000 pieces)",
+    "game": "Assassin's Creed Black Flag Resynced",
+    "year": 2026,
+    "category": "Puzzles",
+    "description": "Officially licensed 1000-piece jigsaw puzzle from Good Loot's Gaming Puzzle series, made for Assassin's Creed Black Flag Resynced. Edward Kenway, hooded and cutlass in hand, hangs from a ship's rigging, with two sailing ships under black flags and a fortified jungle island behind him. Finished size 68 x 48 cm. The full puzzle image is printed on the back of the box. Released in May 2026. EAN 5908305251057.",
+    "contents": "1000 puzzle pieces, full puzzle image on the back of the box",
+    "type": "Puzzle",
+    "characters": [14]
+  },
+  {
+    "id": 743,
+    "name": "Assassin's Creed Shadows: Tales of Iga, Vol. 3",
+    "game": "Assassin's Creed Shadows",
+    "year": 2026,
+    "category": "Comic Book",
+    "description": "Volume 3, the final volume of the official manga that tells the prequel to Assassin's Creed Shadows. The shinobi war for Iga comes to its end as the fates of two men and one woman cross and drift apart. Story and art by regujie. Published in Japanese by Kodansha on November 19, 2026; no English or French edition of this volume has been announced yet.",
+    "contents": "192 pages manga (Japanese language, Kodansha)",
+    "type": "Manga",
+    "series": "Assassin's Creed Shadows: Tales of Iga",
+    "characters": [200, 229, 228, 201]
   },
 ];

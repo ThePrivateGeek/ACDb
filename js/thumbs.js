@@ -222,6 +222,7 @@ const AC_THUMBS = new Set([
     "images/other/first-hidden-blade-replica-origins.webp",
     "images/other/flydigi-apex4-ac-edition.webp",
     "images/other/gbeye-flask-gift-set.webp",
+    "images/other/goodloot-ac-bf-resynced.webp",
     "images/other/goodloot-ac-mirage.webp",
     "images/other/goodloot-ac-shadows-naoe-yasuke.webp",
     "images/other/goodloot-ac-shadows-vista-japan.webp",
