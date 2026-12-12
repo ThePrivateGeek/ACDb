@@ -8486,4 +8486,67 @@ const AC_DATABASE = [
     "type": "Art Print",
     "characters": [45, 46]
   },
+  {
+    "id": 758,
+    "name": "Assassin's Creed IV: Black Flag - Deluxe 5LP Box Set",
+    "game": "Assassin's Creed IV: Black Flag",
+    "year": 2027,
+    "category": "Music",
+    "description": "Laced Records' five-LP box set of the music of Assassin's Creed IV Black Flag, mastered for vinyl by Joe Caithness: 79 tracks. Discs 1 and 2 hold Brian Tyler's score, and disc 2 also carries multiplayer music by The Flight (Joe Henson and Alexis Smith) and Christian Henson; discs 3 and 4 hold 41 sea shanties and tavern songs, sung by Sean Dagher, Nils Brown, Michiel Schrey and others; disc 5 holds Olivier Deriviere's Freedom Cry score, recorded with the Haitian ensemble La Troupe Makandal. Rigid board box with new cover art by Jeff Langevin, and five spined inner sleeves with archive artwork from Ubisoft. Two editions: black vinyl (LMLP357, EAN 5063176127112) and the \"Seven Deadly Seas\" Exclusive Edition on blue vinyl, sold only by Laced Records (LMLP357X, EAN 5063176127310). Announced on 2 June 2026 at US$128 / £100, for release in January 2027. A two-LP selection of 36 tracks was announced the same day.",
+    "contents": "Five heavyweight vinyl LPs (79 tracks) in spined inner sleeves, rigid board box",
+    "type": "Vinyl Soundtrack"
+  },
+  {
+    "id": 759,
+    "name": "Assassin's Creed IV: Black Flag - Deluxe Double Vinyl",
+    "game": "Assassin's Creed IV: Black Flag",
+    "year": 2027,
+    "category": "Music",
+    "description": "Laced Records' two-LP selection from the music of Assassin's Creed IV Black Flag, mastered for vinyl by Joe Caithness: 36 tracks. Disc 1 holds 14 pieces from Brian Tyler's score, from the Main Theme to Ships of Legend; disc 2 holds 22 sea shanties, from Randy Dandy Oh and Drunken Sailor to Star of the County Down, sung by Sean Dagher, Nils Brown, Michiel Schrey and others. Wide-spined sleeve with new cover art by Jeff Langevin, and two printed inner sleeves with archive artwork from Ubisoft. Two editions: black vinyl (LMLP357S, EAN 5063176127013) and the \"Master of the Caribbean\" Exclusive Edition, one blue disc and one orange, sold only by Laced Records (LMLP357SX, EAN 5063176127211). Announced on 2 June 2026 at US$42 / £36, for release in January 2027. A five-LP box set of 79 tracks was announced the same day.",
+    "contents": "Two heavyweight vinyl LPs (36 tracks) in printed inner sleeves, wide-spined sleeve",
+    "type": "Vinyl Soundtrack"
+  },
+  {
+    "id": 760,
+    "name": "Makeship Edward Kenway Plush",
+    "game": "Assassin's Creed Black Flag Resynced",
+    "year": 2026,
+    "category": "Figurine",
+    "description": "Official Makeship plush of Edward Kenway for Assassin's Creed Black Flag Resynced: Edward with long blond hair and a grin, in his brown jerkin with a white fur collar, two pistols across his chest and a red sash, with a plush cutlass that comes off. A limited edition sold only by Makeship: pre-orders opened in July 2026, as the game came out, at US$29.99, and it was later sold from stock. Released with the Jackdaw Trinket Plush Keychain.",
+    "contents": "Plush figure with a removable plush cutlass",
+    "type": "Makeship",
+    "characters": [14]
+  },
+  {
+    "id": 761,
+    "name": "Makeship Jackdaw Trinket Plush Keychain",
+    "game": "Assassin's Creed Black Flag Resynced",
+    "year": 2026,
+    "category": "Figurine",
+    "description": "Official Makeship plush keychain of the Jackdaw's figurehead for Assassin's Creed Black Flag Resynced: the golden bird from the bow of Edward Kenway's ship, wings spread, on a metal clasp and ring with a green Makeship strap. A limited edition sold only by Makeship: pre-orders opened in July 2026, as the game came out, at US$15.99, and it was later sold from stock. Released with the Edward Kenway Plush.",
+    "contents": "Plush keychain with a metal clasp, ring and strap",
+    "type": "Makeship"
+  },
+  {
+    "id": 762,
+    "name": "Makeship Yasuke Plush",
+    "game": "Assassin's Creed Shadows",
+    "year": 2026,
+    "category": "Figurine",
+    "description": "Official Makeship plush of Yasuke from Assassin's Creed Shadows: Yasuke in black and gold samurai armour and a horned helmet with a gold crest, with a sheathed plush katana that comes off. A limited edition sold only by Makeship, at US$29.99, alongside the Naoe Plush.",
+    "contents": "Plush figure with a removable plush katana",
+    "type": "Makeship",
+    "characters": [46]
+  },
+  {
+    "id": 763,
+    "name": "Makeship Naoe Plush",
+    "game": "Assassin's Creed Shadows",
+    "year": 2026,
+    "category": "Figurine",
+    "description": "Official Makeship plush of Naoe from Assassin's Creed Shadows: Naoe with long black hair, in her blue and black shinobi outfit with a red sash, with three plush weapons that come off: a sickle, a kunai and a sheathed tanto. A limited edition sold only by Makeship, at US$29.99, alongside the Yasuke Plush.",
+    "contents": "Plush figure with three removable plush weapons",
+    "type": "Makeship",
+    "characters": [45]
+  },
 ];

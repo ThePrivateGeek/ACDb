@@ -1208,6 +1208,18 @@ const AC_IMAGES = {
         "images/other/ac-shadows-ukombozi-vinyl.webp",
         "images/other/ac-shadows-ukombozi-vinyl_01.webp",
     ],
+    "Assassin's Creed IV: Black Flag - Deluxe 5LP Box Set": [
+        "images/other/ac-black-flag-deluxe-5lp-boxset.webp",
+        "images/other/ac-black-flag-deluxe-5lp-boxset_01.webp",
+        "images/other/ac-black-flag-deluxe-5lp-boxset_02.webp",
+        "images/other/ac-black-flag-deluxe-5lp-boxset_03.webp",
+    ],
+    "Assassin's Creed IV: Black Flag - Deluxe Double Vinyl": [
+        "images/other/ac-black-flag-deluxe-double-vinyl.webp",
+        "images/other/ac-black-flag-deluxe-double-vinyl_01.webp",
+        "images/other/ac-black-flag-deluxe-double-vinyl_02.webp",
+        "images/other/ac-black-flag-deluxe-double-vinyl_03.webp",
+    ],
     "Assassin's Creed: The Piano Collection Vinyl": [
         "images/other/ac-piano-collection-vinyl.webp",
         "images/other/ac-piano-collection-vinyl_01.webp",
@@ -1254,6 +1266,24 @@ const AC_IMAGES = {
     "Xtreme Play - Connor (Plush)": ["images/statues/xtreme-play-connor-plush.webp"],
     "Xtreme Play - Evie (Plush)": ["images/statues/xtreme-play-evie-plush.webp"],
     "Xtreme Play - Kassandra (Plush)": ["images/statues/xtreme-play-kassandra-plush.webp"],
+
+    // ── Makeship ──
+    "Makeship Edward Kenway Plush": [
+        "images/statues/makeship-edward-kenway-plush.webp",
+        "images/statues/makeship-edward-kenway-plush_01.webp",
+    ],
+    "Makeship Jackdaw Trinket Plush Keychain": [
+        "images/statues/makeship-jackdaw-trinket-plush-keychain.webp",
+        "images/statues/makeship-jackdaw-trinket-plush-keychain_01.webp",
+    ],
+    "Makeship Yasuke Plush": [
+        "images/statues/makeship-yasuke-plush.webp",
+        "images/statues/makeship-yasuke-plush_01.webp",
+    ],
+    "Makeship Naoe Plush": [
+        "images/statues/makeship-naoe-plush.webp",
+        "images/statues/makeship-naoe-plush_01.webp",
+    ],
 
     // ── Neca ──
     "Neca - Ezio (Auditore da Firenze) (Basic Series)": ["images/statues/neca-ezio-auditore-da-firenze-basic.webp"],
