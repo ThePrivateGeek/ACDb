@@ -1688,6 +1688,12 @@ const AC_IMAGES = {
         "images/other/room-one-ac-legacy-cards-v2_02.webp",
         "images/other/room-one-ac-legacy-cards-v2_03.webp",
     ],
+    "Room One Assassin's Creed MeoWorld Mini Deck": [
+        "images/other/room-one-ac-meoworld-mini-deck.webp",
+        "images/other/room-one-ac-meoworld-mini-deck_01.webp",
+        "images/other/room-one-ac-meoworld-mini-deck_02.webp",
+        "images/other/room-one-ac-meoworld-mini-deck_03.webp",
+    ],
     "Gold & Crystal: The Lost Treasure of Edward Kenway": [
         "images/other/unsolved-gold-and-crystal.webp",
         "images/other/unsolved-gold-and-crystal_01.webp",
@@ -1741,6 +1747,18 @@ const AC_IMAGES = {
         "images/other/goodloot-ac-bf-resynced.webp",
         "images/other/goodloot-ac-bf-resynced_01.webp",
         "images/other/goodloot-ac-bf-resynced_02.webp",
+    ],
+    "Room One Assassin's Creed MeoWorld Mystery Mini Puzzle Blind Box": [
+        "images/other/room-one-ac-meoworld-mini-puzzle.webp",
+        "images/other/room-one-ac-meoworld-mini-puzzle_01.webp",
+        "images/other/room-one-ac-meoworld-mini-puzzle_02.webp",
+        "images/other/room-one-ac-meoworld-mini-puzzle_03.webp",
+    ],
+    "Room One Assassin's Creed Jigsaw Puzzle (500 pieces)": [
+        "images/other/room-one-ac-jigsaw-puzzle.webp",
+        "images/other/room-one-ac-jigsaw-puzzle_01.webp",
+        "images/other/room-one-ac-jigsaw-puzzle_02.webp",
+        "images/other/room-one-ac-jigsaw-puzzle_03.webp",
     ],
     "Dark Horse Deluxe Assassin's Creed Valhalla: Raid Planning Puzzle (1000 pieces)": [
         "images/other/darkhorse-ac-valhalla-raid-planning.webp",
@@ -1887,6 +1905,11 @@ const AC_IMAGES = {
         "images/other/lootcrate-unity-coin_01.webp",
     ],
     "Assassin's Creed Odyssey Promo Coin (Best Buy Exclusive)": ["images/other/odyssey-promo-coin.webp"],
+    "Room One Assassin's Creed Legacy Version II Collectible Plaque": [
+        "images/other/room-one-ac-legacy-v2-plaque.webp",
+        "images/other/room-one-ac-legacy-v2-plaque_01.webp",
+    ],
+    "Room One Assassin's Creed Legacy Version II Sticker Set": ["images/other/room-one-ac-legacy-v2-sticker-set.webp"],
     "Ubisoft Star Player Mentors Guild Medal": [
         "images/other/ubisoft-star-player-mentors-guild-medal.webp",
         "images/other/ubisoft-star-player-mentors-guild-medal_01.webp",
@@ -2322,6 +2345,12 @@ const AC_IMAGES = {
     "Displate Limited Edition: New Creed Rises": [
         "images/other/displate-le-new-creed-rises.webp",
         "images/other/displate-le-new-creed-rises_01.webp",
+    ],
+    "Room One Assassin's Creed Legacy Version II Uncut Sheet": [
+        "images/other/room-one-ac-legacy-v2-uncut-sheet.webp",
+        "images/other/room-one-ac-legacy-v2-uncut-sheet_01.webp",
+        "images/other/room-one-ac-legacy-v2-uncut-sheet_02.webp",
+        "images/other/room-one-ac-legacy-v2-uncut-sheet_03.webp",
     ],
     "Art4Fans - Assassin's Creed Print Collection": [
         "images/other/art4fans-ac-prints.webp",
