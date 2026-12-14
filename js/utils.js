@@ -176,6 +176,16 @@
         return READABLE_TYPES.has(item.type);
     }
 
+    // What an item's "maker" is called beside its name: a book's is its
+    // publisher, a record's its label. By category, with no flag on the item.
+    // tools/build-item-pages.py follows the same rule for the item pages.
+    const PUBLISHER_CATEGORIES = new Set(['Novel', 'Comic Book', 'Art & Reference']);
+
+    function makerLabel(item) {
+        if (PUBLISHER_CATEGORIES.has(item.category)) return 'Publisher';
+        return item.category === 'Music' ? 'Label' : 'Maker';
+    }
+
     // ---- Dates and eras (reading orders and games) ----
     // Shows only what's known: "26 Nov 2009", "Nov 2009" or "2009".
     function formatReleased(entry) {
@@ -345,6 +355,7 @@
     A.launchConfetti = launchConfetti;
     A.readUrl = readUrl;
     A.isReadable = isReadable;
+    A.makerLabel = makerLabel;
     A.formatReleased = formatReleased;
     A.eraOf = eraOf;
     A.yearLabel = yearLabel;

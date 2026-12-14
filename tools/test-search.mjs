@@ -57,7 +57,7 @@ const ofType = (...names) => where(i => names.includes(i.type));
 const ofGame = (...names) => where(i => names.includes(i.game));
 // Does the item's own text (not its characters' names) hold one of these as a whole word or phrase?
 const says = (item, ...forms) => {
-    const words = ` ${S.key([item.name, item.game, item.year, item.category, item.description, item.contents, item.type, item.series || ''].join(' ')).replace(/[^a-z0-9]+/g, ' ')} `;
+    const words = ` ${S.key([item.name, item.game, item.year, item.category, item.description, item.contents, item.type, item.maker || '', item.series || ''].join(' ')).replace(/[^a-z0-9]+/g, ' ')} `;
     return forms.some(form => words.includes(` ${form} `));
 };
 
@@ -167,6 +167,18 @@ for (const [words, field, values] of S.words.kinds) {
 // Makers are text: they find more than the Type value does
 check(find('pureArts').length >= ofType('PureArts').length && read('pureArts').understood.length === 0, 'a maker is plain text');
 check(same(find('statues by pureArts'), inCategory('Statue').filter(i => find('"purearts"').includes(i))), '"statues by pureArts" is the PureArts statues');
+// An item's "maker" is part of its text, so a maker or publisher is found
+// even where the name and the description don't say it
+{
+    const makers = [...new Set(DB.map(i => i.maker).filter(Boolean))];
+    check(makers.length > 0, 'the catalog has makers');
+    const missed = makers.filter(maker => !where(i => i.maker === maker).every(i => find(`"${maker}"`).includes(i)));
+    check(missed.length === 0, 'the name of a maker in quotes finds every item of theirs', missed);
+    const unsaid = where(i => i.maker && !S.key([i.name, i.description, i.contents, i.type].join(' ')).includes(S.key(i.maker)));
+    check(unsaid.length > 0 && unsaid.every(i => find(`"${i.maker}"`).includes(i)), 'a maker the rest of the entry does not name is found', unsaid.length);
+    check(read('penguin books').understood.length === 0 && where(i => i.maker === 'Penguin Books').every(i => find('penguin books').includes(i)),
+        'a publisher typed as plain words finds its books');
+}
 
 // ---- Games ----
 finds('valhalla', ofGame("Assassin's Creed Valhalla"));

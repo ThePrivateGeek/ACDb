@@ -1197,10 +1197,13 @@ textarea:focus-visible {
     flex-wrap: wrap;
 }
 
-/* The collection's search: a .search-box (Components) that fills the row */
+/* The collection's search: a .search-box (Components) that fills the row.
+   On the one-row toolbar (above 1550px) it is 250px or more while the
+   dropdowns are untouched; a picked value that widens a dropdown ("Assassin's
+   Creed Valhalla") may squeeze it to 190px before anything wraps */
 .search-container {
     flex: 1;
-    min-width: 250px;
+    min-width: 190px;
 }
 
 .filter-group {
@@ -1237,11 +1240,16 @@ textarea:focus-visible {
 }
 
 /* ---- Multi-Select Dropdown ---- */
-/* 140px keeps five dropdowns, status, sort and the layout toggle on one
-   row with the search down to 1521px */
+/* 112px is the width of the shortest labels ("All Games", "All Types"), so
+   every dropdown at rest is as wide as its label ("All Categories" is 136px).
+   That keeps six dropdowns, status, sort and the layout toggle on one row
+   with the search down to 1551px: the row needs 1460px (250 of it for the
+   search, so the placeholder shows), the page's padding 64 and a classic
+   scrollbar 17. A seventh dropdown
+   won't fit one row at any width: the row is 1536px at most. */
 .multi-select {
     position: relative;
-    min-width: 140px;
+    min-width: 112px;
     max-width: 250px;
 }
 
@@ -2900,7 +2908,9 @@ button.stats-bar-row {
     color: var(--text-3);
 }
 
-/* Series row — only present for items that belong to a comic/manga series */
+/* Series row — only present for items that belong to a comic/manga series.
+   The Maker row above it ("Publisher", "Label") is built from the same
+   three classes: a name that filters the grid, and a count. */
 .modal-series-row {
     display: contents;
 }
@@ -5428,7 +5438,7 @@ a.ftree-node:hover .ftree-name {
 /* Mid-width: the collection toolbar may no longer fit on one line: the
    search shares its row with the layout toggle, and the filters get a row
    of their own (phones do the same, behind "Filters") */
-@media (max-width: 1520px) {
+@media (max-width: 1550px) {
     .filter-group {
         order: 5;
         flex-basis: 100%;

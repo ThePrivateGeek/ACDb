@@ -104,6 +104,17 @@
         dom.modalDescription.textContent = item.description;
         dom.modalContents.textContent = item.contents || 'N/A';
 
+        // Maker line: "Maker", "Publisher" on books and "Label" on music
+        // (A.makerLabel), with how many items the catalog has by them.
+        // Hidden for the few items nothing confirms a maker for.
+        dom.modalMakerRow.hidden = !item.maker;
+        if (item.maker) {
+            const total = AC_DATABASE.filter(i => i.maker === item.maker).length;
+            dom.modalMakerLabel.textContent = A.makerLabel(item);
+            dom.modalMaker.textContent = item.maker;
+            dom.modalMakerCount.textContent = `${total} ${total === 1 ? 'item' : 'items'}`;
+        }
+
         // Series line (comics, graphic novels, manga) — shows how many
         // entries the series has so the link doubles as a "collect them all"
         // hint. Hidden entirely for items that aren't part of a series.
@@ -139,10 +150,11 @@
         dom.modalReadLabel.textContent = 'Read on Internet Archive' +
             (item.readLang ? ` (${item.readLang.charAt(0).toUpperCase()}${item.readLang.slice(1)})` : '');
 
-        // Category/type/game/series act as filter shortcuts, except when the
-        // browse grid is hidden behind another view (profile, reading order).
+        // Category/type/game/maker/series act as filter shortcuts, except when
+        // the browse grid is hidden behind another view (profile, reading
+        // order). A maker has no page to link to there, so it is plain text.
         const gridHidden = isReadOnlyOpen || isOverView;
-        [dom.modalBadge, dom.modalBadgeType, dom.modalGame, dom.modalSeries].forEach(el => {
+        [dom.modalBadge, dom.modalBadgeType, dom.modalGame, dom.modalMaker, dom.modalSeries].forEach(el => {
             el.classList.toggle('filter-link', !gridHidden);
             if (gridHidden) el.removeAttribute('title');
             else el.title = 'Show all "' + el.textContent + '" items';

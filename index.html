@@ -226,6 +226,17 @@
                         <div class="multi-select-options"></div>
                     </div>
                 </div>
+                <div class="multi-select" id="filterMaker" data-placeholder="All Makers" hidden>
+                    <button class="multi-select-toggle" type="button">
+                        <span class="multi-select-label">All Makers</span>
+                        <span class="multi-select-clear" title="Clear selection">&times;</span>
+                        <svg class="multi-select-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="multi-select-dropdown">
+                        <input type="text" class="multi-select-search" id="makerSearch" placeholder="Search makers..." aria-label="Search makers" autocomplete="off">
+                        <div class="multi-select-options"></div>
+                    </div>
+                </div>
                 <div class="multi-select" id="filterSeries" data-placeholder="All Series" hidden>
                     <button class="multi-select-toggle" type="button">
                         <span class="multi-select-label">All Series</span>
@@ -422,6 +433,13 @@
                             <a class="modal-game" id="modalGame"></a>
                             <span class="modal-year" id="modalYear"></span>
                             <span class="badge badge-plain item-id" id="modalId"></span>
+                        </span>
+                        <span class="modal-series-row" id="modalMakerRow" hidden>
+                            <span class="modal-meta-label" id="modalMakerLabel">Maker</span>
+                            <span class="modal-meta-value">
+                                <a class="modal-series" id="modalMaker"></a>
+                                <span class="modal-series-count" id="modalMakerCount"></span>
+                            </span>
                         </span>
                         <span class="modal-series-row" id="modalSeriesRow" hidden>
                             <span class="modal-meta-label">Series</span>

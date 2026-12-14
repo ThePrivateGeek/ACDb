@@ -36,6 +36,7 @@ window.ACDB = window.ACDB || {};
     let selectedGames = new Set();
     let selectedCategories = new Set();
     let selectedTypes = new Set();
+    let selectedMakers = new Set();
     let selectedSeries = new Set();
     let selectedCharacters = new Set();   // character ids, as strings (checkbox values)
     let statsSortMode = 'percent'; // 'percent', 'count', or 'timeline'
@@ -49,6 +50,7 @@ window.ACDB = window.ACDB || {};
             case 'game': return selectedGames;
             case 'category': return selectedCategories;
             case 'type': return selectedTypes;
+            case 'maker': return selectedMakers;
             case 'series': return selectedSeries;
             case 'character': return selectedCharacters;
             default: throw new Error(`Unknown filter kind: ${kind}`);
@@ -56,7 +58,7 @@ window.ACDB = window.ACDB || {};
     }
 
     function clearAllSelections() {
-        ['game', 'category', 'type', 'series', 'character'].forEach(kind => selectionSetFor(kind).clear());
+        ['game', 'category', 'type', 'maker', 'series', 'character'].forEach(kind => selectionSetFor(kind).clear());
     }
 
     // The top N entries by year (highest first) get a "NEW" sticker, matching
@@ -155,6 +157,7 @@ window.ACDB = window.ACDB || {};
         filterGame: document.getElementById('filterGame'),
         filterCategory: document.getElementById('filterCategory'),
         filterType: document.getElementById('filterType'),
+        filterMaker: document.getElementById('filterMaker'),
         filterSeries: document.getElementById('filterSeries'),
         filterCharacter: document.getElementById('filterCharacter'),
         filterOwned: document.getElementById('filterOwned'),
@@ -179,6 +182,10 @@ window.ACDB = window.ACDB || {};
         modalId: document.getElementById('modalId'),
         modalDescription: document.getElementById('modalDescription'),
         modalContents: document.getElementById('modalContents'),
+        modalMakerRow: document.getElementById('modalMakerRow'),
+        modalMakerLabel: document.getElementById('modalMakerLabel'),
+        modalMaker: document.getElementById('modalMaker'),
+        modalMakerCount: document.getElementById('modalMakerCount'),
         modalSeriesRow: document.getElementById('modalSeriesRow'),
         modalSeries: document.getElementById('modalSeries'),
         modalSeriesCount: document.getElementById('modalSeriesCount'),
@@ -434,15 +441,16 @@ window.ACDB = window.ACDB || {};
         return label;
     }
 
-    // Filters cascade top-down: game → category → type → series. Each level
-    // only offers values present in the items matching the levels above it.
-    // `level` names the filter being populated; items are narrowed by every
-    // filter *before* it in CASCADE_ORDER.
-    const CASCADE_ORDER = ['game', 'category', 'type', 'series'];
+    // Filters cascade top-down: game → category → type → maker → series.
+    // Each level only offers values present in the items matching the levels
+    // above it. `level` names the filter being populated; items are narrowed
+    // by every filter *before* it in CASCADE_ORDER.
+    const CASCADE_ORDER = ['game', 'category', 'type', 'maker', 'series'];
     const CASCADE_CONTROLS = {
         game: dom.filterGame,
         category: dom.filterCategory,
         type: dom.filterType,
+        maker: dom.filterMaker,
         series: dom.filterSeries,
     };
 
@@ -458,13 +466,13 @@ window.ACDB = window.ACDB || {};
 
     // Rebuild a cascading multi-select from the items upstream of it, prune
     // selections that are no longer offered, and re-apply what remains.
-    function populateCascadeFilter(level, selectedSet) {
+    function populateCascadeFilter(level, selectedSet, compare) {
         const multiSelectEl = CASCADE_CONTROLS[level];
         const optionsContainer = multiSelectEl.querySelector('.multi-select-options');
         optionsContainer.innerHTML = '';
 
         const relevantItems = getItemsUpstreamOf(level);
-        const values = [...new Set(relevantItems.map(i => i[level]).filter(Boolean))].sort();
+        const values = [...new Set(relevantItems.map(i => i[level]).filter(Boolean))].sort(compare);
 
         selectedSet.forEach(v => { if (!values.includes(v)) selectedSet.delete(v); });
 
@@ -482,6 +490,15 @@ window.ACDB = window.ACDB || {};
 
     function populateTypeFilter() {
         populateCascadeFilter('type', selectedTypes);
+    }
+
+    // The makers and publishers of the items above (an item's "maker"), A to
+    // Z whatever their capitals ("harmonia mundi" among the H's). Nearly
+    // every item has one; the control hides when none of those items does.
+    function populateMakerFilter() {
+        const makers = populateCascadeFilter('maker', selectedMakers,
+            (a, b) => searchKey(a).localeCompare(searchKey(b), 'en'));
+        dom.filterMaker.hidden = makers.length === 0;
     }
 
     // Only part of the catalogue belongs to a series (comics, graphic novels,
@@ -517,6 +534,7 @@ window.ACDB = window.ACDB || {};
     function populateDependentFilters() {
         populateCategoryFilter();
         populateTypeFilter();
+        populateMakerFilter();
         populateSeriesFilter();
         populateCharacterFilter();
     }
@@ -637,6 +655,7 @@ window.ACDB = window.ACDB || {};
         const gameFilters = getSelectedValues(dom.filterGame);
         const categoryFilters = getSelectedValues(dom.filterCategory);
         const typeFilters = getSelectedValues(dom.filterType);
+        const makerFilters = getSelectedValues(dom.filterMaker);
         const seriesFilters = getSelectedValues(dom.filterSeries);
         const characterFilters = getSelectedValues(dom.filterCharacter);
         const ownedFilter = dom.filterOwned.value;
@@ -650,6 +669,8 @@ window.ACDB = window.ACDB || {};
             if (categoryFilters.size > 0 && !categoryFilters.has(item.category)) return false;
             // Type (empty set = all)
             if (typeFilters.size > 0 && !typeFilters.has(item.type)) return false;
+            // Maker (empty set = all; items without a maker never match a selection)
+            if (makerFilters.size > 0 && !makerFilters.has(item.maker)) return false;
             // Series (empty set = all; items without a series never match a selection)
             if (seriesFilters.size > 0 && !seriesFilters.has(item.series)) return false;
             // Characters (empty set = all; an item showing any of them matches)
@@ -923,7 +944,7 @@ window.ACDB = window.ACDB || {};
         dom.searchInput.classList.toggle('is-set', dom.searchInput.value.trim() !== '');
         dom.filterOwned.classList.toggle('is-set', dom.filterOwned.value !== '');
         const count = selectedGames.size + selectedCategories.size + selectedTypes.size
-            + selectedSeries.size + selectedCharacters.size + (dom.filterOwned.value ? 1 : 0);
+            + selectedMakers.size + selectedSeries.size + selectedCharacters.size + (dom.filterOwned.value ? 1 : 0);
         const badge = document.getElementById('filtersCount');
         badge.textContent = count;
         badge.hidden = count === 0;
@@ -937,6 +958,7 @@ window.ACDB = window.ACDB || {};
             games: [...selectedGames],
             categories: [...selectedCategories],
             types: [...selectedTypes],
+            makers: [...selectedMakers],
             series: [...selectedSeries],
             characters: [...selectedCharacters],
             owned: dom.filterOwned.value,
@@ -968,6 +990,10 @@ window.ACDB = window.ACDB || {};
                 selectedTypes = new Set(filters.types);
             }
             populateTypeFilter();
+            if (filters.makers && filters.makers.length > 0) {
+                selectedMakers = new Set(filters.makers);
+            }
+            populateMakerFilter();
             if (filters.series && filters.series.length > 0) {
                 selectedSeries = new Set(filters.series);
             }
@@ -1313,7 +1339,7 @@ window.ACDB = window.ACDB || {};
         });
 
         // Click-to-filter (dashboard bars + modal badges) — replaces all
-        // filters with the clicked game/category/type/series
+        // filters with the clicked game/category/type/maker/series
         function applyExclusiveFilter(kind, value) {
             dom.searchInput.value = '';
             dom.clearSearch.classList.remove('visible');
@@ -1383,6 +1409,7 @@ window.ACDB = window.ACDB || {};
             selectedCategories.clear();
             clearMultiSelect(dom.filterCategory);
             populateTypeFilter();
+            populateMakerFilter();
             populateSeriesFilter();
             populateCharacterFilter();
             renderItems();
@@ -1391,6 +1418,15 @@ window.ACDB = window.ACDB || {};
             e.stopPropagation();
             selectedTypes.clear();
             clearMultiSelect(dom.filterType);
+            populateMakerFilter();
+            populateSeriesFilter();
+            populateCharacterFilter();
+            renderItems();
+        });
+        dom.filterMaker.querySelector('.multi-select-clear').addEventListener('click', (e) => {
+            e.stopPropagation();
+            selectedMakers.clear();
+            clearMultiSelect(dom.filterMaker);
             populateSeriesFilter();
             populateCharacterFilter();
             renderItems();
@@ -1458,6 +1494,7 @@ window.ACDB = window.ACDB || {};
             selectedCategories = getSelectedValues(dom.filterCategory);
             updateMultiSelectLabel(dom.filterCategory);
             populateTypeFilter();
+            populateMakerFilter();
             populateSeriesFilter();
             populateCharacterFilter();
             renderItems();
@@ -1466,6 +1503,15 @@ window.ACDB = window.ACDB || {};
         dom.filterType.querySelector('.multi-select-options').addEventListener('change', () => {
             selectedTypes = getSelectedValues(dom.filterType);
             updateMultiSelectLabel(dom.filterType);
+            populateMakerFilter();
+            populateSeriesFilter();
+            populateCharacterFilter();
+            renderItems();
+        });
+
+        dom.filterMaker.querySelector('.multi-select-options').addEventListener('change', () => {
+            selectedMakers = getSelectedValues(dom.filterMaker);
+            updateMultiSelectLabel(dom.filterMaker);
             populateSeriesFilter();
             populateCharacterFilter();
             renderItems();
@@ -1484,7 +1530,7 @@ window.ACDB = window.ACDB || {};
             renderItems();
         });
 
-        // Search box inside a dropdown (types, series, characters) — narrows
+        // Search box inside a dropdown (types, makers, series, characters) — narrows
         // the visible options as you type without closing the dropdown.
         // Accents and apostrophes don't matter, and a character is also
         // found by another name ("connor").
@@ -1553,6 +1599,7 @@ window.ACDB = window.ACDB || {};
         dom.modalBadge.addEventListener('click', () => applyModalFilter('category', dom.modalBadge));
         dom.modalBadgeType.addEventListener('click', () => applyModalFilter('type', dom.modalBadgeType));
         dom.modalGame.addEventListener('click', () => applyModalFilter('game', dom.modalGame));
+        dom.modalMaker.addEventListener('click', () => applyModalFilter('maker', dom.modalMaker));
         dom.modalSeries.addEventListener('click', () => applyModalFilter('series', dom.modalSeries));
 
         // Share link — points at the static /s/<slug> page (generated by

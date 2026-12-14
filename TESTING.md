@@ -34,8 +34,9 @@ For simple item additions or image updates, skip to the "Data" section only.
 - [ ] Result count updates as you type
 - [ ] "Nothing is true..." message shows for zero results
 - [ ] Search also matches the characters an item shows, by any of their names: "connor" finds all 32 items tagged Ratonhnhaké:ton (35 results), "eagle bearer" 8, "blackbeard" 15; accents and apostrophes don't matter ("altair" finds Altaïr's items)
+- [ ] Search also matches an item's maker or publisher, even where its name and description don't say it: "penguin" shows the 13 Penguin Books novels, "dark horse" includes all 26 Dark Horse items, "ravenforge" the 7 Ravenforge ones. A maker stays plain text (no "Understood as" line)
 - [ ] `node tools/test-search.mjs` passes (run it after touching `js/search.js`, or adding or renaming a category or a game)
-- [ ] The empty search box reads "Search or ask: statues before 2015", whole, at 1600, 1200, 1000, 390 and 360 px; where the box is narrower (a window between 1521 and about 1535 px, a phone under 340 px) it ends in "…"
+- [ ] The empty search box reads "Search or ask: statues before 2015", whole, at 1600, 1200, 1000, 390 and 360 px; where the box is narrower (a window between 1551 and about 1565 px, a phone under 340 px) it ends in "…"
 - [ ] Plain questions: "how many apples of eden are there in the database?" shows 9 items; "how many items are there" shows all of them; "show me all the funko pops" shows the 30 Funko Pops. None of these, nor a plain word like "ezio", shows an "Understood as" line. Odd plurals find the whole word: "axes" shows the 11 axe items, "movies" the 20 that say "movie"
 - [ ] Kinds: "list all art books" shows the 27 of the Art Book type, and a line above the count reads "UNDERSTOOD AS Art Book" with a gold "Also show 8 that mention “art book”" and, last, a small grey "Found in your browser using code, not AI." whose gold "in your browser" opens the privacy page at "Searching". "statues" and "statue" both show the Statue category (81); "figures" reads "Figurine or Action Figure"; "novels and comics" shows both categories (163). "pureArts" stays plain text (48, no line)
 - [ ] "Also show N…": click it and the 8 items that only mention an art book join the list (35); the button now reads "Hide the 8 that only mention “art book”" and keeps the focus; click again and they go. Changing the search text ends it. With the keyboard: Tab reaches the button after Collection Insights, with the gold ring; Enter and Space both work
@@ -52,6 +53,7 @@ For simple item additions or image updates, skip to the "Data" section only.
 - [ ] Game multi-select — check a game, items filter
 - [ ] Category multi-select — check a category, items filter
 - [ ] Type multi-select — check a type, items filter
+- [ ] Makers dropdown ("All Makers", after Types): the 90 makers and publishers, A–Z whatever their capitals (20th Century Fox (2) first, "harmonia mundi" after Hachette), with counts. Opening it puts focus in its search; "editions" leaves 404 Éditions and Insight Editions. PureArts shows 50 items from four categories (statues, replicas, figurines, board games) and the label "PureArts"; adding Funko reads "2 Makers" and shows the 80 items with either. Picking Valhalla as the game leaves only Valhalla's 18 makers and drops picks not among them. Picking the type Promotional (one item, with no maker) hides the dropdown. It counts in the phone Filters badge, survives a reload, and "Clear search and filters" and the logo reset it
 - [ ] Series multi-select — check "Assassin's Creed: Assassins", exactly 17 items show (14 issues + 3 volumes)
 - [ ] Series can span types — "Assassin's Creed: Last Descendants" shows 3 novels + 5 Locus comics (8 items)
 - [ ] Series dropdown is visible with no filters set, and disappears when a category with no series is selected (e.g. Statue)
@@ -61,11 +63,11 @@ For simple item additions or image updates, skip to the "Data" section only.
 - [ ] "Missing Stories" — only story publications you have in no edition, each story once: owning Origins Special Edition hides Origins #1–4 and the Origins (Comic) volume; owning The Fall #1–3 hides the Fall & Chain Collected Edition and Subject 4 but shows The Chain; owning nothing of Uprising shows Vols. 1–3 and none of its issues. The count reads "Showing N missing stories"; the choice survives a reload
 - [ ] Read filters — "Read" shows only items marked read; "Not Read" shows only unread story publications (164 total with nothing read), never statues or art books
 - [ ] Sort — Default, Year asc/desc, Name A-Z/Z-A, Recently Added
-- [ ] Filters cascade: selecting a game narrows Category options, selecting a category narrows Type options, selecting a type narrows Series options
+- [ ] Filters cascade: selecting a game narrows Category options, selecting a category narrows Type options, selecting a type narrows Maker options, selecting a maker narrows Series options (PureArts hides Series; Titan Comics leaves its series)
 - [ ] Clear (x) button on each multi-select resets that filter
-- [ ] A filter with a value (search text, a ticked game/category/type/series/character, a status other than "All Items") has a gold edge and a faint gold tint; untouched filters and Sort stay plain. Holds after a reload, clears with "Clear search and filters" and the logo, and the status dropdown's option list stays dark
-- [ ] Type, Series and Characters search boxes filter options as you type, ignoring accents and apostrophes
-- [ ] Toolbar: at 1600px the search, all the filters, Sort and the grid/list control fit on one row; at 1520px and below the search shares its row with the grid/list control and the filters get the row below (at 1000px Sort wraps onto a third)
+- [ ] A filter with a value (search text, a ticked game/category/type/maker/series/character, a status other than "All Items") has a gold edge and a faint gold tint; untouched filters and Sort stay plain. Holds after a reload, clears with "Clear search and filters" and the logo, and the status dropdown's option list stays dark
+- [ ] Type, Makers, Series and Characters search boxes filter options as you type, ignoring accents and apostrophes
+- [ ] Toolbar: at 1600px the search, all six dropdowns, the status filter, Sort and the grid/list control fit on one row (down to 1551px); at 1550px and below the search shares its row with the grid/list control and the filters get the row below (at 1000px Sort wraps onto a third). An untouched dropdown is as wide as its label ("All Types" narrower than "All Categories"). At 1600px and wider, picking Valhalla on the timeline keeps the toolbar on one row (the search box narrows to about 200px); between 1551 and 1600px the grid/list control may drop to a second row
 
 ## 4. Filter Persistence
 - [ ] Set some filters, refresh the page — filters are restored
@@ -102,6 +104,7 @@ For simple item additions or image updates, skip to the "Data" section only.
 - [ ] Title, game, year, category badge, type badge display correctly
 - [ ] The Game line ends with the item id pill after the year (`#14` for the Freedom Edition), also in the read-only modal on a profile; with a long game name on a phone it wraps onto the next line rather than overflowing
 - [ ] Type badge hidden when type equals category
+- [ ] Maker line (name + item count) sits between the Game and Series lines: "Maker  PureArts  50 items" on the PureArts Animus Altair statue (#64), "Publisher  Titan Comics  75 items" on The Fall & The Chain (#241), "Publisher" on a novel and an art book too, "Label  Laced Records  7 items" on the Leap Into History vinyl box (#400), "Maker  Ubisoft" on a collector's edition. The Syndicate power bank (#363) has no maker and no line. A long publisher (Assassin's Creed: Dynasty (Novel), #751: Beijing United Publishing) wraps on a phone without widening the window
 - [ ] Series line (name + entry count) shows for comic/manga items and is absent for items without a series
 - [ ] Description and contents show
 - [ ] "Read on Internet Archive" button shows under Contents for linked comics (e.g. "Assassin's Creed Vol. 1: Desmond"), opens the book in a new tab, and is absent for items without a `read` URL (e.g. any statue). Also shows in the read-only modal
@@ -109,8 +112,8 @@ For simple item additions or image updates, skip to the "Data" section only.
 - [ ] Gallery navigation (arrows, dots) works for multi-image items
 - [ ] Swipe works on mobile / touch simulation
 - [ ] Clicking image opens lightbox
-- [ ] Clicking category badge / type badge / game / series closes the modal and filters the grid by that value (replaces existing filters)
-- [ ] Badges are NOT clickable in read-only modal (shared profile / leaderboard)
+- [ ] Clicking category badge / type badge / game / maker / series closes the modal and filters the grid by that value (replaces existing filters)
+- [ ] Badges are NOT clickable in read-only modal (shared profile / leaderboard); the maker is plain text there, and in the modal opened over a reading order, a game's page or a character's page (a maker has no page to link to)
 - [ ] Character line: an item that shows a character has "Character" (one) or "Characters" (several) with gold links after the series line. The Reflections trade paperback (#302) lists six; the PureArts Animus Ezio 1/4 statue lists Ezio; the Pre-Order Art Book (#3) has no line. A link opens that character's page (also from the read-only modal on a profile)
 - [ ] Long character line: an item with more than eight characters shows the first six and a grey "Show all N" (Renaissance, #206: "Show all 19", after Ezio, Leonardo, Rodrigo Borgia, Mario, Machiavelli and Giovanni; The Secret Crusade, #208: "Show all 10"; the film novelization, #412: "Show all 15", ending with the four inmates and their four ancestors). The button shows the rest in place, disappears and moves focus to the seventh name; Tab reaches it with the gold ring and Enter works. Closing and reopening the item folds it again. An item with eight or fewer shows them all with no button (the WISEBLOCK Jackdaw Epic Warship set, #694: eight). The same in the read-only modal on a profile. The item's static page (`/item/<slug>`) always lists every character
 - [ ] Collectors line: an item in 3 or more signed-in collections has "Collectors" with "In 8 collections" as the last line of the facts (the Black Flag Resynced Collector's Edition, #580, on 1 Dec 2026); an item in fewer has no line. It arrives a moment after the window opens, also in the window opened over another view and the read-only one on a profile. One `/item-stats` request per page load, shared with the leaderboard (DevTools → Network). With the request blocked, or against a Worker older than 2026-12-01 (the address answers 404), there is no line and nothing else changes
@@ -222,7 +225,7 @@ The catalogue's categories are the Category options of the "Suggest a missing it
 - [ ] The site has no "Add Item" button or code generator (retired 2 Nov 2026), even with an old `acdb_admin` flag in localStorage
 
 ## 15. Responsive / Mobile
-- [ ] Phones: search on top, then **Filters** and the grid/list control; Filters opens the seven filters below (closed on load). With filters set, the button shows how many (two games + Owned Only = 3) and turns gold while open; desktop shows the filters as before
+- [ ] Phones: search on top, then **Filters** and the grid/list control; Filters opens the eight filters below (closed on load). With filters set, the button shows how many (two games + Owned Only = 3) and turns gold while open; desktop shows the filters as before
 - [ ] Filters stack vertically on mobile once opened
 - [ ] Cards switch to single column on small screens
 - [ ] Modal switches to single column layout below 1024px
@@ -333,7 +336,7 @@ The rules are in [DESIGN.md](DESIGN.md) (its section 13 is the definition of don
 - [ ] On a phone the site can't be zoomed out smaller than the screen: pinch out on the collection (with the top collectors line showing) and on the other tabs, and the page stays full width. A narrowed desktop window doesn't show this fault (the page hides its sideways overflow); check a real phone, or DevTools device mode, where `window.innerWidth` in the console must equal the device's width (390, not 793)
 - [ ] Tab through the collection, the reading view, the Games tab, the Characters tab and an open item modal: every control (links, buttons, chips, dropdown options, Read/Owned/Played switches, the DLC ticks, fold headings, game cards, the Insights currency dropdown and Spent by category rows) shows the same 2px gold focus ring; fields also turn their border gold
 - [ ] Following a link to a game's or character's page from the site moves focus to the page title; Back puts focus back on the link you followed. A page opened from a pasted link leaves focus alone (no ring on the title)
-- [ ] The filter dropdowns work from the keyboard: Tab into the options, Space ticks one. A screen reader names the two selects "Filter by status" and "Sort by", and the dropdown search boxes "Search types", "Search series" and "Search characters"
+- [ ] The filter dropdowns work from the keyboard: Tab into the options, Space ticks one. A screen reader names the two selects "Filter by status" and "Sort by", and the dropdown search boxes "Search types", "Search makers", "Search series" and "Search characters"
 - [ ] Numbers use lining figures everywhere ("AC1", "Issue #1" and years sit on the baseline)
 - [ ] With reduced motion on (Windows: Settings > Accessibility > Visual effects > Animation effects off): no logo pulse, no card lift or slide-in (item cards and game cards), no gallery slide, no confetti, and Back to Top / "Up next" / a highlighted DLC in a game dialog jump instead of scrolling smoothly
 - [ ] Muted text (meta lines, release dates, footer) is readable; only the empty state's "Nothing is true... no items match" line keeps the original `#666` (on purpose)

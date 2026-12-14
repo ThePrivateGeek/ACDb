@@ -110,8 +110,9 @@
     // Words for a kind of item, on top of the category names themselves:
     // [words, field, its values]. Singular; the plural is understood. Only
     // values the catalog has are used, so a renamed category drops out here
-    // and its words go back to matching text. Maker types (PureArts,
-    // McFarlane, Funko Pop) are left to the text on purpose: it finds more.
+    // and its words go back to matching text. Makers (PureArts, McFarlane,
+    // Funko) are left to the text on purpose: it finds more, an item's
+    // "maker" is part of that text, and the Makers dropdown is the strict way.
     const KIND_WORDS = [
         [['figure'], 'category', ['Figurine', 'Action Figure']],
         [['collector edition', 'ce', 'ces'], 'category', ["Collector's Edition"]],
@@ -231,14 +232,15 @@
     function getIndex() {
         if (index) return index;
 
-        // What the text is matched against, per item: its own fields and
+        // What the text is matched against, per item: its own fields (its
+        // maker or publisher among them, so "penguin" finds the novels) and
         // the names (and other names) of the characters it shows, so
         // "connor" finds Ratonhnhaké:ton's items. Built once: the catalog
         // doesn't change while the page is open.
         const characterNames = new Map(CHARACTERS.map(c => [c.id, [c.name, ...(c.aka || [])].join(' ')]));
         const docs = new Map(AC_DATABASE.map(i => {
             const text = searchKey(
-                `${i.name} ${i.game} ${i.year} ${i.category} ${i.description} ${i.contents} ${i.type} ${i.series || ''} `
+                `${i.name} ${i.game} ${i.year} ${i.category} ${i.description} ${i.contents} ${i.type} ${i.maker || ''} ${i.series || ''} `
                 + (i.characters || []).map(id => characterNames.get(id) || '').join(' '));
             return [i.id, { text, words: wordsOf(text), name: wordsOf(searchKey(i.name)) }];
         }));
