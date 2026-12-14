@@ -24,6 +24,9 @@ Checks:
   read       archive paths are plain (unencoded) and readLang only appears
              with read
   series     no two series names that differ only in case or punctuation
+  makers     an item's "maker" is one of the names in tools/makers.txt,
+             spelled as it is there; the list has no two spellings of one
+             maker; a warning for a listed maker no item has
   share      every item has its s/<slug>.html share page
   aliases    js/slug-aliases.js: every old slug points at an existing item,
              isn't a current item's slug, and has its share page
@@ -82,6 +85,7 @@ Checks:
 from __future__ import annotations
 
 import datetime
+import difflib
 import importlib.util
 import json
 import re
@@ -125,6 +129,11 @@ _spec = importlib.util.spec_from_file_location("item_pages", ROOT / "tools" / "b
 item_pages = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(item_pages)
 
+# And the tool that writes makers, for its reading of tools/makers.txt.
+_spec = importlib.util.spec_from_file_location("apply_makers", ROOT / "tools" / "apply-makers.py")
+apply_makers = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(apply_makers)
+
 REQUIRED = {
     "id": int,
     "name": str,
@@ -135,7 +144,7 @@ REQUIRED = {
     "contents": str,
     "type": str,
 }
-OPTIONAL = {"series": str, "read": str, "readLang": str}
+OPTIONAL = {"series": str, "read": str, "readLang": str, "maker": str}
 FIRST_YEAR = 2005  # Assassin's Creed was announced in 2005; nothing licensed predates it
 
 # js/games.js values. A game's platforms are listed in PLATFORMS order; add a
@@ -688,6 +697,49 @@ def series_key(name):
     return re.sub(r"[^a-z0-9]+", "", name.lower())
 
 
+def maker_key(name):
+    """A maker's name without capitals, accents, spaces or punctuation, so
+    "Pure Arts" and "PureArts" count as one maker."""
+    plain = "".join(c for c in unicodedata.normalize("NFKD", name) if not unicodedata.combining(c))
+    return re.sub(r"[^a-z0-9]+", "", plain.casefold())
+
+
+def check_makers(items, makers, errors, warnings):
+    """An item's maker must be on the list in tools/makers.txt, spelled as
+    it is there, and the list must name each maker once."""
+    listed = {}
+    for name in makers:
+        key = maker_key(name)
+        if key not in listed:
+            listed[key] = name
+        elif listed[key] == name:
+            errors.append(f'tools/makers.txt: "{name}" is listed twice')
+        else:
+            errors.append(f'tools/makers.txt: "{listed[key]}" and "{name}" are two spellings of one maker')
+    for before, after in zip(makers, makers[1:]):
+        if maker_key(after) < maker_key(before):
+            warnings.append(f'tools/makers.txt: "{after}" is out of A-Z order (it comes after "{before}")')
+            break
+
+    used = set()
+    for pos, item in enumerate(items, 1):
+        maker = item.get("maker")
+        if not isinstance(maker, str) or not maker.strip():
+            continue  # the fields check has reported it
+        if maker in makers:
+            used.add(maker)
+            continue
+        close = listed.get(maker_key(maker))
+        if not close:
+            near = difflib.get_close_matches(maker, makers, n=1, cutoff=0.8)
+            close = near[0] if near else None
+        errors.append(f'entry {pos} ("{item.get("name", "?")}"): maker "{maker}" is not in tools/makers.txt'
+                      + (f'; did you mean "{close}"?' if close else "; add it there first, or fix the spelling"))
+    for name in makers:
+        if name not in used:
+            warnings.append(f'tools/makers.txt: no item has the maker "{name}"')
+
+
 def check_worker_ceiling(highest_id, errors, warnings):
     match = re.search(r"^const CATALOG_MAX_ID = (\d+);", WORKER_JS.read_text(encoding="utf-8"), re.M)
     if not match:
@@ -945,6 +997,7 @@ def main():
         if len(spellings) > 1:
             warnings.append("series spelled more than one way: " + " / ".join(f'"{s}"' for s in sorted(spellings)))
 
+    check_makers(items, apply_makers.load_makers(), errors, warnings)
     check_reading_orders(items, errors, warnings)
     highest_game_id = check_games(errors, warnings)
     check_characters(items, errors, warnings)

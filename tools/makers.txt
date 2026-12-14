@@ -1,0 +1,17 @@
+# The makers and publishers an item's "maker" may name: one per line, A-Z.
+# tools/validate-catalog.py rejects any other spelling, so a new maker is
+# added here first and then to its items.
+#
+# The rules:
+# - The maker is the company whose brand the item was sold under, as printed
+#   on it. A statue PureArts made for Ubicollectibles is Ubicollectibles. A
+#   product line gives way to its company: a Funko Pop is Funko.
+# - A book takes the publisher of the edition the entry describes.
+# - A game edition (collector's edition, special edition, steelbook) is Ubisoft.
+# - Never a guess. An item whose maker can't be confirmed has no "maker".
+# - Imprints of one publisher share a name when the difference means nothing
+#   to a collector: Dark Horse Comics, Books and Deluxe are all "Dark Horse".
+#   Titan Books and Titan Comics stay two.
+#
+# The item card says "Publisher" on books and comics, "Label" on music and
+# "Maker" on everything else; the field is "maker" for all of them.

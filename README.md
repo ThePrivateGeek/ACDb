@@ -203,7 +203,14 @@ tools/
                    Worker's CATALOG_MAX_ID is above the highest item id, that
                    card thumbnails are up to date, that new images are at
                    most 1600x2400, that the item and list pages are current,
-                   and that the two emblem files hold the same drawing)
+                   and that the two emblem files hold the same drawing; an
+                   item's maker must be on the list in makers.txt)
+  makers.txt     — the makers and publishers an item's "maker" may name, one
+                   spelling each, with the rules for choosing one
+  apply-makers.py — writes makers into database.js from a table of id;maker
+                   lines (python3 tools/apply-makers.py <table>)
+  propose-makers.py — reads each item without a maker and proposes one with its
+                   reason, as a review sheet; changes nothing in the catalog
   build-thumbs.py — makes the small card copies of item images in images/thumbs/
                    (python3 tools/build-thumbs.py after adding or replacing images)
   build-images.py — rebuilds the gallery arrays in images.js from the _01, _02...

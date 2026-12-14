@@ -40,6 +40,10 @@ ACDb (Assassin's Creed Collector's Database) is a fan-made, solo-maintained stat
 - **Field values must match:**
   - `game` values must match `SHORT_GAME_NAMES` in `js/app.js`.
   - Categories must match the Category list in `.github/ISSUE_TEMPLATE/missing-item.yml`. The validator reads its categories from there ("Not sure" isn't one), so a new category goes into that form first, and its list-page name into `CATEGORY_PLURALS` in `tools/build-item-pages.py`.
+- **Makers** (`maker`, optional; being filled in, in batches the owner reviews):
+  - The value must be a name in `tools/makers.txt`, spelled as it is there. A new maker goes into that list first. The rules for choosing one are at the top of that file.
+  - Never a guess: an item whose maker can't be confirmed has no `maker`.
+  - Write makers with `tools/apply-makers.py`, not by hand; a new item's entry takes its `maker` line straight before `"type"`.
 - **Renaming an item** keeps the collection safe, but you must:
   - update its `images.js` key;
   - add old slug → id in `js/slug-aliases.js` (never remove alias entries);
@@ -71,6 +75,8 @@ ACDb (Assassin's Creed Collector's Database) is a fan-made, solo-maintained stat
 | `python3 tools/build-images.py` | After adding or removing gallery images (`_NN.webp`) |
 | `python3 tools/build-item-pages.py` | After adding, renaming or removing items, or changing an item's text or main photo: writes the search-engine pages in `item/` and `items/` and `sitemap.xml` (`--check` writes nothing; the validator fails until it's run) |
 | `python3 tools/serve.py` | The local preview on port 8000 (see Environment) |
+| `python3 tools/propose-makers.py --md <sheet>` | To see which items have no maker yet and what their text suggests (writes a review sheet; changes nothing) |
+| `python3 tools/apply-makers.py <table>` | To write approved makers into `database.js` from `id;maker` lines (`--dry-run` writes nothing); then run the validator |
 | `python3 tools/build-thumbs.py` | After adding, replacing or removing item images: writes the small card copies in `images/thumbs/` and `js/thumbs.js` (only redoes what changed; the validator fails until it's run) |
 | `python3 tools/flag-large-images.py` | Sanity check after adding images |
 | `python3 tools/make-portrait.py <image> <slug> --box L,T,W` | A character portrait: crops a 3:4 box and writes `images/characters/<slug>.webp` (300x400); then set the character's `image` |
