@@ -136,6 +136,11 @@
         [['board game'], 'type', ['Board Game']],
         [['card game'], 'type', ['Card Game']],
         [['vinyl soundtrack'], 'type', ['Vinyl Soundtrack']],
+        [['bust'], 'type', ['Bust']],
+        [['scale statue'], 'type', ['Scale Statue']],
+        [['vinyl figure'], 'type', ['Vinyl Figure']],
+        [['plush', 'plushie', 'plush toy'], 'type', ['Plush']],
+        [['bobblehead', 'bobble head'], 'type', ['Bobblehead']],
     ];
 
     // Other names for a game, on top of its title without "Assassin's Creed"

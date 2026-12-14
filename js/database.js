@@ -249,7 +249,7 @@ const AC_DATABASE = [
     "description": "The Renegade figurine by Ubicollectibles is a 24cm tall PVC collectible featuring Shay Patrick Cormac walking through a snowy, rocky landscape, capturing his transition from Assassin to Templar. Released in 2018, it showcases high-detail, including his iconic rifle, pistols, and specialized, red-and-white accented gear.",
     "contents": "Shay in his Templar outfit walking on a snowy base, armed with his signature air rifle and two pistols.",
     "maker": "Ubicollectibles",
-    "type": "Ubicollectibles",
+    "type": "Statue",
     "characters": [17]
   },
   {
@@ -261,7 +261,7 @@ const AC_DATABASE = [
     "description": "Shay action figure comes equipped with a pistol, rifle and sword",
     "contents": "Figure comes with Pistol, Air Rifle and Sword accessories",
     "maker": "McFarlane Toys",
-    "type": "McFarlane",
+    "type": "Action Figure",
     "characters": [17]
   },
   {
@@ -273,7 +273,7 @@ const AC_DATABASE = [
     "description": "Connor's father and Templar Grand Master. Comes with sword and pistol. ~25 points of articulation. McFarlane Series 1.",
     "contents": "Haytham Kenway figure with sword and pistol accessories",
     "maker": "McFarlane Toys",
-    "type": "McFarlane",
+    "type": "Action Figure",
     "characters": [15]
   },
   {
@@ -285,7 +285,7 @@ const AC_DATABASE = [
     "description": "Alternate-reality Connor from 'The Tyranny of King Washington' DLC, in a different outfit from the standard Connor figure. McFarlane Series 1.",
     "contents": "Ratonhnhake:ton figure with accessories",
     "maker": "McFarlane Toys",
-    "type": "McFarlane",
+    "type": "Action Figure",
     "characters": [16]
   },
   {
@@ -297,7 +297,7 @@ const AC_DATABASE = [
     "description": "1700s naval captain from AC IV: Black Flag with navy blue, gold-trimmed fearnought jacket. McFarlane Series 1.",
     "contents": "Benjamin Hornigold figure with accessories",
     "maker": "McFarlane Toys",
-    "type": "McFarlane",
+    "type": "Action Figure",
     "characters": [106]
   },
   {
@@ -309,7 +309,7 @@ const AC_DATABASE = [
     "description": "Edward Teach (Blackbeard) the legendary pirate. ~27 points of articulation. Comes with four pistols, rifle, and sword. McFarlane Series 1.",
     "contents": "Blackbeard figure with four pistols, rifle, and sword",
     "maker": "McFarlane Toys",
-    "type": "McFarlane",
+    "type": "Action Figure",
     "characters": [21]
   },
   {
@@ -321,7 +321,7 @@ const AC_DATABASE = [
     "description": "Bartholomew Roberts, the legendary pirate known as Black Bart, from AC IV: Black Flag. McFarlane Series 1.",
     "contents": "Black Bart figure with accessories",
     "maker": "McFarlane Toys",
-    "type": "McFarlane",
+    "type": "Action Figure",
     "characters": [105]
   },
   {
@@ -333,7 +333,7 @@ const AC_DATABASE = [
     "description": "Adewale, a freed slave who became an Assassin, from AC IV: Black Flag's Freedom Cry DLC. McFarlane Series 2.",
     "contents": "Adewale figure with accessories",
     "maker": "McFarlane Toys",
-    "type": "McFarlane",
+    "type": "Action Figure",
     "characters": [18]
   },
   {
@@ -345,7 +345,7 @@ const AC_DATABASE = [
     "description": "The lead Assassin from AC Unity, armed with Phantom Blade (wrist crossbow), French cutlass, and multi-barreled pistol. McFarlane Series 3.",
     "contents": "Arno Dorian figure with Phantom Blade, cutlass, and pistol",
     "maker": "McFarlane Toys",
-    "type": "McFarlane",
+    "type": "Action Figure",
     "characters": [36]
   },
   {
@@ -357,7 +357,7 @@ const AC_DATABASE = [
     "description": "Mayan Assassin Mentor and leader of the Caribbean Brotherhood from AC IV: Black Flag. Walgreens exclusive. McFarlane Series 3.",
     "contents": "Ah Tabai figure with accessories",
     "maker": "McFarlane Toys",
-    "type": "McFarlane",
+    "type": "Action Figure",
     "characters": [111]
   },
   {
@@ -369,7 +369,7 @@ const AC_DATABASE = [
     "description": "Edward Kenway wearing the golden Mayan/First Civilization armor unlocked by collecting all Mayan Keystones in AC IV: Black Flag. Target exclusive. McFarlane Series 3.",
     "contents": "Edward Kenway (Mayan Outfit) figure with accessories",
     "maker": "McFarlane Toys",
-    "type": "McFarlane",
+    "type": "Action Figure",
     "characters": [14]
   },
   {
@@ -381,7 +381,7 @@ const AC_DATABASE = [
     "description": "Connor Kenway in an alternate look featuring a mohawk hairstyle, based on his appearance in AC III. Walgreens exclusive (also at other select retailers). McFarlane Series 2.",
     "contents": "Connor (Mohawk) figure with accessories",
     "maker": "McFarlane Toys",
-    "type": "McFarlane",
+    "type": "Action Figure",
     "characters": [16]
   },
   {
@@ -393,7 +393,7 @@ const AC_DATABASE = [
     "description": "Arno Dorian in an alternate costume designed by Todd McFarlane himself, featuring a unique Master Assassin outfit distinct from his standard Unity robes. McFarlane Series 4.",
     "contents": "Arno Dorian (Master Assassin Outfit) figure with accessories",
     "maker": "McFarlane Toys",
-    "type": "McFarlane",
+    "type": "Action Figure",
     "characters": [36]
   },
   {
@@ -405,7 +405,7 @@ const AC_DATABASE = [
     "description": "Translucent blue-glowing version of Arno Dorian depicting the Eagle Vision effect. The first-ever Eagle Vision figure in the McFarlane AC line. Walgreens exclusive. McFarlane Series 4.",
     "contents": "Eagle Vision Arno Dorian translucent figure with accessories",
     "maker": "McFarlane Toys",
-    "type": "McFarlane",
+    "type": "Action Figure",
     "characters": [36]
   },
   {
@@ -429,7 +429,7 @@ const AC_DATABASE = [
     "description": "Jacob Frye in Blackguard outfit from AC Syndicate. Equipped with cane sword, two pistols, and detachable hood. GameStop exclusive. McFarlane Series 4.",
     "contents": "Jacob Frye figure with cane sword, pistols, and detachable hood",
     "maker": "McFarlane Toys",
-    "type": "McFarlane",
+    "type": "Action Figure",
     "characters": [38]
   },
   {
@@ -441,7 +441,7 @@ const AC_DATABASE = [
     "description": "Jacob Frye in Union outfit from AC Syndicate. Armed with cane sword, two large pistols, kukri, and extended/retracted hidden blades. McFarlane Series 5.",
     "contents": "Jacob Frye figure with cane sword, pistols, kukri, and hidden blades",
     "maker": "McFarlane Toys",
-    "type": "McFarlane",
+    "type": "Action Figure",
     "characters": [38]
   },
   {
@@ -453,7 +453,7 @@ const AC_DATABASE = [
     "description": "Ezio in a unique tricolor outfit from AC Revelations. McFarlane Series 5.",
     "contents": "Ezio Auditore figure with accessories",
     "maker": "McFarlane Toys",
-    "type": "McFarlane",
+    "type": "Action Figure",
     "characters": [1]
   },
   {
@@ -465,7 +465,7 @@ const AC_DATABASE = [
     "description": "Connor in his unhooded Revolutionary costume from AC III. McFarlane Series 5.",
     "contents": "Connor figure with accessories",
     "maker": "McFarlane Toys",
-    "type": "McFarlane",
+    "type": "Action Figure",
     "characters": [16]
   },
   {
@@ -477,7 +477,7 @@ const AC_DATABASE = [
     "description": "7-inch scale figure sculpted from 3D game assets from AC III. Comes with bow and arrow and a stylized display base. Part of McFarlane's Color Tops collector program (Red Wave). Announced for September 2016 at $19.99.",
     "contents": "Connor 7-inch figure with bow, arrow, and display base",
     "maker": "McFarlane Toys",
-    "type": "McFarlane",
+    "type": "Action Figure",
     "characters": [16]
   },
   {
@@ -548,7 +548,7 @@ const AC_DATABASE = [
     "description": "Inspired by the first act of the saga, this statue depicts Altair Ibn-La'Ahad, the hero featured in Assassin's Creed.",
     "contents": "Statue of Altair Ibn-La'Ahad",
     "maker": "Ubicollectibles",
-    "type": "Ubicollectibles",
+    "type": "Statue",
     "characters": [2]
   },
   {
@@ -746,7 +746,7 @@ const AC_DATABASE = [
     "description": "Premium 1/4 scale polyresin statue of Altair with illuminated LED Animus effect. Part of PureArts' Animus Collection.",
     "contents": "1/4 scale Altair statue with LED Animus base",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "Scale Statue",
     "characters": [2]
   },
   {
@@ -758,7 +758,7 @@ const AC_DATABASE = [
     "description": "Ultra-premium 1/2 scale statue of Altair. The largest and most detailed Assassin's Creed statue produced.",
     "contents": "1/2 scale Altair statue",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "Scale Statue",
     "characters": [2]
   },
   {
@@ -770,7 +770,7 @@ const AC_DATABASE = [
     "description": "Premium 1/4 scale statue of Ezio Auditore with illuminated LED Animus effect.",
     "contents": "1/4 scale Ezio statue with LED Animus base",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "Scale Statue",
     "characters": [1]
   },
   {
@@ -782,7 +782,7 @@ const AC_DATABASE = [
     "description": "11-inch scale statue of Ezio Auditore. More affordable entry in the Animus collection.",
     "contents": "1/8 scale Ezio statue",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "Scale Statue",
     "characters": [1]
   },
   {
@@ -794,7 +794,7 @@ const AC_DATABASE = [
     "description": "Premium 1/4 scale statue of Connor Kenway with LED Animus effect. Seventh in the Animus Collection.",
     "contents": "1/4 scale Connor statue with LED Animus base",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "Scale Statue",
     "characters": [16]
   },
   {
@@ -806,7 +806,7 @@ const AC_DATABASE = [
     "description": "Smaller scale version of the Connor Animus statue.",
     "contents": "1/8 scale Connor statue",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "Scale Statue",
     "characters": [16]
   },
   {
@@ -818,7 +818,7 @@ const AC_DATABASE = [
     "description": "Premium 1/4 scale statue of Edward Kenway with LED Animus effect.",
     "contents": "1/4 scale Edward Kenway statue with LED Animus base",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "Scale Statue",
     "characters": [14]
   },
   {
@@ -830,7 +830,7 @@ const AC_DATABASE = [
     "description": "Premium 1/4 scale statue of Arno Dorian with LED Animus effect.",
     "contents": "1/4 scale Arno statue with LED Animus base",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "Scale Statue",
     "characters": [36]
   },
   {
@@ -842,7 +842,7 @@ const AC_DATABASE = [
     "description": "Premium 1/4 scale dual-figure statue of Jacob and Evie Frye with LED Animus effect.",
     "contents": "1/4 scale Jacob and Evie diorama statue with LED Animus base",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "Scale Statue",
     "characters": [38, 39]
   },
   {
@@ -854,7 +854,7 @@ const AC_DATABASE = [
     "description": "1/8 scale statue of Bayek of Siwa from the Animus Collection.",
     "contents": "1/8 scale Bayek statue",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "Scale Statue",
     "characters": [26]
   },
   {
@@ -866,7 +866,7 @@ const AC_DATABASE = [
     "description": "11-inch scale statue of Kassandra from the Animus Collection.",
     "contents": "1/8 scale Kassandra statue",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "Scale Statue",
     "characters": [30]
   },
   {
@@ -878,7 +878,7 @@ const AC_DATABASE = [
     "description": "Dynamic 1/6 scale diorama depicting the iconic Spartan Kick scene.",
     "contents": "1/6 scale Spartan Kick diorama statue",
     "maker": "PureArts",
-    "type": "PureArts"
+    "type": "Scale Statue"
   },
   {
     "id": 76,
@@ -886,10 +886,10 @@ const AC_DATABASE = [
     "game": "Assassin's Creed Valhalla",
     "year": 2022,
     "category": "Statue",
-    "description": "Premium Animus statue of Eivor from Valhalla.",
-    "contents": "Animus Eivor statue with LED base",
+    "description": "Premium 1/4 scale Animus statue of Eivor from Valhalla, in polyresin, about 63 cm (25 in) tall.",
+    "contents": "1/4 scale Animus Eivor statue with LED base",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "Scale Statue",
     "characters": [32]
   },
   {
@@ -901,7 +901,7 @@ const AC_DATABASE = [
     "description": "Smaller scale Animus statue of Eivor from Valhalla.",
     "contents": "1/8 scale Eivor statue",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "Scale Statue",
     "characters": [32]
   },
   {
@@ -913,7 +913,7 @@ const AC_DATABASE = [
     "description": "Premium 1/4 scale statue of Basim with LED Animus effect.",
     "contents": "1/4 scale Basim statue with LED Animus base",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "Scale Statue",
     "characters": [34]
   },
   {
@@ -925,7 +925,7 @@ const AC_DATABASE = [
     "description": "Smaller scale Animus statue of Basim.",
     "contents": "1/8 scale Basim statue",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "Scale Statue",
     "characters": [34]
   },
   {
@@ -937,7 +937,7 @@ const AC_DATABASE = [
     "description": "Smaller scale Animus statue of Altair.",
     "contents": "1/8 scale Altair statue",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "Scale Statue",
     "characters": [2]
   },
   {
@@ -949,7 +949,7 @@ const AC_DATABASE = [
     "description": "Premium 1/4 scale dual-character diorama with LED Animus effect.",
     "contents": "1/4 scale Naoe and Yasuke diorama statue with LED Animus base",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "Scale Statue",
     "characters": [45, 46]
   },
   {
@@ -961,7 +961,7 @@ const AC_DATABASE = [
     "description": "1/8 scale statue of Yasuke from the Animus Collection.",
     "contents": "1/8 scale Yasuke statue",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "Scale Statue",
     "characters": [46]
   },
   {
@@ -973,7 +973,7 @@ const AC_DATABASE = [
     "description": "1/8 scale statue of Naoe from the Animus Collection.",
     "contents": "1/8 scale Naoe statue",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "Scale Statue",
     "characters": [45]
   },
   {
@@ -985,7 +985,7 @@ const AC_DATABASE = [
     "description": "1/4 scale bust of Naoe.",
     "contents": "1/4 scale Naoe bust",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "Bust",
     "characters": [45]
   },
   {
@@ -997,7 +997,7 @@ const AC_DATABASE = [
     "description": "1/4 scale bust of Yasuke.",
     "contents": "1/4 scale Yasuke bust",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "Bust",
     "characters": [46]
   },
   {
@@ -1009,7 +1009,7 @@ const AC_DATABASE = [
     "description": "Affordable PVC figure set of Naoe and Yasuke from the Qlectors line.",
     "contents": "PVC figures of Naoe and Yasuke",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "Figurine",
     "characters": [45, 46]
   },
   {
@@ -1021,7 +1021,7 @@ const AC_DATABASE = [
     "description": "Affordable PVC figure of Ezio performing the iconic Leap of Faith.",
     "contents": "PVC Ezio Leap of Faith figure",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "Figurine",
     "characters": [1]
   },
   {
@@ -1044,7 +1044,7 @@ const AC_DATABASE = [
     "description": "Statue depicting Ezio Auditore launching into a dive from the top of a collapsed church. 39cm tall.",
     "contents": "39cm Ezio Leap of Faith statue",
     "maker": "Ubicollectibles",
-    "type": "Ubicollectibles",
+    "type": "Statue",
     "characters": [1]
   },
   {
@@ -1056,7 +1056,7 @@ const AC_DATABASE = [
     "description": "Highly detailed hand-crafted statuette depicting Ezio in a combative stance from Brotherhood.",
     "contents": "Ezio's Fury statue",
     "maker": "Ubicollectibles",
-    "type": "Ubicollectibles",
+    "type": "Statue",
     "characters": [1]
   },
   {
@@ -1068,7 +1068,7 @@ const AC_DATABASE = [
     "description": "Legacy Collection bust of Altair Ibn-La'Ahad with throwing knives, pouches, and shoulder guard with hidden blade. 19cm tall.",
     "contents": "19cm Altair bust figurine",
     "maker": "Ubicollectibles",
-    "type": "Ubicollectibles Bust",
+    "type": "Bust",
     "characters": [2]
   },
   {
@@ -1080,7 +1080,7 @@ const AC_DATABASE = [
     "description": "Legacy Collection bust of Ezio Auditore as he appears in Revelations at age 52, with embroidered hood and shoulder guard.",
     "contents": "19cm Ezio bust figurine",
     "maker": "Ubicollectibles",
-    "type": "Ubicollectibles Bust",
+    "type": "Bust",
     "characters": [1]
   },
   {
@@ -1092,7 +1092,7 @@ const AC_DATABASE = [
     "description": "Legacy Collection bust of Connor Kenway.",
     "contents": "19cm Connor bust figurine",
     "maker": "Ubicollectibles",
-    "type": "Ubicollectibles Bust",
+    "type": "Bust",
     "characters": [16]
   },
   {
@@ -1104,7 +1104,7 @@ const AC_DATABASE = [
     "description": "Legacy Collection bust of Edward Kenway.",
     "contents": "19cm Edward Kenway bust figurine",
     "maker": "Ubicollectibles",
-    "type": "Ubicollectibles Bust",
+    "type": "Bust",
     "characters": [14]
   },
   {
@@ -1116,7 +1116,7 @@ const AC_DATABASE = [
     "description": "Legacy Collection bust of Aveline de Grandpre with tricorn hat, detailed dress and ornaments. 19cm with removable base.",
     "contents": "19cm Aveline bust figurine with removable base",
     "maker": "Ubicollectibles",
-    "type": "Ubicollectibles Bust",
+    "type": "Bust",
     "characters": [19]
   },
   {
@@ -1128,7 +1128,7 @@ const AC_DATABASE = [
     "description": "27cm PVC statue of Aveline in a lethal encounter with an alligator. Limited to 9,000 pieces worldwide with certificate of authenticity.",
     "contents": "27cm Aveline statue with certificate of authenticity",
     "maker": "Ubicollectibles",
-    "type": "Ubicollectibles",
+    "type": "Statue",
     "characters": [19]
   },
   {
@@ -1140,7 +1140,7 @@ const AC_DATABASE = [
     "description": "Statue depicting Altair holding the Apple of Eden.",
     "contents": "Altair Apple of Eden Keeper statue",
     "maker": "Ubicollectibles",
-    "type": "Ubicollectibles",
+    "type": "Statue",
     "characters": [2]
   },
   {
@@ -1152,7 +1152,7 @@ const AC_DATABASE = [
     "description": "Statue of Jacob Frye in a threatening pose holding his cane behind his shoulder. Includes lithography.",
     "contents": "Jacob Frye statue with lithography",
     "maker": "Ubicollectibles",
-    "type": "Ubicollectibles",
+    "type": "Statue",
     "characters": [38]
   },
   {
@@ -1164,7 +1164,7 @@ const AC_DATABASE = [
     "description": "Statue of Evie Frye in an offensive position with dagger drawn.",
     "contents": "Evie Frye statue",
     "maker": "Ubicollectibles",
-    "type": "Ubicollectibles",
+    "type": "Statue",
     "characters": [39]
   },
   {
@@ -1176,7 +1176,7 @@ const AC_DATABASE = [
     "description": "33cm diorama combining both Jacob and Evie figurines together.",
     "contents": "33cm Jacob and Evie diorama (combining both individual figurines)",
     "maker": "Ubicollectibles",
-    "type": "Ubicollectibles",
+    "type": "Statue",
     "characters": [38, 39]
   },
   {
@@ -1188,7 +1188,7 @@ const AC_DATABASE = [
     "description": "Statue of Bayek of Siwa. Can be combined with Aya figurine to form a diorama.",
     "contents": "Bayek statue",
     "maker": "Ubicollectibles",
-    "type": "Ubicollectibles",
+    "type": "Statue",
     "characters": [26]
   },
   {
@@ -1200,7 +1200,7 @@ const AC_DATABASE = [
     "description": "Statue of Aya. Can be combined with Bayek figurine to form a diorama.",
     "contents": "Aya statue",
     "maker": "Ubicollectibles",
-    "type": "Ubicollectibles",
+    "type": "Statue",
     "characters": [27]
   },
   {
@@ -1212,7 +1212,7 @@ const AC_DATABASE = [
     "description": "32cm statue of Alexios from Odyssey.",
     "contents": "32cm Alexios statue",
     "maker": "Ubicollectibles",
-    "type": "Ubicollectibles",
+    "type": "Statue",
     "characters": [31]
   },
   {
@@ -1224,7 +1224,7 @@ const AC_DATABASE = [
     "description": "29cm statue of Kassandra from Odyssey.",
     "contents": "29cm Kassandra statue",
     "maker": "Ubicollectibles",
-    "type": "Ubicollectibles",
+    "type": "Statue",
     "characters": [30]
   },
   {
@@ -1236,7 +1236,7 @@ const AC_DATABASE = [
     "description": "Limited edition statue of Alexios on a Medusa base in Hero of Sparta outfit with Broken Spear of Leonidas. Numbered, limited to 1,900 units with certificate of authenticity.",
     "contents": "Alexios Legendary statue with certificate of authenticity",
     "maker": "Ubicollectibles",
-    "type": "Ubicollectibles",
+    "type": "Statue",
     "characters": [31]
   },
   {
@@ -1260,7 +1260,7 @@ const AC_DATABASE = [
     "description": "24cm statue of Aguilar from the Assassin's Creed film. Face carved from 3D scans of Michael Fassbender.",
     "contents": "24cm Aguilar statue",
     "maker": "Ubicollectibles",
-    "type": "Ubicollectibles",
+    "type": "Statue",
     "characters": [58]
   },
   {
@@ -1272,7 +1272,7 @@ const AC_DATABASE = [
     "description": "Statue of Maria from the Assassin's Creed film.",
     "contents": "Maria statue",
     "maker": "Ubicollectibles",
-    "type": "Ubicollectibles",
+    "type": "Statue",
     "characters": [59]
   },
   {
@@ -1284,7 +1284,7 @@ const AC_DATABASE = [
     "description": "14-inch Aguilar statue with the likeness of Michael Fassbender. Includes exclusive triptych folder with three lithographs.",
     "contents": "35cm Aguilar statue, triptych folder with three high-quality lithographs",
     "maker": "Triforce",
-    "type": "Triforce",
+    "type": "Statue",
     "characters": [58]
   },
   {
@@ -1850,7 +1850,7 @@ const AC_DATABASE = [
     "description": "Funko Pop! vinyl figure of Altair from the original Assassin's Creed.",
     "contents": "Pop! vinyl figure",
     "maker": "Funko",
-    "type": "Funko Pop",
+    "type": "Vinyl Figure",
     "characters": [2]
   },
   {
@@ -1862,7 +1862,7 @@ const AC_DATABASE = [
     "description": "Funko Pop Assassin's Creed Game Cover #901 Altair",
     "contents": "Funko Pop Assassin's Creed Game Cover",
     "maker": "Funko",
-    "type": "Funko Pop",
+    "type": "Vinyl Figure",
     "characters": [2]
   },
   {
@@ -1874,7 +1874,7 @@ const AC_DATABASE = [
     "description": "Funko Pop! vinyl figure of Ezio Auditore in standard white robes.",
     "contents": "Pop! vinyl figure",
     "maker": "Funko",
-    "type": "Funko Pop",
+    "type": "Vinyl Figure",
     "characters": [1]
   },
   {
@@ -1886,7 +1886,7 @@ const AC_DATABASE = [
     "description": "GameStop exclusive translucent blue Ezio variant representing Eagle Vision.",
     "contents": "Pop! vinyl figure (translucent blue exclusive)",
     "maker": "Funko",
-    "type": "Funko Pop",
+    "type": "Vinyl Figure",
     "characters": [1]
   },
   {
@@ -1898,7 +1898,7 @@ const AC_DATABASE = [
     "description": "Black robed variant of Ezio Funko Pop!",
     "contents": "Pop! vinyl figure (black variant)",
     "maker": "Funko",
-    "type": "Funko Pop",
+    "type": "Vinyl Figure",
     "characters": [1]
   },
   {
@@ -1910,7 +1910,7 @@ const AC_DATABASE = [
     "description": "Funko Pop! vinyl figure of Connor Kenway.",
     "contents": "Pop! vinyl figure",
     "maker": "Funko",
-    "type": "Funko Pop",
+    "type": "Vinyl Figure",
     "characters": [16]
   },
   {
@@ -1922,7 +1922,7 @@ const AC_DATABASE = [
     "description": "Funko Pop! vinyl figure of Edward Kenway.",
     "contents": "Pop! vinyl figure",
     "maker": "Funko",
-    "type": "Funko Pop",
+    "type": "Vinyl Figure",
     "characters": [14]
   },
   {
@@ -1934,7 +1934,7 @@ const AC_DATABASE = [
     "description": "Funko Pop! vinyl figure of the Plague Doctor multiplayer character.",
     "contents": "Pop! vinyl figure",
     "maker": "Funko",
-    "type": "Funko Pop"
+    "type": "Vinyl Figure"
   },
   {
     "id": 168,
@@ -1945,7 +1945,7 @@ const AC_DATABASE = [
     "description": "Funko Pop! vinyl figure of Aveline de Grandpre.",
     "contents": "Pop! vinyl figure",
     "maker": "Funko",
-    "type": "Funko Pop",
+    "type": "Vinyl Figure",
     "characters": [19]
   },
   {
@@ -1957,7 +1957,7 @@ const AC_DATABASE = [
     "description": "Funko Pop! vinyl figure of Arno Dorian.",
     "contents": "Pop! vinyl figure",
     "maker": "Funko",
-    "type": "Funko Pop",
+    "type": "Vinyl Figure",
     "characters": [36]
   },
   {
@@ -1969,7 +1969,7 @@ const AC_DATABASE = [
     "description": "Funko Pop! vinyl figure of Elise de la Serre.",
     "contents": "Pop! vinyl figure",
     "maker": "Funko",
-    "type": "Funko Pop",
+    "type": "Vinyl Figure",
     "characters": [37]
   },
   {
@@ -1981,7 +1981,7 @@ const AC_DATABASE = [
     "description": "Funko Pop! vinyl figure of Jacob Frye.",
     "contents": "Pop! vinyl figure",
     "maker": "Funko",
-    "type": "Funko Pop",
+    "type": "Vinyl Figure",
     "characters": [38]
   },
   {
@@ -1993,7 +1993,7 @@ const AC_DATABASE = [
     "description": "Funko Pop! vinyl figure of Evie Frye.",
     "contents": "Pop! vinyl figure",
     "maker": "Funko",
-    "type": "Funko Pop",
+    "type": "Vinyl Figure",
     "characters": [39]
   },
   {
@@ -2005,7 +2005,7 @@ const AC_DATABASE = [
     "description": "Underground Toys exclusive variant of Jacob without his hood.",
     "contents": "Pop! vinyl figure (uncloaked exclusive)",
     "maker": "Funko",
-    "type": "Funko Pop",
+    "type": "Vinyl Figure",
     "characters": [38]
   },
   {
@@ -2017,7 +2017,7 @@ const AC_DATABASE = [
     "description": "Funko Pop! vinyl figure of Eivor from Valhalla.",
     "contents": "Pop! vinyl figure",
     "maker": "Funko",
-    "type": "Funko Pop",
+    "type": "Vinyl Figure",
     "characters": [32]
   },
   {
@@ -2029,7 +2029,7 @@ const AC_DATABASE = [
     "description": "GameStop exclusive Eivor variant wielding double axes.",
     "contents": "Pop! vinyl figure (double axe exclusive)",
     "maker": "Funko",
-    "type": "Funko Pop",
+    "type": "Vinyl Figure",
     "characters": [32]
   },
   {
@@ -2041,7 +2041,7 @@ const AC_DATABASE = [
     "description": "Funko Pop! vinyl figure of Aguilar from the Assassin's Creed movie.",
     "contents": "Pop! vinyl figure",
     "maker": "Funko",
-    "type": "Funko Pop",
+    "type": "Vinyl Figure",
     "characters": [58]
   },
   {
@@ -2053,7 +2053,7 @@ const AC_DATABASE = [
     "description": "Funko Pop! vinyl figure of Maria from the Assassin's Creed movie.",
     "contents": "Pop! vinyl figure",
     "maker": "Funko",
-    "type": "Funko Pop",
+    "type": "Vinyl Figure",
     "characters": [59]
   },
   {
@@ -2065,7 +2065,7 @@ const AC_DATABASE = [
     "description": "Funko Pop! vinyl figure of Ojeda from the Assassin's Creed movie.",
     "contents": "Pop! vinyl figure",
     "maker": "Funko",
-    "type": "Funko Pop",
+    "type": "Vinyl Figure",
     "characters": [199]
   },
   {
@@ -2077,7 +2077,7 @@ const AC_DATABASE = [
     "description": "Funko Pop! vinyl figure of Callum Lynch from the Assassin's Creed movie.",
     "contents": "Pop! vinyl figure",
     "maker": "Funko",
-    "type": "Funko Pop",
+    "type": "Vinyl Figure",
     "characters": [57]
   },
   {
@@ -2089,7 +2089,7 @@ const AC_DATABASE = [
     "description": "Loot Crate exclusive crouching variant of Aguilar.",
     "contents": "Pop! vinyl figure (crouching exclusive)",
     "maker": "Funko",
-    "type": "Funko Pop",
+    "type": "Vinyl Figure",
     "characters": [58]
   },
   {
@@ -2101,7 +2101,7 @@ const AC_DATABASE = [
     "description": "7-inch articulated action figure of Altair with included weapons and accessories.",
     "contents": "7-inch Altair action figure with weapons",
     "maker": "McFarlane Toys",
-    "type": "McFarlane",
+    "type": "Action Figure",
     "characters": [2]
   },
   {
@@ -2113,7 +2113,7 @@ const AC_DATABASE = [
     "description": "7-inch articulated action figure of Ezio Auditore with included weapons.",
     "contents": "7-inch Ezio action figure with weapons",
     "maker": "McFarlane Toys",
-    "type": "McFarlane",
+    "type": "Action Figure",
     "characters": [1]
   },
   {
@@ -2125,7 +2125,7 @@ const AC_DATABASE = [
     "description": "7-inch articulated action figure of Connor Kenway with included weapons.",
     "contents": "7-inch Connor action figure with weapons",
     "maker": "McFarlane Toys",
-    "type": "McFarlane",
+    "type": "Action Figure",
     "characters": [16]
   },
   {
@@ -2137,7 +2137,7 @@ const AC_DATABASE = [
     "description": "7-inch articulated action figure of Edward Kenway.",
     "contents": "7-inch Edward Kenway action figure with weapons",
     "maker": "McFarlane Toys",
-    "type": "McFarlane",
+    "type": "Action Figure",
     "characters": [14]
   },
   {
@@ -2149,7 +2149,7 @@ const AC_DATABASE = [
     "description": "7-inch articulated action figure of Aveline including Sugarcane Machete, Blowpipe, Pistols, and Whip. Includes code for Aveline Avatar and Uplay points.",
     "contents": "7-inch Aveline action figure with Sugarcane Machete, Blowpipe, Pistols, Whip, Uplay code",
     "maker": "McFarlane Toys",
-    "type": "McFarlane",
+    "type": "Action Figure",
     "characters": [19]
   },
   {
@@ -2161,7 +2161,7 @@ const AC_DATABASE = [
     "description": "7-inch action figure of Aguilar sculpted using 3D scans of Michael Fassbender. Part of McFarlane's Color Tops collector program (Blue Wave, #12), packaged in a numbered window box. Released November 2016.",
     "contents": "7-inch Aguilar action figure with assassin sword and extended hidden blade, numbered collector box",
     "maker": "McFarlane Toys",
-    "type": "McFarlane",
+    "type": "Action Figure",
     "characters": [58]
   },
   {
@@ -2366,7 +2366,7 @@ const AC_DATABASE = [
     "description": "Highly detailed 28cm PVC statue depicting Connor Kenway in a dramatic pose about to execute an English general, inspired by the AC3 announcement trailer. Produced by Ubicollectibles.",
     "contents": "Connor 'The Last Breath' PVC statue (28cm), display base, window box packaging",
     "maker": "Ubicollectibles",
-    "type": "Ubicollectibles",
+    "type": "Statue",
     "characters": [16]
   },
   {
@@ -2378,7 +2378,7 @@ const AC_DATABASE = [
     "description": "Detailed 25cm PVC statue of Connor perched in a dead Silver Birch tree, drawing his bow. Features positionable hidden blade, real cord bowstring, and tomahawk with Assassin logo. Sculpted using Ubisoft's CGI models.",
     "contents": "Connor 'The Hunter' PVC statue (25cm), tree base/diorama, window box packaging",
     "maker": "Ubicollectibles",
-    "type": "Ubicollectibles",
+    "type": "Statue",
     "characters": [16]
   },
   {
@@ -4242,7 +4242,7 @@ const AC_DATABASE = [
     "description": "PVC statue of Edward Kenway in his iconic pirate-assassin outfit, dual-wielding his cutlasses. Produced by Ubicollectibles.",
     "contents": "Edward Kenway PVC statue, display base",
     "maker": "Ubicollectibles",
-    "type": "Ubicollectibles",
+    "type": "Statue",
     "characters": [14]
   },
   {
@@ -4254,19 +4254,19 @@ const AC_DATABASE = [
     "description": "PVC statue of the infamous pirate Blackbeard (Edward Thatch) as depicted in AC IV: Black Flag. Produced by Ubicollectibles.",
     "contents": "Blackbeard PVC statue, display base",
     "maker": "Ubicollectibles",
-    "type": "Ubicollectibles",
+    "type": "Statue",
     "characters": [21]
   },
   {
     "id": 344,
     "name": "Loot Crate Assassin's Creed IV: Black Flag Edward Kenway Figure",
     "game": "Assassin's Creed IV: Black Flag",
-    "year": 2014,
+    "year": 2017,
     "category": "Figurine",
-    "description": "Exclusive Loot Crate mini figure of Edward Kenway from AC IV: Black Flag.",
+    "description": "Exclusive Loot Crate figure of Edward Kenway from AC IV: Black Flag. It came in the Loot Gaming crate of July 2017 (theme: Booty).",
     "contents": "Edward Kenway figure",
     "maker": "Loot Crate",
-    "type": "Loot Crate",
+    "type": "Figurine",
     "characters": [14]
   },
   {
@@ -4275,10 +4275,10 @@ const AC_DATABASE = [
     "game": "Assassin's Creed Origins",
     "year": 2017,
     "category": "Figurine",
-    "description": "Exclusive Loot Crate figure of Bayek from AC Origins.",
-    "contents": "Bayek figure",
+    "description": "Exclusive Loot Crate figure of Bayek from AC Origins, about 5 inches tall, from Loot Crate's own Screen Shots line: Bayek stands on the point of a pyramid with his eagle. It came in the Loot Gaming crate of December 2017 (theme: Stealth).",
+    "contents": "Bayek figure in a few pieces to put together, with his eagle",
     "maker": "Loot Crate",
-    "type": "Loot Crate",
+    "type": "Figurine",
     "characters": [26]
   },
   {
@@ -4290,7 +4290,7 @@ const AC_DATABASE = [
     "description": "Chibi-style collectible figure of Shao Jun, approximately 10cm tall. Part of the Ubisoft Heroes Collection by Ubicollectibles.",
     "contents": "Shao Jun chibi figure (10cm)",
     "maker": "Ubicollectibles",
-    "type": "Ubisoft Heroes",
+    "type": "Figurine",
     "characters": [42]
   },
   {
@@ -4302,7 +4302,7 @@ const AC_DATABASE = [
     "description": "Chibi-style collectible figure of Ezio Auditore, approximately 10cm tall. Part of the Ubisoft Heroes Collection by Ubicollectibles.",
     "contents": "Ezio chibi figure (10cm)",
     "maker": "Ubicollectibles",
-    "type": "Ubisoft Heroes",
+    "type": "Figurine",
     "characters": [1]
   },
   {
@@ -4314,7 +4314,7 @@ const AC_DATABASE = [
     "description": "Chibi-style collectible figure of male Eivor, approximately 10cm tall. Part of the Ubisoft Heroes Collection by Ubicollectibles.",
     "contents": "Eivor (male) chibi figure (10cm)",
     "maker": "Ubicollectibles",
-    "type": "Ubisoft Heroes",
+    "type": "Figurine",
     "characters": [32]
   },
   {
@@ -4326,7 +4326,7 @@ const AC_DATABASE = [
     "description": "Chibi-style collectible figure of female Eivor, approximately 10cm tall. Part of the Ubisoft Heroes Collection by Ubicollectibles.",
     "contents": "Eivor (female) chibi figure (10cm)",
     "maker": "Ubicollectibles",
-    "type": "Ubisoft Heroes",
+    "type": "Figurine",
     "characters": [32]
   },
   {
@@ -4338,7 +4338,7 @@ const AC_DATABASE = [
     "description": "YouTooz vinyl collectible figure of Ezio Auditore, approximately 12.5cm tall. #0 in the Assassin's Creed YouTooz series.",
     "contents": "Ezio vinyl figure (12.5cm)",
     "maker": "Youtooz",
-    "type": "YouTooz",
+    "type": "Vinyl Figure",
     "characters": [1]
   },
   {
@@ -4350,7 +4350,7 @@ const AC_DATABASE = [
     "description": "YouTooz vinyl collectible figure of Eivor, approximately 12.5cm tall. #1 in the Assassin's Creed YouTooz series.",
     "contents": "Eivor vinyl figure (12.5cm)",
     "maker": "Youtooz",
-    "type": "YouTooz",
+    "type": "Vinyl Figure",
     "characters": [32]
   },
   {
@@ -4362,7 +4362,7 @@ const AC_DATABASE = [
     "description": "YouTooz vinyl collectible figure of Yasuke, approximately 12.5cm tall. #2 in the Assassin's Creed YouTooz series.",
     "contents": "Yasuke vinyl figure (12.5cm)",
     "maker": "Youtooz",
-    "type": "YouTooz",
+    "type": "Vinyl Figure",
     "characters": [46]
   },
   {
@@ -4374,7 +4374,7 @@ const AC_DATABASE = [
     "description": "YouTooz vinyl collectible figure of Naoe, approximately 12.5cm tall. #3 in the Assassin's Creed YouTooz series.",
     "contents": "Naoe vinyl figure (12.5cm)",
     "maker": "Youtooz",
-    "type": "YouTooz",
+    "type": "Vinyl Figure",
     "characters": [45]
   },
   {
@@ -4491,36 +4491,36 @@ const AC_DATABASE = [
     "id": 364,
     "name": "Jazwares - Altair Ibn-La'Ahad (Basic Series)",
     "game": "Assassin's Creed",
-    "year": 2017,
-    "category": "Figurine",
-    "description": "Jazwares Basic Series action figure of Altair Ibn-La'Ahad.",
-    "contents": "Jazwares figure",
+    "year": 2018,
+    "category": "Action Figure",
+    "description": "Jazwares Basic Series action figure of Altair Ibn-La'Ahad: 4-inch scale, with about 19 points of articulation and accessories. First sold in February 2018.",
+    "contents": "Articulated 4-inch figure with accessories",
     "maker": "Jazwares",
-    "type": "Jazwares",
+    "type": "Action Figure",
     "characters": [2]
   },
   {
     "id": 365,
     "name": "Jazwares - Evie Frye (Basic Series)",
     "game": "Assassin's Creed Syndicate",
-    "year": 2017,
-    "category": "Figurine",
-    "description": "Jazwares Basic Series action figure of Evie Frye.",
-    "contents": "Jazwares figure",
+    "year": 2018,
+    "category": "Action Figure",
+    "description": "Jazwares Basic Series action figure of Evie Frye: 4-inch scale, with about 19 points of articulation and accessories. First sold in February 2018.",
+    "contents": "Articulated 4-inch figure with accessories",
     "maker": "Jazwares",
-    "type": "Jazwares",
+    "type": "Action Figure",
     "characters": [39]
   },
   {
     "id": 366,
     "name": "Jazwares - Jacob Frye (Basic Series)",
     "game": "Assassin's Creed Syndicate",
-    "year": 2017,
-    "category": "Figurine",
-    "description": "Jazwares Basic Series action figure of Jacob Frye.",
-    "contents": "Jazwares figure",
+    "year": 2018,
+    "category": "Action Figure",
+    "description": "Jazwares Basic Series action figure of Jacob Frye: 4-inch scale, with about 19 points of articulation and accessories. First sold in February 2018.",
+    "contents": "Articulated 4-inch figure with accessories",
     "maker": "Jazwares",
-    "type": "Jazwares",
+    "type": "Action Figure",
     "characters": [38]
   },
   {
@@ -4529,10 +4529,10 @@ const AC_DATABASE = [
     "game": "Assassin's Creed",
     "year": 2018,
     "category": "Figurine",
-    "description": "Jazwares Mystery Figures mini figure of Altair Ibn-La'Ahad.",
+    "description": "Jazwares Mystery Figures mini figure of Altair Ibn-La'Ahad, sold in blind mystery packs of one figure (Series 1).",
     "contents": "Jazwares figure",
     "maker": "Jazwares",
-    "type": "Jazwares",
+    "type": "Figurine",
     "characters": [2]
   },
   {
@@ -4541,10 +4541,10 @@ const AC_DATABASE = [
     "game": "Assassin's Creed Origins",
     "year": 2018,
     "category": "Figurine",
-    "description": "Jazwares Mystery Figures mini figure of Aya.",
+    "description": "Jazwares Mystery Figures mini figure of Aya, sold in blind mystery packs of one figure (Series 1).",
     "contents": "Jazwares figure",
     "maker": "Jazwares",
-    "type": "Jazwares",
+    "type": "Figurine",
     "characters": [27]
   },
   {
@@ -4553,10 +4553,10 @@ const AC_DATABASE = [
     "game": "Assassin's Creed Origins",
     "year": 2018,
     "category": "Figurine",
-    "description": "Jazwares Mystery Figures mini figure of Bayek.",
+    "description": "Jazwares Mystery Figures mini figure of Bayek, sold in blind mystery packs of one figure (Series 1).",
     "contents": "Jazwares figure",
     "maker": "Jazwares",
-    "type": "Jazwares",
+    "type": "Figurine",
     "characters": [26]
   },
   {
@@ -4565,10 +4565,10 @@ const AC_DATABASE = [
     "game": "Assassin's Creed II",
     "year": 2018,
     "category": "Figurine",
-    "description": "Jazwares Mystery Figures mini figure of Ezio Auditore.",
+    "description": "Jazwares Mystery Figures mini figure of Ezio Auditore, sold in blind mystery packs of one figure (Series 1).",
     "contents": "Jazwares figure",
     "maker": "Jazwares",
-    "type": "Jazwares",
+    "type": "Figurine",
     "characters": [1]
   },
   {
@@ -4577,10 +4577,10 @@ const AC_DATABASE = [
     "game": "Assassin's Creed Unity",
     "year": 2018,
     "category": "Figurine",
-    "description": "Jazwares Mystery Figures chase mini figure of Thomas de Carneillon.",
+    "description": "Jazwares Mystery Figures chase mini figure of Thomas de Carneillon, sold in blind mystery packs of one figure (Series 1).",
     "contents": "Jazwares figure",
     "maker": "Jazwares",
-    "type": "Jazwares"
+    "type": "Figurine"
   },
   {
     "id": 372,
@@ -4588,10 +4588,10 @@ const AC_DATABASE = [
     "game": "Assassin's Creed Odyssey",
     "year": 2019,
     "category": "Figurine",
-    "description": "Xtreme Play Basic Series figure of Alexios.",
+    "description": "Xtreme Play Basic Series figure of Alexios: a stylized collectible figure about 3 inches tall.",
     "contents": "Xtreme Play figure",
     "maker": "Xtreme Play",
-    "type": "Xtreme Play",
+    "type": "Figurine",
     "characters": [31]
   },
   {
@@ -4600,10 +4600,10 @@ const AC_DATABASE = [
     "game": "Assassin's Creed",
     "year": 2019,
     "category": "Figurine",
-    "description": "Xtreme Play Basic Series figure of Altair.",
+    "description": "Xtreme Play Basic Series figure of Altair: a stylized collectible figure about 3 inches tall.",
     "contents": "Xtreme Play figure",
     "maker": "Xtreme Play",
-    "type": "Xtreme Play",
+    "type": "Figurine",
     "characters": [2]
   },
   {
@@ -4612,10 +4612,10 @@ const AC_DATABASE = [
     "game": "Assassin's Creed Unity",
     "year": 2019,
     "category": "Figurine",
-    "description": "Xtreme Play Basic Series figure of Arno.",
+    "description": "Xtreme Play Basic Series figure of Arno: a stylized collectible figure about 3 inches tall.",
     "contents": "Xtreme Play figure",
     "maker": "Xtreme Play",
-    "type": "Xtreme Play",
+    "type": "Figurine",
     "characters": [36]
   },
   {
@@ -4624,10 +4624,10 @@ const AC_DATABASE = [
     "game": "Assassin's Creed Origins",
     "year": 2019,
     "category": "Figurine",
-    "description": "Xtreme Play Basic Series figure of Bayek.",
+    "description": "Xtreme Play Basic Series figure of Bayek: a stylized collectible figure about 3 inches tall.",
     "contents": "Xtreme Play figure",
     "maker": "Xtreme Play",
-    "type": "Xtreme Play",
+    "type": "Figurine",
     "characters": [26]
   },
   {
@@ -4636,10 +4636,10 @@ const AC_DATABASE = [
     "game": "Assassin's Creed III",
     "year": 2019,
     "category": "Figurine",
-    "description": "Xtreme Play Basic Series figure of Connor.",
+    "description": "Xtreme Play Basic Series figure of Connor: a stylized collectible figure about 3 inches tall.",
     "contents": "Xtreme Play figure",
     "maker": "Xtreme Play",
-    "type": "Xtreme Play",
+    "type": "Figurine",
     "characters": [16]
   },
   {
@@ -4648,10 +4648,10 @@ const AC_DATABASE = [
     "game": "Assassin's Creed IV: Black Flag",
     "year": 2019,
     "category": "Figurine",
-    "description": "Xtreme Play Basic Series figure of Edward.",
+    "description": "Xtreme Play Basic Series figure of Edward: a stylized collectible figure about 3 inches tall.",
     "contents": "Xtreme Play figure",
     "maker": "Xtreme Play",
-    "type": "Xtreme Play",
+    "type": "Figurine",
     "characters": [14]
   },
   {
@@ -4660,10 +4660,10 @@ const AC_DATABASE = [
     "game": "Assassin's Creed Syndicate",
     "year": 2019,
     "category": "Figurine",
-    "description": "Xtreme Play Basic Series figure of Evie.",
+    "description": "Xtreme Play Basic Series figure of Evie: a stylized collectible figure about 3 inches tall.",
     "contents": "Xtreme Play figure",
     "maker": "Xtreme Play",
-    "type": "Xtreme Play",
+    "type": "Figurine",
     "characters": [39]
   },
   {
@@ -4672,10 +4672,10 @@ const AC_DATABASE = [
     "game": "Assassin's Creed II",
     "year": 2019,
     "category": "Figurine",
-    "description": "Xtreme Play Basic Series figure of Ezio.",
+    "description": "Xtreme Play Basic Series figure of Ezio: a stylized collectible figure about 3 inches tall.",
     "contents": "Xtreme Play figure",
     "maker": "Xtreme Play",
-    "type": "Xtreme Play",
+    "type": "Figurine",
     "characters": [1]
   },
   {
@@ -4684,10 +4684,10 @@ const AC_DATABASE = [
     "game": "Assassin's Creed Syndicate",
     "year": 2019,
     "category": "Figurine",
-    "description": "Xtreme Play Basic Series figure of Jacob.",
+    "description": "Xtreme Play Basic Series figure of Jacob: a stylized collectible figure about 3 inches tall.",
     "contents": "Xtreme Play figure",
     "maker": "Xtreme Play",
-    "type": "Xtreme Play",
+    "type": "Figurine",
     "characters": [38]
   },
   {
@@ -4696,10 +4696,10 @@ const AC_DATABASE = [
     "game": "Assassin's Creed Odyssey",
     "year": 2019,
     "category": "Figurine",
-    "description": "Xtreme Play Basic Series figure of Kassandra.",
+    "description": "Xtreme Play Basic Series figure of Kassandra: a stylized collectible figure about 3 inches tall.",
     "contents": "Xtreme Play figure",
     "maker": "Xtreme Play",
-    "type": "Xtreme Play",
+    "type": "Figurine",
     "characters": [30]
   },
   {
@@ -4711,7 +4711,7 @@ const AC_DATABASE = [
     "description": "Xtreme Play Plush figure of Altair.",
     "contents": "Xtreme Play figure",
     "maker": "Xtreme Play",
-    "type": "Xtreme Play",
+    "type": "Plush",
     "characters": [2]
   },
   {
@@ -4723,7 +4723,7 @@ const AC_DATABASE = [
     "description": "Xtreme Play Plush figure of Connor.",
     "contents": "Xtreme Play figure",
     "maker": "Xtreme Play",
-    "type": "Xtreme Play",
+    "type": "Plush",
     "characters": [16]
   },
   {
@@ -4735,7 +4735,7 @@ const AC_DATABASE = [
     "description": "Xtreme Play Plush figure of Evie.",
     "contents": "Xtreme Play figure",
     "maker": "Xtreme Play",
-    "type": "Xtreme Play",
+    "type": "Plush",
     "characters": [39]
   },
   {
@@ -4747,7 +4747,7 @@ const AC_DATABASE = [
     "description": "Xtreme Play Plush figure of Kassandra.",
     "contents": "Xtreme Play figure",
     "maker": "Xtreme Play",
-    "type": "Xtreme Play",
+    "type": "Plush",
     "characters": [30]
   },
   {
@@ -4755,11 +4755,11 @@ const AC_DATABASE = [
     "name": "Neca - Ezio (Auditore da Firenze) (Basic Series)",
     "game": "Assassin's Creed II",
     "year": 2010,
-    "category": "Figurine",
-    "description": "Neca Basic Series 7-inch figure of Ezio (Auditore da Firenze). Features include a retractable blade and a removable blade.",
-    "contents": "Neca figure",
+    "category": "Action Figure",
+    "description": "NECA Basic Series 7-inch action figure of Ezio in his white robes from Assassin's Creed II, with over 20 points of articulation. Features include a retractable blade and a removable blade. Shipped in September 2010.",
+    "contents": "7-inch action figure with accessories",
     "maker": "NECA",
-    "type": "Neca",
+    "type": "Action Figure",
     "characters": [1]
   },
   {
@@ -4767,11 +4767,11 @@ const AC_DATABASE = [
     "name": "Neca - Ezio (Master Assassin) (Basic Series)",
     "game": "Assassin's Creed II",
     "year": 2010,
-    "category": "Figurine",
-    "description": "Neca Basic Series 7-inch figure of Ezio in his dark Master Assassin attire. Features include a retractable blade.",
-    "contents": "Neca figure",
+    "category": "Action Figure",
+    "description": "NECA Basic Series 7-inch action figure of Ezio in his dark Master Assassin attire from Assassin's Creed II, with over 20 points of articulation. Features include a retractable blade. Shipped in September 2010.",
+    "contents": "7-inch action figure with accessories",
     "maker": "NECA",
-    "type": "Neca",
+    "type": "Action Figure",
     "characters": [1]
   },
   {
@@ -4779,11 +4779,11 @@ const AC_DATABASE = [
     "name": "Unimax - Cesare Borgia (Gamestars Collectibles)",
     "game": "Assassin's Creed Brotherhood",
     "year": 2011,
-    "category": "Figurine",
-    "description": "Unimax Gamestars Collectibles figure of Cesare Borgia.",
-    "contents": "Unimax figure",
+    "category": "Action Figure",
+    "description": "Unimax Gamestars Collectibles action figure of Cesare Borgia from Brotherhood: 1/18 scale (about 4 inches tall), articulated, with accessories.",
+    "contents": "Articulated 1/18 scale figure with accessories",
     "maker": "Unimax",
-    "type": "Unimax",
+    "type": "Action Figure",
     "characters": [6]
   },
   {
@@ -4791,11 +4791,11 @@ const AC_DATABASE = [
     "name": "Unimax - Ezio Auditore da Firenze (Gamestars Collectibles)",
     "game": "Assassin's Creed Brotherhood",
     "year": 2011,
-    "category": "Figurine",
-    "description": "Unimax Gamestars Collectibles figure of Ezio Auditore da Firenze.",
-    "contents": "Unimax figure",
+    "category": "Action Figure",
+    "description": "Unimax Gamestars Collectibles action figure of Ezio Auditore da Firenze from Brotherhood: 1/18 scale (about 4 inches tall), articulated, with accessories.",
+    "contents": "Articulated 1/18 scale figure with accessories",
     "maker": "Unimax",
-    "type": "Unimax",
+    "type": "Action Figure",
     "characters": [1]
   },
   {
@@ -4803,11 +4803,11 @@ const AC_DATABASE = [
     "name": "Unimax - Leonardo da Vinci (Gamestars Collectibles)",
     "game": "Assassin's Creed Brotherhood",
     "year": 2011,
-    "category": "Figurine",
-    "description": "Unimax Gamestars Collectibles figure of Leonardo da Vinci.",
-    "contents": "Unimax figure",
+    "category": "Action Figure",
+    "description": "Unimax Gamestars Collectibles action figure of Leonardo da Vinci from Brotherhood: 1/18 scale (about 4 inches tall), articulated, with accessories.",
+    "contents": "Articulated 1/18 scale figure with accessories",
     "maker": "Unimax",
-    "type": "Unimax",
+    "type": "Action Figure",
     "characters": [4]
   },
   {
@@ -4815,11 +4815,11 @@ const AC_DATABASE = [
     "name": "Unimax - Niccolo Machiavelli (Gamestars Collectibles)",
     "game": "Assassin's Creed Brotherhood",
     "year": 2011,
-    "category": "Figurine",
-    "description": "Unimax Gamestars Collectibles figure of Niccolo Machiavelli.",
-    "contents": "Unimax figure",
+    "category": "Action Figure",
+    "description": "Unimax Gamestars Collectibles action figure of Niccolo Machiavelli from Brotherhood: 1/18 scale (about 4 inches tall), articulated, with accessories.",
+    "contents": "Articulated 1/18 scale figure with accessories",
     "maker": "Unimax",
-    "type": "Unimax",
+    "type": "Action Figure",
     "characters": [9]
   },
   {
@@ -4827,22 +4827,22 @@ const AC_DATABASE = [
     "name": "Unimax - The Doctor (Gamestars Collectibles)",
     "game": "Assassin's Creed Brotherhood",
     "year": 2011,
-    "category": "Figurine",
-    "description": "Unimax Gamestars Collectibles figure of The Doctor.",
-    "contents": "Unimax figure",
+    "category": "Action Figure",
+    "description": "Unimax Gamestars Collectibles action figure of The Doctor from Brotherhood: 1/18 scale (about 4 inches tall), articulated, with accessories.",
+    "contents": "Articulated 1/18 scale figure with accessories",
     "maker": "Unimax",
-    "type": "Unimax"
+    "type": "Action Figure"
   },
   {
     "id": 393,
     "name": "Unimax - The Harlequin (Gamestars Collectibles)",
     "game": "Assassin's Creed Brotherhood",
     "year": 2011,
-    "category": "Figurine",
-    "description": "Unimax Gamestars Collectibles figure of The Harlequin.",
-    "contents": "Unimax figure",
+    "category": "Action Figure",
+    "description": "Unimax Gamestars Collectibles action figure of The Harlequin from Brotherhood: 1/18 scale (about 4 inches tall), articulated, with accessories.",
+    "contents": "Articulated 1/18 scale figure with accessories",
     "maker": "Unimax",
-    "type": "Unimax"
+    "type": "Action Figure"
   },
   {
     "id": 394,
@@ -4853,7 +4853,7 @@ const AC_DATABASE = [
     "description": "Funko Pop Dorbz figure of Altair.",
     "contents": "Funko figure",
     "maker": "Funko",
-    "type": "Funko Pop",
+    "type": "Vinyl Figure",
     "characters": [2]
   },
   {
@@ -4865,7 +4865,7 @@ const AC_DATABASE = [
     "description": "Funko Pop Dorbz figure of Arno.",
     "contents": "Funko figure",
     "maker": "Funko",
-    "type": "Funko Pop",
+    "type": "Vinyl Figure",
     "characters": [36]
   },
   {
@@ -4877,7 +4877,7 @@ const AC_DATABASE = [
     "description": "Funko Pop Dorbz figure of Elise.",
     "contents": "Funko figure",
     "maker": "Funko",
-    "type": "Funko Pop",
+    "type": "Vinyl Figure",
     "characters": [37]
   },
   {
@@ -4889,7 +4889,7 @@ const AC_DATABASE = [
     "description": "Funko Pop Dorbz figure of Edward.",
     "contents": "Funko figure",
     "maker": "Funko",
-    "type": "Funko Pop",
+    "type": "Vinyl Figure",
     "characters": [14]
   },
   {
@@ -4901,7 +4901,7 @@ const AC_DATABASE = [
     "description": "Funko Pop Dorbz figure of Ezio.",
     "contents": "Funko figure",
     "maker": "Funko",
-    "type": "Funko Pop",
+    "type": "Vinyl Figure",
     "characters": [1]
   },
   {
@@ -4913,7 +4913,7 @@ const AC_DATABASE = [
     "description": "Funko Pop Dorbz figure of Jacob.",
     "contents": "Funko figure",
     "maker": "Funko",
-    "type": "Funko Pop",
+    "type": "Vinyl Figure",
     "characters": [38]
   },
   {
@@ -5066,24 +5066,24 @@ const AC_DATABASE = [
     "id": 413,
     "name": "Neca Altair (Basic Series)",
     "game": "Assassin's Creed",
-    "year": 2009,
-    "category": "Figurine",
-    "description": "7 inches tall figure of Altair Ibn-La'Ahad from the Basic Series by Neca. Features include a retractable blade and a removable Sword & Daggers.",
-    "contents": "Altair figurine",
+    "year": 2007,
+    "category": "Action Figure",
+    "description": "7-inch action figure of Altair Ibn-La'Ahad from the Basic Series by NECA (its Player Select line), ball-jointed at the neck, shoulders, waist, elbows, wrists, thighs, knees and ankles. Features include a retractable wrist blade and a removable sword and dagger. Released in November 2007, for the game's launch.",
+    "contents": "Altair action figure with retractable wrist blade, four throwing knives, long sword and dagger",
     "maker": "NECA",
-    "type": "Neca",
+    "type": "Action Figure",
     "characters": [2]
   },
   {
     "id": 414,
     "name": "Neca Ezio 2-Pack (Basic Series)",
-    "game": "Assassin's Creed II",
+    "game": "Assassin's Creed Revelations",
     "year": 2012,
-    "category": "Figurine",
-    "description": "Two 7-inch tall figures of Ezio Auditore da Firenze from the Basic Series by Neca. Features include replaceable hands and weapons.",
-    "contents": "Ezio 2-Pack figurine",
+    "category": "Action Figure",
+    "description": "Toys 'R' Us exclusive 2-pack of two 7-inch Ezio Auditore action figures by NECA, in costumes sold only in this set: Ezio from Brotherhood in Florentine Scarlet and Ezio from Revelations in Caspian Teal. Each has more than 30 points of articulation. Released in autumn 2012.",
+    "contents": "Two 7-inch action figures with interchangeable hands, hidden wrist blades, swords and a crossbow",
     "maker": "NECA",
-    "type": "Neca",
+    "type": "Action Figure",
     "characters": [1]
   },
   {
@@ -5091,34 +5091,34 @@ const AC_DATABASE = [
     "name": "Neca Da Vinci's Flying Machine Model",
     "game": "Assassin's Creed Brotherhood",
     "year": 2011,
-    "category": "Figurine",
-    "description": "Da Vinci's Flying Machine model from the Brotherhood, produced by Neca. Features articulated wings (pivots up & down), springg-loaded cannon ('fires' projectiles), and handle rotates cannon 180 degrees.",
-    "contents": "Da Vinci's Flying Machine model",
+    "category": "Action Figure",
+    "description": "Replica of Da Vinci's Flying Machine from Brotherhood, made by NECA for its 6 to 7-inch Assassin's Creed action figures: one hangs in the harness underneath (no figure is included). The wingspan is over 2 feet, the wings and tail are articulated, and the cannon pivots and fires a spring-loaded projectile. A GameStop exclusive, released in November 2011 and sold unassembled.",
+    "contents": "Da Vinci's Flying Machine, unassembled, with a spring-loaded cannon and projectile; no figure",
     "maker": "NECA",
-    "type": "Neca"
+    "type": "Vehicle"
   },
   {
     "id": 416,
     "name": "Neca Ezio (Eagle Vision)",
     "game": "Assassin's Creed Brotherhood",
     "year": 2012,
-    "category": "Figurine",
-    "description": "Ezio (Auditore) (Eagle Vision) figurine from the Brotherhood, produced by Neca. Features include a translucent blue 'Eagle Vision' effect.",
-    "contents": "Ezio (Eagle Vision) figurine and Eagle",
+    "category": "Action Figure",
+    "description": "7-inch action figure of Ezio Auditore from Brotherhood in a translucent blue 'Eagle Vision' finish, with more than 38 points of articulation and an eagle. NECA's San Diego Comic-Con exclusive of July 2012, in clamshell packaging.",
+    "contents": "Ezio (Eagle Vision) action figure and eagle",
     "maker": "NECA",
-    "type": "Neca",
+    "type": "Action Figure",
     "characters": [1]
   },
   {
     "id": 417,
     "name": "Neca Ezio (Ebony Assassin) (Hooded)",
     "game": "Assassin's Creed Brotherhood",
-    "year": 2012,
-    "category": "Figurine",
-    "description": "Ezio (Ebony Assassin) (Hooded) figurine from the Brotherhood, produced by Neca.",
-    "contents": "Ezio (Ebony Assassin) (Hooded) figurine",
+    "year": 2011,
+    "category": "Action Figure",
+    "description": "7-inch action figure of Ezio Auditore from Brotherhood in the Ebony costume, hooded, by NECA. A GameStop exclusive, released in autumn 2011.",
+    "contents": "Ezio (Ebony Assassin) (Hooded) action figure",
     "maker": "NECA",
-    "type": "Neca",
+    "type": "Action Figure",
     "characters": [1]
   },
   {
@@ -5126,35 +5126,35 @@ const AC_DATABASE = [
     "name": "Neca Ezio (Ebony Assassin) (Unhooded)",
     "game": "Assassin's Creed Brotherhood",
     "year": 2012,
-    "category": "Figurine",
-    "description": "Ezio (Ebony Assassin) (Unhooded) figurine from the Brotherhood, produced by Neca.",
-    "contents": "Ezio (Ebony Assassin) (Unhooded) figurine",
+    "category": "Action Figure",
+    "description": "7-inch action figure of Ezio Auditore from Brotherhood in the Ebony costume, unhooded, by NECA.",
+    "contents": "Ezio (Ebony Assassin) (Unhooded) action figure",
     "maker": "NECA",
-    "type": "Neca",
+    "type": "Action Figure",
     "characters": [1]
   },
   {
     "id": 419,
     "name": "Neca Ezio (Legendary Assassin) (Hooded)",
     "game": "Assassin's Creed Brotherhood",
-    "year": 2012,
-    "category": "Figurine",
-    "description": "Ezio (Legendary Assassin) (Hooded) figurine from the Brotherhood, produced by Neca.",
-    "contents": "Ezio (Legendary Assassin) (Hooded) figurine",
+    "year": 2011,
+    "category": "Action Figure",
+    "description": "7-inch action figure of Ezio Auditore from Brotherhood in his white Legendary Assassin robes (NECA's 'Ivory'), hooded, with 38 points of articulation and three sets of interchangeable hands. Released in autumn 2011.",
+    "contents": "Ezio (Legendary Assassin) (Hooded) action figure with three sets of interchangeable hands",
     "maker": "NECA",
-    "type": "Neca",
+    "type": "Action Figure",
     "characters": [1]
   },
   {
     "id": 420,
     "name": "Neca Ezio (Legendary Assassin) (Unhooded)",
     "game": "Assassin's Creed Brotherhood",
-    "year": 2012,
-    "category": "Figurine",
-    "description": "Ezio (Legendary Assassin) (Unhooded) figurine from the Brotherhood, produced by Neca.",
-    "contents": "Ezio (Legendary Assassin) (Unhooded) figurine",
+    "year": 2011,
+    "category": "Action Figure",
+    "description": "7-inch action figure of Ezio Auditore from Brotherhood in his white Legendary Assassin robes, unhooded, by NECA. A Toys 'R' Us exclusive, released in autumn 2011.",
+    "contents": "Ezio (Legendary Assassin) (Unhooded) action figure",
     "maker": "NECA",
-    "type": "Neca",
+    "type": "Action Figure",
     "characters": [1]
   },
   {
@@ -5162,11 +5162,11 @@ const AC_DATABASE = [
     "name": "Neca Ezio (Onyx Assassin) (Hooded)",
     "game": "Assassin's Creed Brotherhood",
     "year": 2012,
-    "category": "Figurine",
-    "description": "Ezio (Onyx Assassin) (Hooded) figurine from the Brotherhood, produced by Neca.",
-    "contents": "Ezio (Onyx Assassin) (Hooded) figurine",
+    "category": "Action Figure",
+    "description": "7-inch action figure of Ezio Auditore from Brotherhood in the Onyx costume, hooded, by NECA. Released in June 2012.",
+    "contents": "Ezio (Onyx Assassin) (Hooded) action figure",
     "maker": "NECA",
-    "type": "Neca",
+    "type": "Action Figure",
     "characters": [1]
   },
   {
@@ -5174,35 +5174,35 @@ const AC_DATABASE = [
     "name": "Neca Ezio (Onyx Assassin) (Unhooded)",
     "game": "Assassin's Creed Brotherhood",
     "year": 2012,
-    "category": "Figurine",
-    "description": "Ezio (Onyx Assassin) (Unhooded) figurine from the Brotherhood, produced by Neca.",
-    "contents": "Ezio (Onyx Assassin) (Unhooded) figurine",
+    "category": "Action Figure",
+    "description": "7-inch action figure of Ezio Auditore from Brotherhood in the Onyx costume, unhooded, with 38 points of articulation, by NECA. A Toys 'R' Us exclusive, released in summer 2012.",
+    "contents": "Ezio (Onyx Assassin) (Unhooded) action figure",
     "maker": "NECA",
-    "type": "Neca",
+    "type": "Action Figure",
     "characters": [1]
   },
   {
     "id": 423,
     "name": "Neca Ezio Auditore (Brotherhood) (Head Knockers)",
     "game": "Assassin's Creed Brotherhood",
-    "year": 2024,
+    "year": 2012,
     "category": "Figurine",
-    "description": "Ezio Auditore (Brotherhood) figurine with head knockers, produced by Neca.",
-    "contents": "Ezio Auditore (Brotherhood) figurine",
+    "description": "Resin bobblehead of Ezio Auditore from Brotherhood, in NECA's Head Knockers line: 8 inches tall, hand-painted, on a sculpted base. First listed by NECA in 2012 and reissued in May 2024.",
+    "contents": "Hand-painted resin bobblehead on a sculpted base",
     "maker": "NECA",
-    "type": "Neca",
+    "type": "Bobblehead",
     "characters": [1]
   },
   {
     "id": 424,
     "name": "Neca Ezio Auditore (Revelations) (Head Knockers)",
     "game": "Assassin's Creed Revelations",
-    "year": 2024,
+    "year": 2012,
     "category": "Figurine",
-    "description": "Ezio Auditore (Revelations) figurine with head knockers, produced by Neca.",
-    "contents": "Ezio Auditore (Revelations) figurine",
+    "description": "Resin bobblehead of Ezio Auditore from Revelations, in NECA's Head Knockers line: nearly 8 inches tall, hand-painted, on a sculpted base. First listed by NECA in 2012.",
+    "contents": "Hand-painted resin bobblehead on a sculpted base",
     "maker": "NECA",
-    "type": "Neca",
+    "type": "Bobblehead",
     "characters": [1]
   },
   {
@@ -5210,23 +5210,23 @@ const AC_DATABASE = [
     "name": "Neca Ezio Auditore (The Mentor) version 1",
     "game": "Assassin's Creed Revelations",
     "year": 2012,
-    "category": "Figurine",
-    "description": "Ezio Auditore (The Mentor) figurine from the Revelations, produced by Neca.",
-    "contents": "Ezio Auditore (The Mentor) figurine",
+    "category": "Action Figure",
+    "description": "7-inch action figure of the older Ezio Auditore from Revelations by NECA, with over 35 points of articulation. Shipped in September 2012.",
+    "contents": "Ezio Auditore (The Mentor) action figure with extending hidden blades, crossbow, dagger and sword",
     "maker": "NECA",
-    "type": "Neca",
+    "type": "Action Figure",
     "characters": [1]
   },
   {
     "id": 426,
     "name": "Neca Ezio Auditore (The Mentor) version 2",
     "game": "Assassin's Creed Revelations",
-    "year": 2023,
-    "category": "Figurine",
-    "description": "Ezio Auditore (The Mentor) figurine from the Revelations, produced by Neca.",
-    "contents": "Ezio Auditore (The Mentor) figurine",
+    "year": 2024,
+    "category": "Action Figure",
+    "description": "NECA's reissue of its 7-inch action figure of the older Ezio Auditore from Revelations, with improved articulation and updated paint, in window box packaging. Announced in December 2023 and released in February 2024.",
+    "contents": "Ezio Auditore (The Mentor) action figure",
     "maker": "NECA",
-    "type": "Neca",
+    "type": "Action Figure",
     "characters": [1]
   },
   {
@@ -5362,7 +5362,7 @@ const AC_DATABASE = [
     "description": "Life-size 1:1 scale replica of Naoe's hidden blade from AC Shadows. Wearable in tantō and hidden blade modes. Produced by PureArts.",
     "contents": "1/1 scale hidden blade replica",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "Replica",
     "characters": [45]
   },
   {
@@ -5374,7 +5374,7 @@ const AC_DATABASE = [
     "description": "1/8 scale PVC statue of Amunet (Aya), co-founder of the Hidden Ones, from AC Origins. Produced by PureArts.",
     "contents": "1/8 scale PVC statue with display base",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "Scale Statue",
     "characters": [27]
   },
   {
@@ -5386,7 +5386,7 @@ const AC_DATABASE = [
     "description": "Qlectors series PVC figure of Altaïr perched atop a bell tower, capturing the iconic lookout pose. Produced by PureArts.",
     "contents": "PVC figure with bell tower base",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "Figurine",
     "characters": [2]
   },
   {
@@ -5394,11 +5394,11 @@ const AC_DATABASE = [
     "name": "PureArts Desmond 1/6 Scale Premium Articulated Figure",
     "game": "General",
     "year": 2022,
-    "category": "Figurine",
+    "category": "Action Figure",
     "description": "1/6 scale premium articulated figure of Desmond Miles, the modern-day protagonist of the original AC saga. Features multiple points of articulation and accessories. Produced by PureArts.",
     "contents": "1/6 scale articulated figure with accessories and display base",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "1/6 Scale Figure",
     "characters": [3]
   },
   {
@@ -5410,7 +5410,7 @@ const AC_DATABASE = [
     "description": "Made with premium materials and artfully crafted, the highly detailed Yasuke Helmet 1/1 Scale Replica features a removable face plate and Kabuto-style cords.",
     "contents": "Highly detailed, game accurate helmet replica",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "Replica",
     "characters": [46]
   },
   {
@@ -5419,10 +5419,10 @@ const AC_DATABASE = [
     "game": "Assassin's Creed Odyssey",
     "year": 2022,
     "category": "Statue",
-    "description": "This stunning collectible includes two head poses and an elaborate LED lit base featuring a massive bronze statue of Athena crumbling into our signature Animus Transition effect",
-    "contents": "Detailed sculpt with classic Misthios battle attire and broken spear.\nA wearable replica of Kassandra’s golden brooch!\nED lit base with bronze colored Athena Statue and engravings depicting Alexios in battle. Exclusive Edition includes a wearable replica of Kassandra’s golden brooch",
+    "description": "1/4 scale polyresin statue of Kassandra from PureArts' Animus line, about 80 cm (31 in) tall. This stunning collectible includes two head poses and an elaborate LED lit base featuring a massive bronze statue of Athena crumbling into our signature Animus Transition effect",
+    "contents": "Detailed sculpt with classic Misthios battle attire and broken spear.\nA wearable replica of Kassandra’s golden brooch!\nLED lit base with bronze colored Athena Statue and engravings depicting Alexios in battle. Exclusive Edition includes a wearable replica of Kassandra’s golden brooch",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "Scale Statue",
     "characters": [30]
   },
   {
@@ -5430,11 +5430,11 @@ const AC_DATABASE = [
     "name": "Assassin's Creed: Valhalla Eivor 1/6 Scale Articulated Figure",
     "game": "Assassin's Creed Valhalla",
     "year": 2022,
-    "category": "Statue",
+    "category": "Action Figure",
     "description": "Eivor 1/6 Scale Articulated Figure featuring 27 points of articulation and hyperdetailed sculpt and clothing.",
     "contents": "Detailed Assassin's Creed Valhalla Eivor 1/6 Scale Articulated Figure.\n4 pairs of interchangeable hands.\nFull arsenal of weapons including Death-Speaker bow, Hidden Blade, Varin’s Axe, Mammen Axe, Blacksmith’s Hammer, Raider Axe, Harpoon, Raven Claw Helmet, Raven Claw Shield and Calling Horn!\nCustom Assassin’s Creed Valhalla styled display stand.",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "1/6 Scale Figure",
     "characters": [32]
   },
   {
@@ -5446,7 +5446,7 @@ const AC_DATABASE = [
     "description": "Qlectors series 6-inch PVC figure capturing the iconic moment of Connor overpowering a British soldier in his fight to protect the United States from Templar control. Produced by PureArts.",
     "contents": "6-inch PVC statue with display base",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "Figurine",
     "characters": [16]
   },
   {
@@ -5458,7 +5458,7 @@ const AC_DATABASE = [
     "description": "Premium 1/2 scale statue of Ezio in his iconic wide-armed stance. Features hyperrealistic silicone head sculpt with glass eyes, hand-punched facial features, tailored clothing, polished metal weapons, and genuine leather accessories. 43 inches tall. Limited to 500 pieces. Produced by PureArts.",
     "contents": "1/2 scale polyresin statue with silicone head, real metal weapons, hand-stitched leather, travel case",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "Scale Statue",
     "characters": [1]
   },
   {
@@ -5470,7 +5470,7 @@ const AC_DATABASE = [
     "description": "Dynamic 1/6 scale diorama capturing the moment Altaïr defeats Robert de Sablé. Polyresin and mixed media with game-accurate costumes and weaponry. 17\" H x 13\" W x 9\" D. Limited to 1,250 pieces (plus 250 Exclusive Edition). Produced by PureArts.",
     "contents": "1/6 scale polyresin diorama with rock and paving stone base",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "Scale Statue",
     "characters": [2, 85]
   },
   {
@@ -5482,7 +5482,7 @@ const AC_DATABASE = [
     "description": "Diorama capturing the pivotal moment from AC Revelations when Ezio discovers Altaïr's remains seated in a chair holding a Memory Seal. Features LED-lit Memory Seal. 11\" H x 14.5\" W x 9\" D. Requires 2 AAA batteries. Limited to 1,250 pieces (plus 250 Exclusive). Produced by PureArts.",
     "contents": "1/6 scale polyresin diorama with LED-lit Memory Seal (batteries not included)",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "Scale Statue",
     "characters": [1, 2]
   },
   {
@@ -5494,7 +5494,7 @@ const AC_DATABASE = [
     "description": "1/8 scale PVC statue of Ezio wielding dual hidden blades with a beautiful Animus effect, inspired by AC Brotherhood. 10\" H x 6\" W x 5.5\" D. Produced by PureArts.",
     "contents": "1/8 scale PVC statue with display base",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "Scale Statue",
     "characters": [1]
   },
   {
@@ -5647,7 +5647,7 @@ const AC_DATABASE = [
     "description": "Ubisoft Store exclusive limited to just 100 units worldwide. Designed by Ubi Workshop and manufactured by Mixed Dimensions, this 22cm (8.75\") tall collectible features hand-painted busts of three Egyptian gods — Anubis (God of the Dead), Sekhmet (Warrior Goddess), and Sobek (Lord of the Waters) — mounted on a hieroglyphic display base via solid brass rods. Made of brass and resin with fine detailing including brass trim on Anubis' chest. Each unit ships with a numbered Certificate of Authenticity signed by Raphael Lacoste (Art Director) and Ashraf Ismail (Creative Director). Launched 15 March 2018 at $500.",
     "contents": "22cm triple-bust figurine (Anubis, Sekhmet, Sobek) on hieroglyphic base, signed & numbered Certificate of Authenticity",
     "maker": "Ubicollectibles",
-    "type": "Ubicollectibles"
+    "type": "Bust"
   },
   {
     "id": 463,
@@ -5658,7 +5658,7 @@ const AC_DATABASE = [
     "description": "Bronze-finish variant of the premium Connor diorama statue, depicting the moment Connor is about to execute a British general — based on a scene from the AC3 announcement trailer. Sculpted by Martel Hugues and manufactured by PureArts for Ubicollectibles. Limited to just 100 units (versus 250 for the standard colour edition), primarily distributed to Ubisoft staff and VIPs rather than sold at retail.",
     "contents": "~70 cm tall resin diorama with bronze finish depicting Connor and a British general on a rocky base. Limited to 100 units.",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "Statue",
     "characters": [16]
   },
   {
@@ -5670,7 +5670,7 @@ const AC_DATABASE = [
     "description": "Fully painted colour edition of the premium Connor diorama, depicting the moment Connor is about to execute a red-coat British general — based on a scene from the AC3 announcement trailer. Sculpted by Martel Hugues and manufactured by PureArts for Ubicollectibles. Limited to 250 units, many distributed to Ubisoft staff and partners rather than broad retail.",
     "contents": "~70 cm tall resin diorama in full colour finish depicting Connor and a British general on a rocky base. Limited to 250 units.",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "Statue",
     "characters": [16]
   },
   {
@@ -5705,7 +5705,7 @@ const AC_DATABASE = [
     "category": "Statue",
     "description": "Edward Kenway's Bust, intended exclusively for the developers of Assassin's Creed IV Black Flag. This statue was carved by Mufizal Mokhtar and is limited to 475 units. The only way to see the serial number of the statue is via the NFC technology",
     "contents": "Bust of Edward Kenway",
-    "type": "Ubicollectibles",
+    "type": "Bust",
     "characters": [14]
   },
   {
@@ -5716,7 +5716,7 @@ const AC_DATABASE = [
     "category": "Statue",
     "description": "Bust of Ezio reserved for AC Revelations programmers, limited to 220 pieces and never marketed. This statue was carved by Mufizal Mokhtar.",
     "contents": "Bust of Ezio",
-    "type": "Statue",
+    "type": "Bust",
     "characters": [1]
   },
   {
@@ -7230,7 +7230,7 @@ const AC_DATABASE = [
     "description": "Officially licensed Nendoroid figure of Ezio Auditore from Assassin's Creed II. Approximately 100mm tall, fully articulated. Includes three interchangeable face plates (hooded shadow, combat, smiling), the Hidden Blade, the Apple of Eden, the Sword of Altaïr, a feather (for Petruccio), and a haystack paper craft. Released November 2022 by Good Smile Company.",
     "contents": "Articulated Nendoroid figure (~100mm), 3 face plates, Hidden Blade, Apple of Eden, Sword of Altaïr, feather, haystack paper craft, stand",
     "maker": "Good Smile Company",
-    "type": "Nendoroid",
+    "type": "Action Figure",
     "characters": [1]
   },
   {
@@ -7242,7 +7242,7 @@ const AC_DATABASE = [
     "description": "Limited edition box set of five gold-plated FiGPiN enamel pins featuring the Assassins Altaïr, Ezio, Connor, Edward, and Aguilar, plus an exclusive FiGPiN logo pin. Limited to 1,000 units worldwide. Released 28 December 2022.",
     "contents": "5 gold-plated FiGPiN enamel pins (Altaïr, Ezio, Connor, Edward, Aguilar) and 1 exclusive FiGPiN logo pin in deluxe display box",
     "maker": "FiGPiN",
-    "type": "FiGPiN",
+    "type": "Pin",
     "characters": [1, 2, 14, 16]
   },
   {
@@ -7419,7 +7419,7 @@ const AC_DATABASE = [
     "description": "Edward Kenway joins the Qlector series with this 6-inch PVC figure capturing the fearless pirate Assassin from Assassin's Creed IV Black Flag Resynced.\n\nIn a bold mid-action pose, Edward grips a rope from his ship's mast in his right hand while brandishing his saber in his left, ready for battle.",
     "contents": "6 Inch PVC figure",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "Figurine",
     "characters": [14]
   },
   {
@@ -7431,7 +7431,7 @@ const AC_DATABASE = [
     "description": "This wearable and functional replica of Edward Kenway Hidden Blade is secured with adjustable laces on the gauntlet and reinforced straps holding the blade in place.  The spring-loaded mechanism activates with the press of a button, making the blade extend with a satisfying snap, while a built-in safety system ensures secure handling.Designed with an interchangeable top plate, it can be worn on either the left or right arm.  For the ultimate cosplay, equip two replicas complete Edward's iconic dual Hidden Blades.",
     "contents": "Edward Kenway Hidden Blade 1/1 Scale Replica",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "Replica",
     "characters": [14]
   },
   {
@@ -7510,7 +7510,7 @@ const AC_DATABASE = [
     "description": "Officially licensed bust of Naoe, the shinobi Assassin from Iga Province, brandishing her katana above her head with hood drawn. Cast in resin, hand-painted, 30.7cm tall. Comes in a Nemesis Now / Assassin's Creed branded gift box. By Nemesis Now.",
     "contents": "Hand-painted resin bust, ~30.7cm tall, in branded gift box",
     "maker": "Nemesis Now",
-    "type": "Nemesis Now",
+    "type": "Bust",
     "characters": [45]
   },
   {
@@ -7522,7 +7522,7 @@ const AC_DATABASE = [
     "description": "Officially licensed bust of master assassin Ezio Auditore da Firenze in his Roman robes and hood, cape over the left shoulder, holding his throwing knives crossed against his chest. Cast in resin and expertly finished in bronze, 30cm tall. Base doubles as a storage compartment. By Nemesis Now.",
     "contents": "Bronze-finish resin bust box with storage compartment, ~30cm tall",
     "maker": "Nemesis Now",
-    "type": "Nemesis Now",
+    "type": "Bust",
     "characters": [1]
   },
   {
@@ -7534,7 +7534,7 @@ const AC_DATABASE = [
     "description": "Officially licensed bust of Eivor in signature Viking armour, holding his axe between his hands with his Raven Clan shield visible at the back. Cast in resin and expertly finished in bronze, 31cm tall. Base features a drawer compartment with the Valhalla logo. By Nemesis Now.",
     "contents": "Bronze-finish resin bust box with Valhalla-branded drawer, ~31cm tall",
     "maker": "Nemesis Now",
-    "type": "Nemesis Now",
+    "type": "Bust",
     "characters": [32]
   },
   {
@@ -7546,7 +7546,7 @@ const AC_DATABASE = [
     "description": "Officially licensed bust of Eivor in signature Viking armour, holding his axe between his hands with his Raven Clan shield visible at the back. Cast in resin and masterfully hand-painted, 32cm tall. Base features a drawer compartment with the Valhalla logo. By Nemesis Now.",
     "contents": "Hand-painted resin bust box with Valhalla-branded drawer, ~32cm tall",
     "maker": "Nemesis Now",
-    "type": "Nemesis Now",
+    "type": "Bust",
     "characters": [32]
   },
   {
@@ -7558,7 +7558,7 @@ const AC_DATABASE = [
     "description": "Capture the daring spirit and roguish charm of Edward Kenway, the legendary pirate Assassin, with this exquisitely crafted bust.  Every detail brings the swashbuckling hero to life – from the determined set of his gaze to the intricate textures of his hood, leather straps and naval attire.\n\nHis Assassin robes are richly sculpted, adorned with the subtle yet iconic insignia of the Brotherhood, symbolizing his dual life as both a pirate and an Assassin. A striking tribute to one of the saga's most charismatic heroes, perfect for fans of Assassin's Creed IV Black Flag Resynced and the Golden Age of Piracy.",
     "contents": "Detailed sculpt of Edward Kenway from Assassin's Creed IV Black Flag Resynced",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "Bust",
     "characters": [14]
   },
   {
@@ -7570,7 +7570,7 @@ const AC_DATABASE = [
     "description": "Sail into the Golden Age of Piracy with this finely crafted 1/8 scale PVC statue of Edward Kenway, the fearless pirate Assassin from Assassin's Creed IV Black Flag. Striking a bold pose, Edward stands with one foot on the rear railing of the Jackdaw, ready for battle – his pistol aimed in his left hand and the Kenway family sword drawn in his right.\n\nThe base evokes the weathered wood of his ship, setting the scene for high-seas adventure.  On the left, the dynamic Animus effect rises, symbolizing the link between past and present. With a built-in LED light-up feature, it adds a dramatic glow to this legendary display.",
     "contents": "Detailed PVC statue of Edward Kenway, Jackdaw-inspired base, LED-lit Animus effect, Animus Link cable",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "Scale Statue",
     "characters": [14]
   },
   {
@@ -7935,7 +7935,7 @@ const AC_DATABASE = [
     "description": "Hand-painted cold-cast resin statue of Edward Kenway as he appears in the Black Flag key art, striding ashore with sword and pistol in hand, waves lapping at his boots and a dead rival pirate at his feet. Approximately 14\" tall with base, on a 360-degree turning base. Limited to 1,000 sequentially numbered pieces worldwide, 50 of them unpainted Artist's Proofs. Designed by the McFarlane Toys Design Group with Ubisoft. Released December 2013 at $295.",
     "contents": "Cold-cast resin statue on rotating base, Certificate of Authenticity hand-signed by Todd McFarlane",
     "maker": "McFarlane Toys",
-    "type": "McFarlane",
+    "type": "Statue",
     "characters": [14]
   },
   {
@@ -7947,7 +7947,7 @@ const AC_DATABASE = [
     "description": "Unpainted, primed grey version of McFarlane's cold-cast resin Edward Kenway statue, striding ashore with sword and pistol over a dead rival pirate. Approximately 14\" tall with base. Only 50 Artist Proofs were made, counted within the statue's run of 1,000. Sold through the McFarlane online store (US and Canada only) from December 2013 at $295 including shipping.",
     "contents": "Unpainted cold-cast resin statue on rotating base, Certificate of Authenticity",
     "maker": "McFarlane Toys",
-    "type": "McFarlane",
+    "type": "Statue",
     "characters": [14]
   },
   {
@@ -7959,7 +7959,7 @@ const AC_DATABASE = [
     "description": "Hand-painted polystone 1/10 scale statue of Bayek drawing his bow with an arrow nocked, his eagle Senu perched on his shoulder with wings spread, shield and quiver on his back. He stands on a sandy desert base with a rock. Approximately 23 cm (9\") tall. Iron Studios Art Scale Deluxe, priced at $99.99.",
     "contents": "Polystone statue on desert base",
     "maker": "Iron Studios",
-    "type": "Iron Studios",
+    "type": "Scale Statue",
     "characters": [26]
   },
   {
@@ -7971,7 +7971,7 @@ const AC_DATABASE = [
     "description": "Hand-painted polystone 1/10 scale statue of Ezio Auditore in his Assassin's Creed II robes and red cape, arms spread with both hidden blades deployed, on a plain black plinth. Approximately 21 cm (8.2\") tall. A limited edition from Iron Studios' Art Scale line (edition size not published). Pre-orders opened in September 2019 at $119.99.",
     "contents": "Polystone statue on base",
     "maker": "Iron Studios",
-    "type": "Iron Studios",
+    "type": "Scale Statue",
     "characters": [1]
   },
   {
@@ -7983,7 +7983,7 @@ const AC_DATABASE = [
     "description": "Deluxe version of Iron Studios' hand-painted polystone 1/10 scale Ezio Auditore. Ezio stands with arms spread and hidden blades out on the ledge of a Gothic arched stone window, which has a wrought-iron grille, a stained-glass Auditore crest on the back and a stone chest with the Assassin insignia beside it. Approximately 31 cm (12.2\") tall with the diorama base. Limited edition (size not published). Offered for pre-order in September 2019 at $170 through Sideshow ($159.99 at Iron Studios).",
     "contents": "Polystone statue with diorama base",
     "maker": "Iron Studios",
-    "type": "Iron Studios",
+    "type": "Scale Statue",
     "characters": [1]
   },
   {
@@ -7995,7 +7995,7 @@ const AC_DATABASE = [
     "description": "Hand-painted polystone 1/10 scale statue of the shinobi Naoe on mossy stone steps with tree roots, swinging her kusarigama overhead with her sword on her back. About 21 cm (8.3\") tall, 19 cm wide and 12 cm deep, weighing 520 g. Limited edition from Iron Studios' Art Scale line, priced at $179.99. In stock at retailers from May 2026.",
     "contents": "Polystone statue on themed base",
     "maker": "Iron Studios",
-    "type": "Iron Studios",
+    "type": "Scale Statue",
     "characters": [45]
   },
   {
@@ -8007,7 +8007,7 @@ const AC_DATABASE = [
     "description": "Hand-painted polystone 1/10 scale statue of the samurai Yasuke in full armour and horned kabuto, in a wide fighting stance atop ruined stone steps with his naginata. About 22 cm (8.5\") tall, 22 cm wide and 15 cm deep, weighing 610 g. Limited edition from Iron Studios' Art Scale line, priced at $229.99. In stock at retailers from May 2026.",
     "contents": "Polystone statue on themed base",
     "maker": "Iron Studios",
-    "type": "Iron Studios",
+    "type": "Scale Statue",
     "characters": [46]
   },
   {
@@ -8019,7 +8019,7 @@ const AC_DATABASE = [
     "description": "Hand-painted cold-cast resin statue of Ezio Auditore da Firenze in the black outfit he wears at the end of Assassin's Creed II, sword drawn, by the Attakus team that sculpted the Black and White Collector's Edition figurines. Approximately 16.7\" (43 cm) tall with its exclusive base, which carries a numbered plaque. Sold by Attakus as a cold-cast Deluxe Edition, first edition limited to 200 pieces (ref. C175), in stock in Europe by December 2010 at EUR 475. Sideshow Collectibles distributed it in the US from Q3 2011 at $600.",
     "contents": "Cold-cast resin statue on pedestal base with numbered plaque, Certificate of Authenticity",
     "maker": "Attakus",
-    "type": "Attakus",
+    "type": "Statue",
     "characters": [1]
   },
   {
@@ -8031,7 +8031,7 @@ const AC_DATABASE = [
     "description": "Life-size resin statue of Connor (Ratonhnhake:ton) in his Assassin robes, armed with bow, quiver, tomahawk and pistols, standing on a snow-covered rock base bearing the Assassin's Creed III logo. About 2 m (6 3/4 ft) tall on a 1.3 m wide base and weighing 88 kg; shipped in three crates (122 kg gross). Produced in a very small run by Attakus. First batch delivered from November 2012 at EUR 2,490, and a second batch was sold for June 2013 delivery.",
     "contents": "Life-size resin statue and base, shipped in three boxes",
     "maker": "Attakus",
-    "type": "Attakus",
+    "type": "Statue",
     "characters": [16]
   },
   {
@@ -8043,7 +8043,7 @@ const AC_DATABASE = [
     "description": "Stylised designer-vinyl figure of a hooded Ezio Auditore da Firenze in his white robes with red sash, in a menacing stance with both hidden blades extended. Designed by Mark Landwehr and Sven Wasch (coarse) in their sculpting style, which makes the figure look chiselled from solid stone. 14\" x 5\" (35.5 x 12.7 cm), rotocast vinyl, limited to 200 pieces. Sold exclusively through the Ubi Workshop store from June 2014 at US$399.",
     "contents": "Rotocast vinyl figure in colour-printed box with sponge insert",
     "maker": "Coarse",
-    "type": "Coarse",
+    "type": "Vinyl Figure",
     "characters": [1]
   },
   {
@@ -8055,7 +8055,7 @@ const AC_DATABASE = [
     "description": "Fully articulated 1/6 scale figure of Ezio Auditore in his Assassin's Creed II robes, number 12 in Hot Toys' Video Game Masterpiece line. Approximately 30 cm (12 in) tall on a TrueType body with over 30 points of articulation, with a hand-painted head sculpt by GOX, sculpted hair with a detachable ribbon-tied ponytail and a tailored fabric costume with leather-like cape, two striped jackets and buckled boots. Armed with a long sword, a short sword, two hidden blades in the forearm gauntlets and six throwing daggers. Announced by Hot Toys in July 2010 and scheduled for November 2010 at 22,000 yen (about US$250).",
     "contents": "1/6 scale figure, 3 pairs of interchangeable hands, long sword, short sword, 2 hidden blades, 6 throwing daggers, necklace, figure stand with Ezio nameplate",
     "maker": "Hot Toys",
-    "type": "Hot Toys",
+    "type": "1/6 Scale Figure",
     "characters": [1]
   },
   {
@@ -8067,7 +8067,7 @@ const AC_DATABASE = [
     "description": "Play Arts Kai action figure of Ezio Auditore da Firenze from Assassin's Creed II, in dark assassin robes with the eagle-beaked hood, sculpted chest armour and a red-striped sash. Painted PVC, 255 mm tall and weighing about 360 g. Comes with Altair's Sword, an ornate dagger, hidden blade and double hidden blade parts and two kinds of interchangeable hands. Released in Japan in late November 2010 at 4,800 yen (5,040 yen with tax).",
     "contents": "Painted PVC figure, Altair's Sword, ornate dagger, hidden blade and double blade parts, interchangeable hands, weapon-swap parts",
     "maker": "Square Enix",
-    "type": "Square Enix",
+    "type": "Action Figure",
     "characters": [1]
   },
   {
@@ -8079,7 +8079,7 @@ const AC_DATABASE = [
     "description": "Play Arts Kai action figure of Connor from Assassin's Creed III in his hooded white-and-blue assassin coat, with painted skin and weathering detail and articulated coat tails for posing. Painted PVC, approximately 274 mm (10.8 in) tall and about 440 g. Comes with a bow and three arrows, a tomahawk, a sword, two flintlock pistols, three hidden blade parts, four interchangeable hands, hood and hair parts and a Play Arts Kai display base. Japanese retail price 9,800 yen before tax.",
     "contents": "Painted PVC figure, bow, 3 arrows, tomahawk, sword, 2 pistols, 3 hidden blade parts, 4 interchangeable hands, hood and hair parts, display base",
     "maker": "Square Enix",
-    "type": "Square Enix",
+    "type": "Action Figure",
     "characters": [16]
   },
   {
@@ -8091,7 +8091,7 @@ const AC_DATABASE = [
     "description": "Play Arts Kai action figure of Edward Kenway from Assassin's Creed IV: Black Flag in his pirate-assassin outfit of leather armour, long boots and red sash, with a soft-material hood that can be worn up or pulled down. Painted PVC, approximately 276 mm (nearly 11 in) tall. Comes with two swords, four flintlock pistols, two hidden blade parts, six interchangeable hands, hood and hair parts and a Play Arts Kai display base. Japanese retail price 9,800 yen before tax.",
     "contents": "Painted PVC figure, 2 swords, 4 flintlock pistols, 2 hidden blade parts, 6 interchangeable hands, hood and hair parts, display base",
     "maker": "Square Enix",
-    "type": "Square Enix",
+    "type": "Action Figure",
     "characters": [14]
   },
   {
@@ -8103,7 +8103,7 @@ const AC_DATABASE = [
     "description": "1/6 scale collectible figure of Edward Kenway in his Assassin's Creed IV: Black Flag pirate-assassin outfit, with a head sculpt of his scarred face on the articulated DAM 2.0 male body and a tailored fabric costume of hooded leather-like vest, cloak, blue-and-white tunic and red sash. Approximately 31 cm (12 in) tall. Comes with four flintlock pistols, a saber, a sword, hidden-blade forearm gauntlets, ten interchangeable hands and a figure stand with the Black Flag logo. Damtoys' first Assassin's Creed figure, revealed in May 2017.",
     "contents": "1/6 scale figure, 10 interchangeable hands, 4 flintlock pistols, saber, sword, hidden-blade gauntlets, figure stand",
     "maker": "Damtoys",
-    "type": "Damtoys",
+    "type": "1/6 Scale Figure",
     "characters": [14]
   },
   {
@@ -8115,7 +8115,7 @@ const AC_DATABASE = [
     "description": "1/6 scale collectible figure of Altair Ibn-La'Ahad from the original Assassin's Creed, sold as 'Altair the Mentor', in his hooded white assassin robes with red sash and leather straps. A new head sculpt with his scarred lip sits on a highly poseable 31 cm DAM muscle body. Comes with a sword and sheath, a dagger and sheath, nine throwing knives with holsters, a hidden-blade bracer, eight interchangeable hands including ring-finger-missing hands, and a stone-tile base with game-logo nameplate. Japanese retail price 30,000 yen before tax.",
     "contents": "1/6 scale figure, 8 interchangeable hands, sword with sheath, dagger with sheath, 9 throwing knives with holsters, hidden-blade bracer, stone-tile display base",
     "maker": "Damtoys",
-    "type": "Damtoys",
+    "type": "1/6 Scale Figure",
     "characters": [2]
   },
   {
@@ -8127,7 +8127,7 @@ const AC_DATABASE = [
     "description": "1/6 scale collectible figure of Aguilar de Nerha as played by Michael Fassbender in the 2016 Assassin's Creed film, with a Fassbender head sculpt (unruly hair, beard and facial tattoo) on a 31 cm DAM muscle body and a weathered, movie-accurate fabric costume with hood. Comes with a pair of hidden-blade gauntlets, a bow and arrow, a dagger with sheath, three throwing knives, three bombs, ten interchangeable hands including ring-finger-missing hands, and a rooftop diorama stand with the movie-logo nameplate.",
     "contents": "1/6 scale figure, 10 interchangeable hands, hidden-blade gauntlets, bow, arrow, dagger with sheath, 3 throwing knives, 3 bombs, diorama stand",
     "maker": "Damtoys",
-    "type": "Damtoys",
+    "type": "1/6 Scale Figure",
     "characters": [58]
   },
   {
@@ -8139,7 +8139,7 @@ const AC_DATABASE = [
     "description": "Fully articulated 1/6 scale figure of Connor (Ratonhnhaké:ton) in his blue-and-white hooded Assassin robes from Assassin's Creed III, with a newly sculpted head on a roughly 31 cm (just over 12\") DAM muscle body and a tailored cloth outfit. Armed with a tomahawk, a longsword, a bow with five arrows, a hidden blade and two flintlock pistols, with swappable hands and a snow-covered display base. Damtoys item DMS010: first shown at Shanghai Comic-Con in October 2018, officially unveiled in March 2019 and shipped in early 2020.",
     "contents": "Articulated figure with cloth outfit, tomahawk, longsword, bow, five arrows, quiver, hidden blade, two flintlock pistols, swappable hands, snow-covered display base",
     "maker": "Damtoys",
-    "type": "Damtoys",
+    "type": "1/6 Scale Figure",
     "characters": [16]
   },
   {
@@ -8151,7 +8151,7 @@ const AC_DATABASE = [
     "description": "Fully articulated 1/6 scale figure of Shay Patrick Cormac from Assassin's Creed Rogue, roughly 31 cm (just over 12\") tall, in a black outer robe over white and red shirts, leather chest belt and pouches, and a white sash bearing the Templar cross. Comes with his air rifle, two long-barrelled flintlock pistols, two hidden blades, a sword, a dagger, eleven swappable hands and a snowy shoreline display base. Damtoys item DMS011, revealed August 2019 and released mid-2020; pre-orders were HK$1,600 (about US$206) and the Chinese retail price was RMB 1,380.",
     "contents": "Articulated figure with cloth outfit, air rifle, two flintlock pistols, two hidden blades, sword, dagger, 11 swappable hands, display base",
     "maker": "Damtoys",
-    "type": "Damtoys",
+    "type": "1/6 Scale Figure",
     "characters": [17]
   },
   {
@@ -8163,7 +8163,7 @@ const AC_DATABASE = [
     "description": "Fully articulated 1/6 scale figure of Ezio Auditore da Firenze in his Assassin's Creed II outfit: grey hooded jacket with red stripes, brown cape with leather-look pauldron, red sash and brown forearm gauntlets. Comes with a metal-look Schiavona sword, two hidden blades, the Apple of Eden, eight swappable hands and a display base with the game logo. Damtoys item DMS012, expected to cost about US$200 when it was shown in January 2020 (RMB 1,380 in China), and shipped in mid-2021 after delays.",
     "contents": "Articulated figure with cloth outfit, Schiavona sword, two hidden blades, Apple of Eden, 8 swappable hands, display base",
     "maker": "Damtoys",
-    "type": "Damtoys",
+    "type": "1/6 Scale Figure",
     "characters": [1]
   },
   {
@@ -8175,7 +8175,7 @@ const AC_DATABASE = [
     "description": "Fully articulated 1/6 scale figure of Bayek of Siwa from Assassin's Creed Origins, in a hooded beige scarf, dark brown and gold breastplate, orange shawl, beige apron and red sash, with an eagle-skull necklace. Comes with a bow, three arrows and a quiver, a khopesh, a shield, a figure of his eagle Senu, eight swappable hands and a display base with the game logo. Damtoys item DMS013, revealed April 2020 and released November 2020 at RMB 1,480 in China.",
     "contents": "Articulated figure with cloth outfit, bow, three arrows, quiver, khopesh, shield, Senu eagle figure, 8 swappable hands, display base",
     "maker": "Damtoys",
-    "type": "Damtoys",
+    "type": "1/6 Scale Figure",
     "characters": [26]
   },
   {
@@ -8187,7 +8187,7 @@ const AC_DATABASE = [
     "description": "Fully articulated 1/6 scale figure of the older Ezio Auditore as Mentor in Assassin's Creed Revelations, in a dark green and white patterned hooded robe with grey fur mantle, cloak, striped scarf and brown-and-silver shoulder and arm armour. Comes with a sword and a short sword (both with scabbards), a dagger, two hidden blades, a hookblade, a Masyaf Key, eight swappable hands and a wooden-plank display base with the game logo. Damtoys item DMS014, revealed June 2020 and released in spring 2021 at RMB 1,580 in China.",
     "contents": "Articulated figure with cloth outfit, sword and short sword with scabbards, dagger, two hidden blades, hookblade, Masyaf Key, 8 swappable hands, display base",
     "maker": "Damtoys",
-    "type": "Damtoys",
+    "type": "1/6 Scale Figure",
     "characters": [1]
   },
   {
@@ -8199,7 +8199,7 @@ const AC_DATABASE = [
     "description": "Fully articulated 1/6 scale figure of Alexios from Assassin's Creed Odyssey, about 30 cm tall in PVC and ABS, with a gold crested helmet, red-and-gold cloth scarf, dark brown and gold breastplate, gold left vambrace and gold greaves. Armed with a bow, three arrows and a quiver, a kopis, and a long and a short spear, with seven swappable hands and a display base with the game logo. Damtoys item DMS019, released in 2022 at RMB 1,480 in China; Japanese distributor Milestone later listed it at ¥35,000 for March 2023.",
     "contents": "Articulated figure with cloth outfit and helmet, bow, three arrows, quiver, kopis, long spear, short spear, 7 swappable hands, display base",
     "maker": "Damtoys",
-    "type": "Damtoys",
+    "type": "1/6 Scale Figure",
     "characters": [31]
   },
   {
@@ -8211,7 +8211,7 @@ const AC_DATABASE = [
     "description": "Red-and-black repaint of McFarlane's Series 1 Connor figure, depicting him in his New York outfit from Assassin's Creed III. Approximately 6\" tall with 27 points of articulation, using the same sculpt and accessories as the standard grey-and-blue Connor (tomahawk, bow, two pistols, hidden blade). Exclusive to Walgreens stores in the USA and released October 2013 on a blister card. Like the standard figure, it includes a code that unlocks Connor's Sails in Assassin's Creed IV: Black Flag.",
     "contents": "Connor figure with tomahawk, bow, two pistols and hidden blade, Connor's Sails unlock code",
     "maker": "McFarlane Toys",
-    "type": "McFarlane",
+    "type": "Action Figure",
     "characters": [16]
   },
   {
@@ -8223,7 +8223,7 @@ const AC_DATABASE = [
     "description": "Boxed set of three Series 1 Assassin's Creed IV: Black Flag pirates: Bartholomew 'Black Bart' Roberts, Edward 'Blackbeard' Teach and Benjamin Hornigold. Each figure is just under 6\" tall with around 25-27 points of articulation. Together they come with removable hats for Black Bart and Blackbeard, three swords, six flintlock pistols, two bayonet rifles, Blackbeard's four-pistol bandolier and Hornigold's scabbard. Released by McFarlane Toys in October 2013. Unlike the single-carded figures, the set does not include in-game unlock codes.",
     "contents": "Black Bart, Blackbeard and Benjamin Hornigold figures with hats, swords, pistols, rifles, pistol bandolier and scabbard",
     "maker": "McFarlane Toys",
-    "type": "McFarlane",
+    "type": "Action Figure",
     "characters": [21, 105, 106]
   },
   {
@@ -8235,7 +8235,7 @@ const AC_DATABASE = [
     "description": "Limited-edition repaint of McFarlane's Arno Dorian figure in the San Francisco Giants' black and orange, created by Todd McFarlane for the Giants' first Video Gamer Night at AT&T Park on 10 September 2014. The coat has a Giants logo on each arm and the number 14 on the back. It comes with a baseball bat marked with the Assassin insignia and the event date, plus a Giants batting helmet. It was never sold at retail: you could only get it with the special event ticket package, on a 'Giants Creed' / 'Giants Gamer's Night' blister card.",
     "contents": "Arno figure in Giants colours, baseball bat, batting helmet",
     "maker": "McFarlane Toys",
-    "type": "McFarlane",
+    "type": "Action Figure",
     "characters": [36]
   },
   {
@@ -8307,7 +8307,7 @@ const AC_DATABASE = [
     "description": "Official Ubisoft window box, sold as \"Ezio Auditore: Complete Figurine Set\", gathering four PVC figurines of Ezio from Assassin's Creed II, Brotherhood and Revelations: the white and black Assassin's Creed II figurines from the White and Black Editions, Ezio in his Brotherhood robes, and the older Ezio of Revelations in his grey hooded robes. Ubisoft SKU 23071.",
     "contents": "White Ezio figurine (22 cm), Black Ezio figurine (22 cm), Brotherhood Ezio figurine (24 cm), Revelations Ezio figurine (22 cm)",
     "maker": "Ubicollectibles",
-    "type": "Ubicollectibles",
+    "type": "Statue",
     "characters": [1]
   },
   {
@@ -8453,7 +8453,7 @@ const AC_DATABASE = [
     "description": "Funko Pop! Games vinyl figure of Edward Thatch, the pirate Blackbeard, from Assassin's Creed Black Flag Resynced. He wears a tricorn hat with a black feather plume over a red headband, with rope fuses hanging from the brim into his thick black beard, and holds a cutlass low. About 12 cm (4.8 in) tall. One of three Black Flag Resynced Pops, with Adéwalé (#1360) and the Pop! Premium Edward Kenway (#1361). Due for release in December 2026 in the US and January 2027 in Europe.",
     "contents": "Pop! vinyl figure in a window display box",
     "maker": "Funko",
-    "type": "Funko Pop",
+    "type": "Vinyl Figure",
     "characters": [21]
   },
   {
@@ -8465,7 +8465,7 @@ const AC_DATABASE = [
     "description": "Funko Pop! Games vinyl figure of Adéwalé, quartermaster of Edward Kenway's ship the Jackdaw, from Assassin's Creed Black Flag Resynced. He stands with his arms crossed, in a patterned head wrap and a gold earring, a green waistcoat over a white shirt, a red sash and striped trousers. About 10 cm (3.9 in) tall. One of three Black Flag Resynced Pops, with Edward Thatch (#1359) and the Pop! Premium Edward Kenway (#1361). Due for release in December 2026 in the US and January 2027 in Europe.",
     "contents": "Pop! vinyl figure in a window display box",
     "maker": "Funko",
-    "type": "Funko Pop",
+    "type": "Vinyl Figure",
     "characters": [18]
   },
   {
@@ -8477,7 +8477,7 @@ const AC_DATABASE = [
     "description": "Larger Pop! Premium vinyl figure of Edward Kenway from Assassin's Creed Black Flag Resynced, numbered 1361 in the Pop! Games run. Hooded and crouching on a ship's wooden deck as sea spray bursts around him, Edward holds a flintlock pistol in one hand and his cutlass in the other, below a mast flying the black flag with the Assassin skull insignia. About 15.5 cm (6.1 in) tall. One of three Black Flag Resynced Pops, with Edward Thatch (#1359) and Adéwalé (#1360). Due for release in December 2026 in the US and January 2027 in Europe.",
     "contents": "Pop! Premium vinyl figure on a ship's deck base with mast and black flag, in a window display box",
     "maker": "Funko",
-    "type": "Funko Pop",
+    "type": "Vinyl Figure",
     "characters": [14]
   },
   {
@@ -8489,7 +8489,7 @@ const AC_DATABASE = [
     "description": "Building block model of the Jackdaw, Edward Kenway's brig from Assassin's Creed IV Black Flag, and the largest set in WISEBLOCK's Black Flag Series (set HA395107). Officially licensed by Ubisoft and made by WISEBLOCK, the building-block brand of Alpha Group. The 3,781-piece ship stands on a display base and comes with two sets of sails, black and white, a choice of pirate or Assassin flag, a removable captain's cabin and 52 cannons; turning a cask on deck runs the broadside cannons in and out. Eight minifigures are included: Edward Kenway, Adéwalé, Blackbeard, Mary Read, Bartholomew Roberts, Charles Vane, Jack Rackham and Benjamin Hornigold. The finished ship is about 81.5 cm long and 61.7 cm tall (32.1 x 24.3 in). Released in the US in June 2026, for ages 18 and up.",
     "contents": "3,781 building block pieces, 8 minifigures (Edward Kenway, Adéwalé, Blackbeard, Mary Read, Bartholomew Roberts, Charles Vane, Jack Rackham, Benjamin Hornigold), display base, black and white sail sets, instructions",
     "maker": "WISEBLOCK",
-    "type": "WISEBLOCK",
+    "type": "Building Set",
     "characters": [14, 18, 21, 103, 105, 107, 108, 106]
   },
   {
@@ -8501,7 +8501,7 @@ const AC_DATABASE = [
     "description": "Building block diorama of Havana's waterfront from Assassin's Creed IV Black Flag, part of WISEBLOCK's Black Flag Series (set HA395106). Officially licensed by Ubisoft and made by WISEBLOCK, the building-block brand of Alpha Group. The 2,399-piece harbour has a tavern, a blacksmith's shop, a white twin-towered church and a fountain square, with a rowing boat and a jetty at the water's edge. The rooftops flip up and the walls turn to show the rooms inside, and Edward crosses a rope strung from the rooftops to the church. Hidden touches include a treasure chest uncovered by twisting a gear, a secret door that swings round and a hay cart for Edward to hide in. Six minifigures are included: Edward Kenway, Stede Bonnet, Governor Laureano de Torres, Bartholomew Roberts, a blacksmith and a townswoman. The finished model is about 57.7 cm wide, 41.7 cm deep and 31.2 cm tall (22.7 x 16.4 x 12.3 in). Released in the US in June 2026, for ages 18 and up.",
     "contents": "2,399 building block pieces, 6 minifigures (Edward Kenway, Stede Bonnet, Laureano de Torres, Bartholomew Roberts, a blacksmith, a townswoman), rowing boat, 2 instruction manuals",
     "maker": "WISEBLOCK",
-    "type": "WISEBLOCK",
+    "type": "Building Set",
     "characters": [14, 109, 105]
   },
   {
@@ -8513,7 +8513,7 @@ const AC_DATABASE = [
     "description": "The smaller of WISEBLOCK's two building block models of the Jackdaw, Edward Kenway's brig from Assassin's Creed IV Black Flag (Black Flag Series, set HA395105). Officially licensed by Ubisoft and made by WISEBLOCK, the building-block brand of Alpha Group. The 1,269-piece ship has broadside cannons that fire, captain's cabin sides that open, storage inside the hull and a stern deck that lifts off. Six minifigures are included: Edward Kenway, Adéwalé, Blackbeard, James Kidd and two sailors. The finished ship is about 64 cm long and 51.3 cm tall (25.2 x 20.2 in). Released in the US in June 2026, for ages 18 and up.",
     "contents": "1,269 building block pieces, 6 minifigures (Edward Kenway, Adéwalé, Blackbeard, James Kidd, 2 sailors), instructions",
     "maker": "WISEBLOCK",
-    "type": "WISEBLOCK",
+    "type": "Building Set",
     "characters": [14, 18, 21, 103]
   },
   {
@@ -8525,7 +8525,7 @@ const AC_DATABASE = [
     "description": "The smallest set in WISEBLOCK's Black Flag Series (set HA395108): a 331-piece harbour master's hut on a wooden jetty, as found in the ports of Assassin's Creed IV Black Flag, with two minifigures, Edward Kenway and the harbour master. The striped roof lifts off, the back wall panels slide open, and the hut is hung with a ship's wheel, an anchor and a painted sign, with a treasure map and compass on the desk. Officially licensed by Ubisoft and made by WISEBLOCK, the building-block brand of Alpha Group. Sold on its own and also given free with larger orders from WISEBLOCK's shop. Released in the US in June 2026, for ages 18 and up.",
     "contents": "331 building block pieces, 2 minifigures (Edward Kenway, the harbour master), instructions",
     "maker": "WISEBLOCK",
-    "type": "WISEBLOCK",
+    "type": "Building Set",
     "characters": [14]
   },
   {
@@ -8537,7 +8537,7 @@ const AC_DATABASE = [
     "description": "Display box of six building block blind boxes from WISEBLOCK's Assassin's Creed Classic Series 1 (set HA395101). Officially licensed by Ubisoft and made by WISEBLOCK, the building-block brand of Alpha Group. Each box holds one minifigure and a small tower of 90 to 98 pieces to build, with a ledge for the figure to perch on before a Leap of Faith, and a full display box has all six with no duplicates: Altaïr, Ezio, Edward Kenway, Shay, Arno and Bayek. The six builds come to 578 pieces. The blind boxes are also sold singly, at random. Released in the US in August 2026, for ages 18 and up.",
     "contents": "6 blind boxes (578 building block pieces in all), 6 minifigures (Altaïr, Ezio, Edward Kenway, Shay, Arno, Bayek), each with a micro diorama",
     "maker": "WISEBLOCK",
-    "type": "WISEBLOCK",
+    "type": "Building Set",
     "characters": [2, 1, 14, 17, 36, 26]
   },
   {
@@ -8549,7 +8549,7 @@ const AC_DATABASE = [
     "description": "Building block model of Ezio Auditore's Hidden Blade bracer from Assassin's Creed II, part of WISEBLOCK's Assassin's Creed Classic Series 1 (set HA395104), sold as \"Ezio · Hidden Blade\". Officially licensed by Ubisoft and made by WISEBLOCK, the building-block brand of Alpha Group. The 1,027-piece bracer stands upright on a display stand, about 32.5 cm (12.8 in) tall, and its blade slides in and out by hand. A small scene is built into the model, with several places to stand the Ezio minifigure. Released in the US in August 2026, for ages 18 and up.",
     "contents": "1,027 building block pieces, Ezio minifigure, display stand, instructions",
     "maker": "WISEBLOCK",
-    "type": "WISEBLOCK",
+    "type": "Building Set",
     "characters": [1]
   },
   {
@@ -8561,7 +8561,7 @@ const AC_DATABASE = [
     "description": "Building block Renaissance street front from Assassin's Creed II, part of WISEBLOCK's Assassin's Creed Classic Series 1 (set HA395103): the tailor's shop and the art merchant where Ezio buys his dyes, pouches and paintings. Officially licensed by Ubisoft and made by WISEBLOCK, the building-block brand of Alpha Group. The 839-piece model can be arranged as two different street layouts, and an eagle on the rooftop turns on a gear. Four minifigures are included: Ezio Auditore, the tailor and two more townsmen. The back of the model is open to show the art merchant's shop inside. Released in the US in August 2026, for ages 18 and up.",
     "contents": "839 building block pieces, 4 minifigures (Ezio Auditore, the tailor, 2 townsmen), instructions",
     "maker": "WISEBLOCK",
-    "type": "WISEBLOCK",
+    "type": "Building Set",
     "characters": [1]
   },
   {
@@ -8573,7 +8573,7 @@ const AC_DATABASE = [
     "description": "Building block model of the Pope's horse-drawn carriage, part of WISEBLOCK's Assassin's Creed Classic Series 1 (set HA395102). Officially licensed by Ubisoft and made by WISEBLOCK, the building-block brand of Alpha Group. The 488-piece carriage is about 38.4 cm (15.1 in) long with its horses; the front wheels steer and the right side opens to show the inside. Four minifigures are included: Ezio Auditore, Rodrigo Borgia, an Assassin ally and a Borgia guard. Released in the US in August 2026, for ages 18 and up.",
     "contents": "488 building block pieces, 4 minifigures (Ezio Auditore, Rodrigo Borgia, an Assassin ally, a Borgia guard), horses, instructions",
     "maker": "WISEBLOCK",
-    "type": "WISEBLOCK",
+    "type": "Building Set",
     "characters": [1, 5]
   },
   {
@@ -8585,7 +8585,7 @@ const AC_DATABASE = [
     "description": "The smallest set in WISEBLOCK's Assassin's Creed Classic Series 1 (set HA395109): a 126-piece building block book from Assassin's Creed II, about 12.8 cm (5 in) tall. The blue cover has a window onto an Ezio Auditore minifigure standing on a nameplate inside, and the book can be displayed closed or opened out. Officially licensed by Ubisoft and made by WISEBLOCK, the building-block brand of Alpha Group. Released in the US in 2026, for ages 18 and up.",
     "contents": "126 building block pieces, Ezio minifigure, instructions",
     "maker": "WISEBLOCK",
-    "type": "WISEBLOCK",
+    "type": "Building Set",
     "characters": [1]
   },
   {
@@ -8597,7 +8597,7 @@ const AC_DATABASE = [
     "description": "Building block model of Leonardo da Vinci's flying machine from Assassin's Creed II, with an Ezio Auditore micro action figure to fly it (set 94302, also numbered DBJ09). Officially licensed by Ubisoft and made by Mega Bloks (MEGA Brands, part of Mattel since 2014) as one of its Assassin's Creed Collector Construction Sets. The 95-piece glider has real fabric wings, and a clear display stand holds it in flight with Ezio hanging underneath. Ezio's hood, robe and sash come off, and he carries a sword and two hidden blades. Part of the first wave of six sets, released in late 2014, for ages 10 and up.",
     "contents": "95 building block pieces, Ezio Auditore micro action figure with detachable hood, glider with fabric wings, display stand, sword, 2 hidden blades",
     "maker": "Mega Bloks",
-    "type": "Mega Bloks",
+    "type": "Building Set",
     "characters": [1]
   },
   {
@@ -8609,7 +8609,7 @@ const AC_DATABASE = [
     "description": "Building block cannon from Assassin's Creed Unity with an Arno Dorian micro action figure (set 94303, also numbered DBJ08). Officially licensed by Ubisoft and made by Mega Bloks (MEGA Brands, part of Mattel since 2014) as one of its Assassin's Creed Collector Construction Sets. The 74-piece set builds a field cannon on a two-wheeled carriage that turns and fires, with a small patch of ground holding a powder barrel and a stack of shot. Arno's hood and coat come off, and he carries a sword, a pistol and a wrist crossbow. Part of the first wave of six sets, released in late 2014, for ages 10 and up.",
     "contents": "74 building block pieces, Arno Dorian micro action figure with detachable hood, cannon that fires, scenery base with barrel and shot, sword, pistol, wrist crossbow",
     "maker": "Mega Bloks",
-    "type": "Mega Bloks",
+    "type": "Building Set",
     "characters": [36]
   },
   {
@@ -8621,7 +8621,7 @@ const AC_DATABASE = [
     "description": "Five micro action figures from Assassin's Creed IV Black Flag with a small beach scene to build (set 94305, also numbered CNF06). Officially licensed by Ubisoft and made by Mega Bloks (MEGA Brands, part of Mattel since 2014) as one of its Assassin's Creed Collector Construction Sets. The 111-piece pack has an unnamed Assassin in white robes and a red sash, a pirate captain and three pirates. The scene is a pirate cove with a black Assassin flag, a treasure chest with gold coins and a stack of cargo. Cutlasses, pistols and a hidden blade are included, and the Assassin's hood, robe and sash come off. Part of the first wave of six sets, released in late 2014, for ages 10 and up. It was re-issued in 2015 with four figures and 97 pieces (set CNK22).",
     "contents": "111 building block pieces, 5 micro action figures (an Assassin, a pirate captain, 3 pirates), beach scene with flag and treasure chest, cutlasses, pistols, hidden blade",
     "maker": "Mega Bloks",
-    "type": "Mega Bloks"
+    "type": "Building Set"
   },
   {
     "id": 706,
@@ -8632,7 +8632,7 @@ const AC_DATABASE = [
     "description": "Five micro action figures from Assassin's Creed Brotherhood with a small scene to build (set 94306, also numbered CNF07). Officially licensed by Ubisoft and made by Mega Bloks (MEGA Brands, part of Mattel since 2014) as one of its Assassin's Creed Collector Construction Sets. The 122-piece pack has an unnamed Assassin in cream robes and a red sash and four Borgia guards. The scene is a stone tunnel entrance, the fast-travel point of Brotherhood's Rome. Halberds, swords and a hidden blade are included, and the Assassin's hood, robe and sash come off. Part of the first wave of six sets, released in late 2014, for ages 10 and up. It was re-issued in 2015 with four figures and 106 pieces (set CNK23).",
     "contents": "122 building block pieces, 5 micro action figures (an Assassin, 4 Borgia guards), tunnel entrance, halberds, swords, hidden blade",
     "maker": "Mega Bloks",
-    "type": "Mega Bloks"
+    "type": "Building Set"
   },
   {
     "id": 707,
@@ -8643,7 +8643,7 @@ const AC_DATABASE = [
     "description": "Building block gunboat from Assassin's Creed IV Black Flag, the largest set and the only ship in Mega Bloks' Assassin's Creed line (set 94308, also numbered DBJ05). Officially licensed by Ubisoft and made by Mega Bloks (MEGA Brands, part of Mattel since 2014) as one of its Assassin's Creed Collector Construction Sets. The 580-piece boat has real canvas sails, string rigging and ratlines, deck guns, and two cloth flags to hoist, one pirate and one Spanish. Four micro action figures are included: Edward Kenway, with a detachable hood, and three seamen, one of them in a tricorn hat. Part of the first wave of six sets, released in late 2014, for ages 14 and up.",
     "contents": "580 building block pieces, 4 micro action figures (Edward Kenway, 3 seamen), canvas sails, string rigging, pirate and Spanish flags, swords, 2 hidden blades",
     "maker": "Mega Bloks",
-    "type": "Mega Bloks",
+    "type": "Building Set",
     "characters": [14]
   },
   {
@@ -8655,7 +8655,7 @@ const AC_DATABASE = [
     "description": "Building block watchtower with Ezio Auditore and a guard to fight over it (set 94319, also numbered DBJ04). Officially licensed by Ubisoft and made by Mega Bloks (MEGA Brands, part of Mattel since 2014) as one of its Assassin's Creed Collector Construction Sets; Mega Bloks described the build as one tower from the Monteriggioni compound. The 314-piece, three-storey stone tower has climbing poles, hiding spots, Leap of Faith ledges and a working lift that rises when its stone counterweights drop. Two micro action figures are included: Ezio in a dark outfit with a detachable hood, and a guard with a halberd. Part of the first wave of six sets, released in late 2014, for ages 12 and up.",
     "contents": "314 building block pieces, 2 micro action figures (Ezio Auditore, a guard), tower with working lift, sword, 2 hidden blades, halberd",
     "maker": "Mega Bloks",
-    "type": "Mega Bloks",
+    "type": "Building Set",
     "characters": [1]
   },
   {
@@ -8667,7 +8667,7 @@ const AC_DATABASE = [
     "description": "A promotional micro action figure given away free by Mega Bloks in 2014, sealed in a printed bag marked \"2014 Exclusive Figure\" (item 99708). Officially licensed by Ubisoft and made by Mega Bloks (MEGA Brands, part of Mattel since 2014) for its Assassin's Creed Collector Series. The figure is a bearded Assassin in pirate dress: an orange hood, a brown coat over a striped shirt and an orange sash, with a pistol, a cutlass and a hidden blade, on a small stand to build. The bag gives no name; fan lists call him Edward Kenway. Mega Bloks announced an event-exclusive figure for New York Comic Con in October 2014, though some sellers list this one as a San Diego Comic-Con exclusive. Never sold in shops. 18 pieces, for ages 10 and up.",
     "contents": "18 pieces: 1 micro action figure with detachable hood, pistol, cutlass, hidden blade, small buildable stand, in a sealed printed bag",
     "maker": "Mega Bloks",
-    "type": "Mega Bloks"
+    "type": "Building Set"
   },
   {
     "id": 710,
@@ -8678,7 +8678,7 @@ const AC_DATABASE = [
     "description": "Five micro action figures from Assassin's Creed Unity with a small barricade to build (set 94320, also numbered CNC64; Mega Bloks' own site called it the French Revolution Battalion). Officially licensed by Ubisoft and made by Mega Bloks (MEGA Brands, part of Mattel since 2014) as one of its Assassin's Creed Collector Construction Sets. The 116-piece pack has an unnamed Assassin in a green coat, a brown hood and a red sash, and four French soldiers in blue coats. The barricade is built around a cart wheel, with a barrel, sandbags and a pole that hoists a cloth tricolour on a string. Muskets with bayonets, a sabre and a pistol are included. Announced as a seventh set after the 2014 launch wave and released in 2015, for ages 10 and up. It was re-issued later in 2015 with four figures and 98 pieces (set CNK24).",
     "contents": "116 building block pieces, 5 micro action figures (an Assassin, 4 French soldiers), barricade with cloth tricolour, muskets, sabre, pistol",
     "maker": "Mega Bloks",
-    "type": "Mega Bloks"
+    "type": "Building Set"
   },
   {
     "id": 711,
@@ -8689,7 +8689,7 @@ const AC_DATABASE = [
     "description": "Haytham Kenway on horseback, from Assassin's Creed III (set CNG07). Officially licensed by Ubisoft and made by Mega Bloks (MEGA Brands, part of Mattel since 2014) as one of its Assassin's Creed Collector Construction Sets. The 56-piece set has a Haytham micro action figure in his blue coat and tricorn hat, with a sword and a pistol, a fully jointed horse with a saddle, and a small scene to build: a hitching post with a water trough and a barrel. Haytham's hat and coat come off. The only Haytham figure in the line, released in 2015, for ages 10 and up.",
     "contents": "56 building block pieces, Haytham Kenway micro action figure, jointed horse, hitching post with water trough, sword, pistol",
     "maker": "Mega Bloks",
-    "type": "Mega Bloks",
+    "type": "Building Set",
     "characters": [15]
   },
   {
@@ -8701,7 +8701,7 @@ const AC_DATABASE = [
     "description": "Four micro action figures from Assassin's Creed III with a British outpost to build (set CNG10). Officially licensed by Ubisoft and made by Mega Bloks (MEGA Brands, part of Mattel since 2014) as one of its Assassin's Creed Collector Construction Sets. The 106-piece pack has Connor, with a detachable hood, a tomahawk and a hidden blade, and three British soldiers in red coats, one of them a captain. The outpost has a palisade wall, a barrel and a Union flag on a pole. The only Connor figure in the line, released in 2015, for ages 10 and up.",
     "contents": "106 building block pieces, 4 micro action figures (Connor, 3 British soldiers), outpost with palisade and Union flag, tomahawk, hidden blade, muskets, sword",
     "maker": "Mega Bloks",
-    "type": "Mega Bloks",
+    "type": "Building Set",
     "characters": [16]
   },
   {
@@ -8713,7 +8713,7 @@ const AC_DATABASE = [
     "description": "Building block model of Leonardo da Vinci's naval cannon, one of the war machines of Assassin's Creed Brotherhood (set CNG11, also numbered 38080; some shops listed it as War Boat). Officially licensed by Ubisoft and made by Mega Bloks (MEGA Brands, part of Mattel since 2014) as one of its Assassin's Creed Collector Construction Sets. The 214-piece boat has printed blue and gold panels, fabric sails, a working rudder and a turning gun turret that fires. Two micro action figures are included: Ezio Auditore in a red hooded outfit with a cape, and a Heavy Borgia Soldier in gold and blue armour with a war axe. Released in 2015, for ages 10 and up.",
     "contents": "214 building block pieces, 2 micro action figures (Ezio Auditore, Heavy Borgia Soldier), boat with firing turret and fabric sails, sword, 2 hidden blades, war axe",
     "maker": "Mega Bloks",
-    "type": "Mega Bloks",
+    "type": "Building Set",
     "characters": [1]
   },
   {
@@ -8725,7 +8725,7 @@ const AC_DATABASE = [
     "description": "Building block war chariot drawn by two horses, with Ezio Auditore giving chase (set CNG12, also numbered 38081). Officially licensed by Ubisoft and made by Mega Bloks (MEGA Brands, part of Mattel since 2014) as one of its Assassin's Creed Collector Construction Sets. The 315-piece, four-wheeled chariot has blades that fold out from its sides and a turning turret that fires, and is pulled by two fully jointed horses, one brown and one white. Two micro action figures are included: Ezio in white robes with a cape, holding the Apple of Eden, and a Borgia soldier with a mace. The second-largest set in the line, released in 2015, for ages 10 and up.",
     "contents": "315 building block pieces, 2 micro action figures (Ezio Auditore, a Borgia soldier), 2 jointed horses, chariot with firing turret, Apple of Eden, sword, 2 hidden blades, mace",
     "maker": "Mega Bloks",
-    "type": "Mega Bloks",
+    "type": "Building Set",
     "characters": [1]
   },
   {
@@ -8737,7 +8737,7 @@ const AC_DATABASE = [
     "description": "Adéwalé from Assassin's Creed IV Black Flag as a single micro action figure, in the blue hooded Assassin outfit he wears in Freedom Cry (set CNG88, also numbered 38157). Officially licensed by Ubisoft and made by Mega Bloks (MEGA Brands, part of Mattel since 2014) as one of its Assassin's Creed Collector Construction Sets. The 31-piece set has the figure, with a detachable hood and outfit, a machete, a pistol and a hidden blade, and a small scene to build with a wooden wall and a powder barrel. Released in 2015, for ages 10 and up.",
     "contents": "31 building block pieces, Adéwalé micro action figure with detachable hood, small scene with barrel, machete, pistol, hidden blade",
     "maker": "Mega Bloks",
-    "type": "Mega Bloks",
+    "type": "Building Set",
     "characters": [18]
   },
   {
@@ -8749,7 +8749,7 @@ const AC_DATABASE = [
     "description": "One of the armoured Borgia heavies from Assassin's Creed Brotherhood as a single micro action figure (set CNG89, also numbered 38158). Officially licensed by Ubisoft and made by Mega Bloks (MEGA Brands, part of Mattel since 2014) as one of its Assassin's Creed Collector Construction Sets. The 36-piece set has the soldier, whose silver and red armour and helmet come off, and a stone weapons rack to build, holding a halberd, a battle axe and a morning star. Released in 2015, for ages 10 and up.",
     "contents": "36 building block pieces, Heavy Borgia Soldier micro action figure with detachable armour, weapons rack, halberd, battle axe, morning star",
     "maker": "Mega Bloks",
-    "type": "Mega Bloks"
+    "type": "Building Set"
   },
   {
     "id": 717,
@@ -8760,7 +8760,7 @@ const AC_DATABASE = [
     "description": "A blocky, brick-built Ezio Auditore in his white robes, from Mega Bloks' Kubros line of buildable character figures (set DPH92). Officially licensed by Ubisoft and made by Mega Bloks (MEGA Brands, part of Mattel since 2014). The 148-piece figure has a head and arms that move, a hidden blade at the wrist and a metal Kubros coin set into one foot. Ezio was one of the six characters in the first Kubros wave of 2016, alongside Master Chief, He-Man, Skeletor, the Terminator and Spock, and is the only Assassin's Creed figure in the line. Later stock was sold under the Mega Construx name. For ages 10 and up.",
     "contents": "148 building block pieces, including a metal Kubros coin",
     "maker": "Mega Bloks",
-    "type": "Mega Bloks",
+    "type": "Building Set",
     "characters": [1]
   },
   {
@@ -8772,7 +8772,7 @@ const AC_DATABASE = [
     "description": "Ezio Auditore as a carded micro action figure in Series 4 of Mega Construx Heroes (item GBG37). Officially licensed by Ubisoft and made by Mattel's Mega Construx, the later name of Mega Bloks. The 22-piece set has a jointed Ezio about 5 cm (2 in) tall in his white robes, with a sword and two hidden blades, and a small stand to build with a printed \"Ezio\" nameplate. His series-mates were Kratos, Hellboy, the T-800, Man-At-Arms and Evil-Lyn. On shelves from late 2018, it is the only Assassin's Creed item sold under the Mega Construx name, and Mega's last. For ages 8 and up.",
     "contents": "22 pieces: Ezio micro action figure, sword, 2 hidden blades, buildable display stand with nameplate",
     "maker": "Mega Bloks",
-    "type": "Mega Bloks",
+    "type": "Building Set",
     "characters": [1]
   },
   {
@@ -8955,7 +8955,7 @@ const AC_DATABASE = [
     "description": "Premium 1/2 scale statue of Edward Kenway for Assassin's Creed Black Flag Resynced, the third in PureArts' Prestige Line after Ezio and Altaïr. He stands on a sculpted Jackdaw-inspired base carrying the Black Flag skull crest, holding a flintlock pistol in one hand and a cutlass in the other. Silicone skin, glass eyes and individually punched hair, with a tailored outfit of fabric, leather and metal. 110 cm (43\") tall, 39 cm wide and 36 cm deep, weighing about 19 kg. Limited to 500 pieces, each with a numbered base plate and a certificate of authenticity with the matching number. Pre-orders opened in July 2026 at US$2,999; delivery is estimated for the second quarter of 2027.",
     "contents": "1/2 scale polyresin statue with silicone head and fabric and leather outfit, cutlass, flintlock pistol, numbered certificate of authenticity",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "Scale Statue",
     "characters": [14]
   },
   {
@@ -8967,7 +8967,7 @@ const AC_DATABASE = [
     "description": "Designer vinyl art toy of Master 9 Eyes (M9E), the chunky futuristic samurai created by the artist Daytoner, in an Assassin's Creed Shadows colourway: a red and black puffer jacket covered in Assassin insignia, with a katana backpack whose panel shows artwork of Naoe and Yasuke and their names in Japanese. Six samurai swords fit in his hands or the backpack. 1/12 scale, about 15 cm (5.9\") tall and 28 cm wide, on a black display base. Made by PureArts with Daytoner and sold in a lidded box marked \"M9E Prototype Edition, Ubisoft + Daytoner\". Released in 2025 at US$150 as a limited edition; the edition size was never announced.",
     "contents": "Vinyl figure, display base, six swords, lidded box",
     "maker": "PureArts",
-    "type": "PureArts",
+    "type": "Vinyl Figure",
     "characters": [45, 46]
   },
   {
@@ -8979,7 +8979,7 @@ const AC_DATABASE = [
     "description": "TUBBZ cosplaying rubber duck by Numskull Designs dressed as Ezio Auditore da Firenze, in his white hood, red sash and brown half-cape, with both hidden blades out. About 9 cm (3.5\") tall, in PVC. Sold in a branded bathtub display box labelled #1, the first Assassin's Creed TUBBZ; a limited First Edition run with \"First Edition\" stamped on the base. Announced in October 2025 at £19.99 / US$24.99.",
     "contents": "PVC duck figure in a bathtub display box, with printed base and First Edition sticker",
     "maker": "Numskull",
-    "type": "TUBBZ",
+    "type": "Figurine",
     "characters": [1]
   },
   {
@@ -8991,7 +8991,7 @@ const AC_DATABASE = [
     "description": "TUBBZ cosplaying rubber duck by Numskull Designs dressed as Kassandra, in Spartan armour and a red cape, with her braid, a sword on her back and her eagle Ikaros perched on her wing. About 9 cm (3.5\") tall, in PVC. Sold in a branded bathtub display box labelled #2, the second Assassin's Creed TUBBZ after Ezio; a limited First Edition run. Announced in December 2025 at £19.99 / US$24.99.",
     "contents": "PVC duck figure in a bathtub display box, with printed base and First Edition sticker",
     "maker": "Numskull",
-    "type": "TUBBZ",
+    "type": "Figurine",
     "characters": [30]
   },
   {
@@ -9266,7 +9266,7 @@ const AC_DATABASE = [
     "description": "Official Makeship plush of Edward Kenway for Assassin's Creed Black Flag Resynced: Edward with long blond hair and a grin, in his brown jerkin with a white fur collar, two pistols across his chest and a red sash, with a plush cutlass that comes off. A limited edition sold only by Makeship: pre-orders opened in July 2026, as the game came out, at US$29.99, and it was later sold from stock. Released with the Jackdaw Trinket Plush Keychain.",
     "contents": "Plush figure with a removable plush cutlass",
     "maker": "Makeship",
-    "type": "Makeship",
+    "type": "Plush",
     "characters": [14]
   },
   {
@@ -9278,7 +9278,7 @@ const AC_DATABASE = [
     "description": "Official Makeship plush keychain of the Jackdaw's figurehead for Assassin's Creed Black Flag Resynced: the golden bird from the bow of Edward Kenway's ship, wings spread, on a metal clasp and ring with a green Makeship strap. A limited edition sold only by Makeship: pre-orders opened in July 2026, as the game came out, at US$15.99, and it was later sold from stock. Released with the Edward Kenway Plush.",
     "contents": "Plush keychain with a metal clasp, ring and strap",
     "maker": "Makeship",
-    "type": "Makeship"
+    "type": "Plush"
   },
   {
     "id": 762,
@@ -9289,7 +9289,7 @@ const AC_DATABASE = [
     "description": "Official Makeship plush of Yasuke from Assassin's Creed Shadows: Yasuke in black and gold samurai armour and a horned helmet with a gold crest, with a sheathed plush katana that comes off. A limited edition sold only by Makeship, at US$29.99, alongside the Naoe Plush.",
     "contents": "Plush figure with a removable plush katana",
     "maker": "Makeship",
-    "type": "Makeship",
+    "type": "Plush",
     "characters": [46]
   },
   {
@@ -9301,7 +9301,7 @@ const AC_DATABASE = [
     "description": "Official Makeship plush of Naoe from Assassin's Creed Shadows: Naoe with long black hair, in her blue and black shinobi outfit with a red sash, with three plush weapons that come off: a sickle, a kunai and a sheathed tanto. A limited edition sold only by Makeship, at US$29.99, alongside the Yasuke Plush.",
     "contents": "Plush figure with three removable plush weapons",
     "maker": "Makeship",
-    "type": "Makeship",
+    "type": "Plush",
     "characters": [45]
   },
   {
