@@ -1384,6 +1384,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Comprehensive encyclopedia of the Assassin's Creed series by UbiWorkshop. Features artwork by Craig Mullins, Tavis Coburn, 123Klan, Gabz, and James NG.",
     "contents": "Hardcover encyclopedia",
+    "maker": "UbiWorkshop",
     "type": "Art Book"
   },
   {
@@ -1414,6 +1415,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Comprehensive visual history of the franchise published by Titan Books.",
     "contents": "Hardcover visual history book",
+    "maker": "Titan Books",
     "type": "Art Book"
   },
   {
@@ -1424,6 +1426,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "An in-universe journal presented as the lost writings of Edward Thatch (Blackbeard), filled with hand-drawn illustrations, maps, and personal accounts from the Golden Age of Piracy. Published by Insight Editions.",
     "contents": "Hardcover in-universe journal with illustrations and maps",
+    "maker": "Insight Editions",
     "type": "Companion Book",
     "characters": [21]
   },
@@ -1435,6 +1438,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "An in-universe hardcover guide presented as an Abstergo Entertainment employee handbook, offering insight into the Templar front company's inner workings, Animus technology, and secret projects. Published by Insight Editions.",
     "contents": "Hardcover in-universe handbook with illustrations and documents",
+    "maker": "Insight Editions",
     "type": "Companion Book"
   },
   {
@@ -1445,6 +1449,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Official strategy guide for the original Assassin's Creed. Published by Prima Games.",
     "contents": "Softcover strategy guide with walkthroughs, maps, and collectible locations",
+    "maker": "Prima Games",
     "type": "Official Guide"
   },
   {
@@ -1455,6 +1460,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Complete official strategy guide for AC II. Published by Piggyback Interactive.",
     "contents": "Softcover strategy guide with walkthroughs, maps, and collectible locations",
+    "maker": "Piggyback",
     "type": "Official Guide"
   },
   {
@@ -1465,6 +1471,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Hardcover collector's edition of the AC II official guide with additional art content. Published by Piggyback Interactive.",
     "contents": "Hardcover strategy guide with bonus art, lithographs, and ribbon bookmark",
+    "maker": "Piggyback",
     "type": "Official Guide"
   },
   {
@@ -1475,6 +1482,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Complete official strategy guide for AC Brotherhood. Published by Piggyback Interactive.",
     "contents": "Softcover strategy guide with walkthroughs, maps, and collectible locations",
+    "maker": "Piggyback",
     "type": "Official Guide"
   },
   {
@@ -1485,6 +1493,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Hardcover collector's edition of the AC Brotherhood official guide. Published by Piggyback Interactive.",
     "contents": "Hardcover strategy guide with bonus art and ribbon bookmark",
+    "maker": "Piggyback",
     "type": "Official Guide"
   },
   {
@@ -1495,6 +1504,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Complete official strategy guide for AC Revelations. Published by Piggyback Interactive.",
     "contents": "Softcover strategy guide with walkthroughs, maps, and collectible locations",
+    "maker": "Piggyback",
     "type": "Official Guide"
   },
   {
@@ -1505,6 +1515,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Hardcover collector's edition of the AC Revelations official guide. Published by Piggyback Interactive.",
     "contents": "Hardcover strategy guide with bonus art and ribbon bookmark",
+    "maker": "Piggyback",
     "type": "Official Guide"
   },
   {
@@ -1515,6 +1526,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Complete official strategy guide for AC III. Published by Piggyback Interactive.",
     "contents": "Softcover strategy guide with walkthroughs, maps, and collectible locations",
+    "maker": "Piggyback",
     "type": "Official Guide"
   },
   {
@@ -1525,6 +1537,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Hardcover collector's edition of the AC III official guide. Published by Piggyback Interactive.",
     "contents": "Hardcover strategy guide with bonus art and ribbon bookmark",
+    "maker": "Piggyback",
     "type": "Official Guide"
   },
   {
@@ -1535,6 +1548,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Complete official strategy guide for AC IV: Black Flag. Published by Piggyback Interactive.",
     "contents": "Softcover strategy guide with walkthroughs, maps, and collectible locations",
+    "maker": "Piggyback",
     "type": "Official Guide"
   },
   {
@@ -1545,6 +1559,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Hardcover collector's edition of the AC IV: Black Flag official guide. Published by Piggyback Interactive.",
     "contents": "Hardcover strategy guide with bonus art and ribbon bookmark",
+    "maker": "Piggyback",
     "type": "Official Guide"
   },
   {
@@ -1555,6 +1570,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Complete official strategy guide for AC Unity. Published by Piggyback Interactive.",
     "contents": "Softcover strategy guide with walkthroughs, maps, and collectible locations",
+    "maker": "Piggyback",
     "type": "Official Guide"
   },
   {
@@ -1565,6 +1581,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Hardcover collector's edition of the AC Unity official guide. Published by Piggyback Interactive.",
     "contents": "Hardcover strategy guide with bonus art and ribbon bookmark",
+    "maker": "Piggyback",
     "type": "Official Guide"
   },
   {
@@ -1575,6 +1592,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Official strategy guide for AC Syndicate. Published by Prima Games.",
     "contents": "Softcover strategy guide with walkthroughs, maps, and collectible locations",
+    "maker": "Prima Games",
     "type": "Official Guide"
   },
   {
@@ -1585,6 +1603,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Hardcover collector's edition of the AC Syndicate official guide. Published by Prima Games.",
     "contents": "Hardcover strategy guide with bonus art",
+    "maker": "Prima Games",
     "type": "Official Guide"
   },
   {
@@ -1595,6 +1614,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Official strategy guide for AC Origins. Published by Prima Games.",
     "contents": "Softcover strategy guide with walkthroughs, maps, and collectible locations",
+    "maker": "Prima Games",
     "type": "Official Guide"
   },
   {
@@ -1605,6 +1625,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Hardcover collector's edition of the AC Origins official guide. Published by Prima Games.",
     "contents": "Hardcover strategy guide with bonus art",
+    "maker": "Prima Games",
     "type": "Official Guide"
   },
   {
@@ -1615,6 +1636,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Hardcover collector's edition official guide for AC Odyssey. One of Prima Games' final publications before closing in 2019.",
     "contents": "Hardcover strategy guide with bonus art",
+    "maker": "Prima Games",
     "type": "Official Guide"
   },
   {
@@ -1625,6 +1647,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Hardcover platinum edition official guide for AC Odyssey. One of Prima Games' final publications before closing in 2019.",
     "contents": "Hardcover strategy guide with bonus art",
+    "maker": "Prima Games",
     "type": "Official Guide"
   },
   {
@@ -1635,6 +1658,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Complete official strategy guide for AC Shadows. Marks the return of Piggyback Interactive to the franchise after a decade. Published by Piggyback Interactive.",
     "contents": "Softcover strategy guide with walkthroughs, maps, and collectible locations",
+    "maker": "Piggyback",
     "type": "Official Guide"
   },
   {
@@ -1645,6 +1669,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Hardcover collector's edition of the AC Shadows official guide. Published by Piggyback Interactive.",
     "contents": "Hardcover strategy guide with bonus art and premium finish",
+    "maker": "Piggyback",
     "type": "Official Guide"
   },
   {
@@ -1655,6 +1680,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Official cookbook featuring recipes inspired by the historical settings of the Assassin's Creed franchise, from ancient Egypt to Viking feasts. By Thibaud Villanova. Published by Titan Books.",
     "contents": "Hardcover cookbook with recipes, food photography, and AC-themed illustrations",
+    "maker": "Titan Books",
     "type": "Companion Book"
   },
   {
@@ -1665,6 +1691,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "The first official Assassin's Creed art book published by Prima Games.",
     "contents": "Art book with concept art from the original game",
+    "maker": "Prima Games",
     "type": "Art Book"
   },
   {
@@ -1675,6 +1702,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Full-color art book by Andy McVittie, published by Titan Books.",
     "contents": "Hardcover art book with concept art and development artwork",
+    "maker": "Titan Books",
     "type": "Art Book"
   },
   {
@@ -1685,6 +1713,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Full-color art book published by Titan Books.",
     "contents": "Hardcover art book with concept art and development artwork",
+    "maker": "Titan Books",
     "type": "Art Book"
   },
   {
@@ -1695,6 +1724,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Full-color art book published by Titan Books.",
     "contents": "Hardcover art book with concept art and development artwork",
+    "maker": "Titan Books",
     "type": "Art Book"
   },
   {
@@ -1705,6 +1735,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Limited signed collector's edition of The Art of Assassin's Creed Unity. Features a variant dust jacket cover and a specially designed slipcase unique to this edition. Limited to 500 copies worldwide. Published by Titan Books.",
     "contents": "Hardcover art book, two signed art prints by game artists Ludovic Ribardière and Gilles Beloeil, variant dust jacket, collector's slipcase",
+    "maker": "Titan Books",
     "type": "Art Book"
   },
   {
@@ -1715,6 +1746,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Full-color art book published by Titan Books.",
     "contents": "Hardcover art book with concept art and development artwork",
+    "maker": "Titan Books",
     "type": "Art Book"
   },
   {
@@ -1725,6 +1757,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Full-color art book published by Titan Books.",
     "contents": "Hardcover art book with concept art and development artwork",
+    "maker": "Titan Books",
     "type": "Art Book"
   },
   {
@@ -1735,6 +1768,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Full-color art book by Kate Lewis, published by Titan Books.",
     "contents": "Hardcover art book with concept art and development artwork",
+    "maker": "Titan Books",
     "type": "Art Book"
   },
   {
@@ -1745,6 +1779,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Full-color art book published by Dark Horse Comics.",
     "contents": "Hardcover art book with concept art and development artwork",
+    "maker": "Dark Horse",
     "type": "Art Book"
   },
   {
@@ -1755,6 +1790,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "This masterfully designed oversized hardcover art book invites the reader on a visual journey through the world of Assassin's Creed Valhalla: A world defined by the harsh beauty of Viking life, rich with fascinating characters and breathtaking landscapes. Deluxe edition with exclusive packaging and lavish treatments. Published by Dark Horse Comics.",
     "contents": "Hardcover art book with concept art and development artwork. An exclusive cover. A decorative slipcase. A gallery-quality lithograph print",
+    "maker": "Dark Horse",
     "type": "Art Book"
   },
   {
@@ -1765,6 +1801,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Full-color oversized hardcover art book published by Dark Horse Books. Written by Rick Barba.",
     "contents": "Oversized hardcover art book with concept art and commentary",
+    "maker": "Dark Horse",
     "type": "Art Book"
   },
   {
@@ -1775,6 +1812,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Deluxe edition with exclusive slipcase, portfolio, and gallery-quality lithograph. Published by Dark Horse Books.",
     "contents": "Oversized hardcover art book, exclusive slipcase, portfolio, gallery-quality lithograph",
+    "maker": "Dark Horse",
     "type": "Art Book"
   },
   {
@@ -1785,6 +1823,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Full-color oversized hardcover art book published by Dark Horse Books. Written by Rick Barba.",
     "contents": "Oversized hardcover art book with concept art and commentary",
+    "maker": "Dark Horse",
     "type": "Art Book"
   },
   {
@@ -1795,6 +1834,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Deluxe edition with exclusive packaging and lavish treatments. Published by Dark Horse Books.",
     "contents": "Deluxe hardcover art book with exclusive packaging",
+    "maker": "Dark Horse",
     "type": "Art Book"
   },
   {
@@ -2297,6 +2337,7 @@ const AC_DATABASE = [
     "category": "Figurine",
     "description": "Bi-weekly magazine collection by Hachette Partworks featuring hand-painted figurines of characters from across the Assassin's Creed franchise. Each issue comes with a figurine and accompanying magazine.",
     "contents": "Bi-weekly collectible figurines with companion magazines covering characters from all AC games",
+    "maker": "Hachette",
     "type": "Figurine Collection",
     "series": "Assassin's Creed: The Official Collection (Hachette)"
   },
@@ -2556,6 +2597,7 @@ const AC_DATABASE = [
     "category": "Novel",
     "description": "First novel in The Imperial Jade Seal series, following Zhangsun Qi in Tang dynasty China around 659. Announced as 'Prophecy of the Emperor' (Da Tang Qin Wang Chen) and released as Chang'an Wang. By Sui Shi. Published by CITIC Press Group. Chinese language only.",
     "contents": "Novel (Simplified Chinese, 512 pages)",
+    "maker": "CITIC Press Group",
     "type": "Novel",
     "series": "Assassin's Creed: The Imperial Jade Seal"
   },
@@ -2655,6 +2697,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Standard edition celebrating fifteen years of Assassin's Creed. An insider's look at the genesis and creation of the franchise with gorgeous art and detailed interviews. Written by Alex Calvin. Published by Dark Horse Comics.",
     "contents": "Softcover book (240 pages)",
+    "maker": "Dark Horse",
     "type": "Art Book"
   },
   {
@@ -2685,6 +2728,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 1 of 3. Introduces Daniel Cross, a troubled young drifter haunted by visions of his ancestor Nikolai Orelov, an Assassin in Imperial Russia. In 1888 Nikolai boards the imperial train to assassinate Tsar Alexander III, who carries a Piece of Eden; in 1998 a woman pulls Daniel off the street, taking him for a fellow Assassin. Written by Cameron Stewart and Karl Kerschl. Published by WildStorm/DC Comics.",
     "contents": "Single issue comic book",
+    "maker": "WildStorm",
     "type": "Comic Book",
     "series": "Assassin's Creed: The Fall",
     "read": "02. AC - The Fall/AC The Fall 1st 2010",
@@ -2698,6 +2742,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 2 of 3. Daniel Cross wakes in a modern-day Assassin camp where nobody knows him, and his visions show him his purpose: to find the Mentor. In the past, Nikolai Orelov raids the Templars' facility at Tunguska in 1908. Written by Cameron Stewart and Karl Kerschl. Published by WildStorm/DC Comics.",
     "contents": "Single issue comic book",
+    "maker": "WildStorm",
     "type": "Comic Book",
     "series": "Assassin's Creed: The Fall",
     "read": "02. AC - The Fall/AC The Fall 2nd 2011",
@@ -2711,6 +2756,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 3 of 3. The devastating conclusion. Daniel Cross finally meets the Mentor of the Assassin Brotherhood, leading to a shocking betrayal that changes the course of the Assassin-Templar war forever. Nikolai Orelov's story reaches its violent climax. Written by Cameron Stewart and Karl Kerschl. Published by WildStorm/DC Comics.",
     "contents": "Single issue comic book",
+    "maker": "WildStorm",
     "type": "Comic Book",
     "series": "Assassin's Creed: The Fall",
     "read": "02. AC - The Fall/AC The Fall 3rd 2011",
@@ -2724,6 +2770,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Deluxe edition collecting Assassins The Fall (2010 DC/Wildstorm) #1-3. Story and art by Cameron Stewart and Karl Kerschl with bonus content, behind-the-scenes material, and additional artwork. The Fall follows 19th century Russian assassin Nikolai Orelov as he strives to claim an artifact of immense power from the hands of the Templars, leading to a climactic and violent showdown with the ruthless Tsar Alexander III aboard a speeding train! Published by UbiWorkshop.",
     "contents": "Deluxe edition collecting The Fall series (3 issues) with bonus material",
+    "maker": "UbiWorkshop",
     "type": "Comic Book",
     "series": "Assassin's Creed: The Fall",
     "read": "02. AC - The Fall/AC - The Fall (Deluxe Edition) 2012",
@@ -2738,6 +2785,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Sequel to The Fall and the end of Nikolai Orelov's story. In 2002 Daniel Cross, now a Templar, rises through Abstergo's ranks, still drawn to his ancestor's memories. In them Nikolai, who has left the Brotherhood, hides in the United States with his son Innokenti and readies him for the day the Assassins come for them. Published by UbiWorkshop.",
     "contents": "Original graphic novel",
+    "maker": "UbiWorkshop",
     "type": "Comic Book",
     "series": "Assassin's Creed: The Fall",
     "read": "03. 04/03 AC The Chain 2012",
@@ -2751,6 +2799,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Collected edition combining both The Fall and The Chain series in a single volume. Follows Daniel Cross and his ancestor Nikolai Orelov, a Russian Assassin in the early 20th century. Reprinted by Titan Comics.",
     "contents": "Collected trade paperback containing The Fall (3 issues) and The Chain graphic novel",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: The Fall",
     "collects": [236, 237, 238, 240],
@@ -2764,6 +2813,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Volume 1 of 6. The first volume of the French comic trilogy from Ubisoft tells the story of Desmond Miles' abduction by Abstergo and their plans to rip the blood-steeped memories of Desmond's ancestors from his genetic code. Add to the mix the mysterious and violently terrified Subject 16 and a desperate flight from Abstergo, and this makes for a fast-paced and thrilling addition to the game's universe. Written by Eric Corbeyran and drawn by Djillali Defali. Published in English by Titan Books (October 2012); originally published in French by Les Deux Royaumes (November 2009).",
     "contents": "Hardcover graphic novel (48 pages)",
+    "maker": "Titan Books",
     "type": "Graphic Novel",
     "series": "Assassin's Creed (Les Deux Royaumes)",
     "read": "01. AC Cycle 1/1 The Ankh of Isis Trilogy/AC vol1 - Desmond 2009",
@@ -2777,6 +2827,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Volume 2 of 6. The second in the trilogy. Aquilus unveils the terrible demands put upon Desmond as he plunges into his Ancient Roman ancestor's life of bloody murder. Written by Eric Corbeyran and drawn by Djillali Defali. Published in English by Titan Books (October 2012); originally published in French by Les Deux Royaumes (November 2010).",
     "contents": "Hardcover graphic novel (48 pages)",
+    "maker": "Titan Books",
     "type": "Graphic Novel",
     "series": "Assassin's Creed (Les Deux Royaumes)",
     "read": "01. AC Cycle 1/1 The Ankh of Isis Trilogy/AC vol2 - Aquilus 2010",
@@ -2790,6 +2841,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Volume 3 of 6. The third in a trilogy of lavishly illustrated graphic novels set in the Assassin's Creed universe. Plunging into his genetic memory, Desmond acquires new skills. In the Animus he sees Aquilus seeking revenge for his father's murder, a thirst for revenge that will lead him to Rome and the quest for the stolen Ankh. Meanwhile, a horde of Barbarians led by the Assassin Accipiter attacks Lugdunum on their way to Italy. Written by Eric Corbeyran and drawn by Djillali Defali. Published in English by Titan Books (October 2012); originally published in French by Les Deux Royaumes (November 2011).",
     "contents": "Hardcover graphic novel (48 pages)",
+    "maker": "Titan Books",
     "type": "Graphic Novel",
     "series": "Assassin's Creed (Les Deux Royaumes)",
     "read": "01. AC Cycle 1/1 The Ankh of Isis Trilogy/AC vol3 - Accipiter 2012",
@@ -2803,6 +2855,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Volume 4 of 6. When Desmond Miles is called away on an urgent mission, he entrusts fellow Assassin Jonathan Hawk with File 24. Hawk sets out to search for the Scepter of Isis, a powerful ancient artifact lost in time. Through his Assassin ancestor, El Cakr, Hawk travels to Mamluk Egypt in 1340, where the Templars have stolen the Scepter from the Sultan. Pursued in the present by the formidable Templar agent Vernon Hest, Hawk finds himself in a race against time. The first album of the second cycle, featuring an all-new Assassin in an all-new era. Written by Eric Corbeyran and drawn by Djillali Defali. Published in English by Titan Books (November 2013); originally published in French by Les Deux Royaumes (November 2012).",
     "contents": "Hardcover graphic novel (48 pages)",
+    "maker": "Titan Books",
     "type": "Graphic Novel",
     "series": "Assassin's Creed (Les Deux Royaumes)",
     "read": "01. AC Cycle 1/2 The Hawk Trilogy/AC vol4 - Hawk 2013",
@@ -2816,6 +2869,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Volume 5 of 6. Continues the story of elite Assassin Jonathan Hawk, a brother-in-arms of Desmond Miles. In the present day, Hawk fights through a terrible setback to unmask a traitor in the Order's ranks, while his ancestor El Cakr battles Templar agents to gain possession of the powerful Scepter of Aset in 13th-century Egypt. As paths intertwine and hidden agendas are revealed, both Hawk and El Cakr take dangerous steps that lead them ever closer toward their destinies. Written by Eric Corbeyran and drawn by Djillali Defali. Published in English by Titan Books (November 2014); originally published in French by Les Deux Royaumes (October 2013).",
     "contents": "Hardcover graphic novel (48 pages)",
+    "maker": "Titan Books",
     "type": "Graphic Novel",
     "series": "Assassin's Creed (Les Deux Royaumes)",
     "read": "01. AC Cycle 1/2 The Hawk Trilogy/AC vol5 - El Cakr 2013)",
@@ -2829,6 +2883,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Volume 6 of 6. In medieval Egypt, the seasoned Assassin El Cakr seeks to return the mysterious Scepter of Aset to the Brotherhood, when it is stolen by a mysterious woman named Leila. Seven centuries later, El Cakr's descendant Jonathan Hawk desperately tries to get his hands on the relic, leading to an ultimate showdown between the Assassins and the Templars. The grand finale of Assassin's Creed's Egyptian saga. Written by Eric Corbeyran and drawn by Djillali Defali. Published in English by Titan Books (November 2015); originally published in French by Les Deux Royaumes (October 2014).",
     "contents": "Hardcover graphic novel (48 pages)",
+    "maker": "Titan Books",
     "type": "Graphic Novel",
     "series": "Assassin's Creed (Les Deux Royaumes)",
     "read": "01. AC Cycle 1/2 The Hawk Trilogy/AC vol6 - Leila 2014",
@@ -2843,6 +2898,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "The first ever English collection of the three-volume graphic novel from Ubisoft, collecting together the exhilarating story of Desmond Miles' abduction by Abstergo. His subsequent flight from their grasp leads to Desmond joining the Assassins in their fight against the Templars. Betrayal leads to Desmond recovering the memories of his ancestor Aquilus as he searches for the power of the mystical Ankh and savage Barbarian tribes, led by the deadly Assassin Accipiter, prepare to attack. Collects Vol. 1 (Desmond), Vol. 2 (Aquilus), and Vol. 3 (Accipiter). Written by Eric Corbeyran. Art by Djillali Defali. Published by Titan Books (November 2013).",
     "contents": "144-page hardcover collecting the first 3 French BD volumes in English",
+    "maker": "Titan Books",
     "type": "Graphic Novel",
     "series": "Assassin's Creed (Les Deux Royaumes)",
     "collects": [242, 243, 244],
@@ -2856,6 +2912,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "English collection of the second French BD cycle. In HAWK, Desmond Miles entrusts fellow Assassin Jonathan Hawk with the search for the Scepter of Isis — a powerful ancient artifact, lost in time. In EL CAKR, Hawk fights through a terrible setback to unmask a traitor in the Order's ranks, whilst his ancestor El Cakr battles Templar agents for the Scepter of Aset in 13th-century Egypt. In LEILA, the seasoned Assassin El Cakr seeks to return the relic to the Brotherhood when it is stolen by a mysterious woman named Leila — leading to an ultimate showdown between Assassins and Templars centuries later. Collects Vol. 4 (Hawk), Vol. 5 (El Cakr), and Vol. 6 (Leila). Written by Eric Corbeyran. Art by Djillali Defali. Published by Titan Books (November 2016).",
     "contents": "144-page hardcover collecting the last 3 French BD volumes in English",
+    "maker": "Titan Books",
     "type": "Graphic Novel",
     "series": "Assassin's Creed (Les Deux Royaumes)",
     "collects": [245, 246, 247],
@@ -2869,6 +2926,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 1 of 14. Trial by Fire arc begins. Charlotte de la Cruz is over-educated and underemployed, wasting her time in a dead-end San Diego job and chasing conspiracy theories online. When a real-life conspiracy crashes into her life, she is pulled into the orbit of the Assassins — and the Animus reveals a secret in her blood: the genetic memory of an ancestor who witnessed a dark act at the Salem witch trials, Tom Stoddard. Written by Anthony Del Col & Conor McCreery. Art by Neil Edwards. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Assassins",
     "read": "05. AC/vol. 1 Trial by Fire/AC 2015-2016 (1st)",
@@ -2882,6 +2940,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 2 of 14. Events in Salem turn terrifying as Assassin Tom Stoddard faces the townspeople's rising hysteria while they bay for the blood of supposed witches. Viewing his memories, Charlotte witnesses how deep the feud with the Templars goes — and how brutal the choices to be made in her new life will be. Written by Anthony Del Col & Conor McCreery. Art by Neil Edwards. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Assassins",
     "read": "05. AC/vol. 1 Trial by Fire/AC 2015-2016 (2nd)",
@@ -2895,6 +2954,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 3 of 14. Desperate to escape from the horrors of Salem, Tom must place his trust in the hands of a stranger, and go against every instinct he has as an Assassin, and a man, to save the terrified travellers relying on him. Written by Anthony Del Col & Conor McCreery. Art by Neil Edwards. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Assassins",
     "read": "05. AC/vol. 1 Trial by Fire/AC 2015-2016 (3rd)",
@@ -2908,6 +2968,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 4 of 14. When another visit to Tom's memories reveals a horrifying truth, it's the blow that finally transforms Charlotte from Initiate to true Assassin as she puts aside her own safety for the good of the Brotherhood. Written by Anthony Del Col & Conor McCreery. Art by Neil Edwards. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Assassins",
     "read": "05. AC/vol. 1 Trial by Fire/AC 2015-2016 (4th)",
@@ -2921,6 +2982,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 5 of 14. Conclusion of the Trial by Fire arc. Charlotte must call on all that she has learned from her ancestor Tom Stoddard to save her cell from decimation at the hands of Abstergo. In doing so, she learns more about herself — and the Brotherhood — than she expected, and is forced to decide where her loyalties lie. Written by Anthony Del Col & Conor McCreery. Art by Neil Edwards. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Assassins",
     "read": "05. AC/vol. 1 Trial by Fire/AC 2015-2016 (5th)",
@@ -2934,6 +2996,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 6 of 14. Setting Sun arc begins. A brand new historical period and a brand new character kick off the second arc, as Charlotte de la Cruz leaps into her genetic memories of the Inca empire, searching for the secret hidden in her past that could lead the Assassins into the future. Written by Anthony Del Col & Conor McCreery. Art by Neil Edwards. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Assassins",
     "read": "05. AC/vol. 2  Setting Sun/AC 2015-2016 (6th)",
@@ -2947,6 +3010,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 7 of 14. Charlotte, Galina and Kody are on a mission: to locate the enigmatic hacker collective, Erudito. Charlotte must delve into the memories of her Inca ancestor to figure out the key to finding the elusive group, but while the Assassins hunt for the clue they need, they themselves become the hunted. Written by Anthony Del Col & Conor McCreery. Art by Neil Edwards. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Assassins",
     "read": "05. AC/vol. 2  Setting Sun/AC 2015-2016 (7th)",
@@ -2960,6 +3024,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 8 of 14. Tensions are running high in the Assassin cell, as Charlotte's investigation is plagued by the limitations of the portable Animus. When she turns on Kody, Galina leaps to defend him. With tempers at breaking point, can the team pull themselves back together before they are torn apart for good? Written by Anthony Del Col & Conor McCreery. Art by Neil Edwards. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Assassins",
     "read": "05. AC/vol. 2  Setting Sun/AC 2015-2016 (8th)",
@@ -2973,6 +3038,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 9 of 14. Escaping a surprise attack, the Assassins continue the hunt for Erudito, nursing their wounds as they do. Getting back into the Animus, Charlotte finds that the stakes are just as high for her ancestor Quila, who must find the strength, one more time, to do what she knows is right. Written by Anthony Del Col & Conor McCreery. Art by Neil Edwards. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Assassins",
     "read": "05. AC/vol. 2  Setting Sun/AC 2015-2016 (9th)",
@@ -2986,6 +3052,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 10 of 14. Conclusion of the Setting Sun arc. Cuzco is under attack from the invading Conquistadors! Quila and Don Pardo Gonzales face a bitter fight to reach the Emperor-God before the city falls. For Charlotte, the clue she's been searching for is finally revealed — but it leads to a bigger surprise than she could ever have imagined. Written by Anthony Del Col & Conor McCreery. Art by Neil Edwards. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Assassins",
     "read": "05. AC/vol. 2  Setting Sun/AC 2015-2016 (_10th)",
@@ -2999,6 +3066,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 11 of 14. Homecoming arc begins. Charlotte is reeling from her meeting with the cartel, and it's time for the Assassin cell headed by Brotherhood stalwart Galina Voronina to pull together — but will Galina be able to do it alone, or is it time for reinforcements? A brand new arc and bold new direction begins here, featuring the return of fan-favourite Giovanni Borgia. Written by Anthony Del Col & Conor McCreery. Art by Neil Edwards. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Assassins",
     "read": "05. AC/vol. 3 Homecoming/AC 2015-2016 (11th)",
@@ -3012,6 +3080,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 12 of 14. Charlotte goes back into the Animus in search of Consus, reliving her ancestor Hiram Stoddard's clash with Giovanni Borgia in 1516 and their training under Ezio Auditore a year earlier. Meanwhile Galina Voronina leads a team of Erudito agents on the trail of Joseph Laurier in Mogadishu. Written by Anthony Del Col & Conor McCreery. Art by Neil Edwards. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Assassins",
     "read": "05. AC/vol. 3 Homecoming/AC 2015-2016 (12th)",
@@ -3025,6 +3094,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 13 of 14. Tensions are running high in the Erudito camp as it becomes clear that Charlotte's memories may hold the key to the code they've been trying to piece together. But it won't be easy to decipher, as Charlotte encounters the mysterious Consus once again, in the mind of Giovanni Borgia. Written by Anthony Del Col & Conor McCreery. Art by Neil Edwards. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Assassins",
     "read": "05. AC/vol. 3 Homecoming/AC 2015-2016 (13th)",
@@ -3038,6 +3108,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 14 of 14. Final issue. Charlotte's plan begins to unravel as she realises she may be completely out of her depth. It's time for her to sink or swim, but can she keep it together long enough to get what she needs from Consus — and Erudito? Written by Anthony Del Col & Conor McCreery. Art by Neil Edwards. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Assassins",
     "read": "05. AC/vol. 3 Homecoming/AC 2015-2016 (14th)",
@@ -3051,6 +3122,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "The first story arc of the Assassin's Creed: Assassins comic series. Introduces Charlotte de la Cruz, a modern-day Assassin recruit who relives the memories of Tom Stoddard during the Salem witch trials. Published by Titan Comics. Collects issues #1-5.",
     "contents": "Trade paperback collecting issues #1-5",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Assassins",
     "collects": [250, 251, 252, 253, 254],
@@ -3064,6 +3136,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "The second story arc of the Assassin's Creed: Assassins comic series. Charlotte continues her Animus journeys, exploring the Inca Empire as the Templars close in. Published by Titan Comics. Collects issues #6-10.",
     "contents": "Trade paperback collecting issues #6-10",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Assassins",
     "collects": [255, 256, 257, 258, 259],
@@ -3077,6 +3150,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "The third and final story arc of the Assassin's Creed: Assassins comic series. The Brotherhood of the Assassins is in trouble. Resources depleted by their long feud with the Templar Order, faced with a world where the goalposts are constantly shifting, they can only struggle to regain their footing. A mysterious collective offers an alliance, but is this third faction a golden opportunity? Or a Faustian bargain? Published by Titan Comics. Collects issues #11-14.",
     "contents": "Trade paperback collecting issues #11-14",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Assassins",
     "collects": [260, 261, 262, 263],
@@ -3090,6 +3164,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 1 of 9. All-new adventures from the world of Assassin's Creed. In 1927 Darius Gift arrived in Shanghai on his first assignment for the Templar Order. A minor misstep means he soon finds himself mixed up in the shadowy underworld of the International Settlement, and mixed up with the mysterious, enigmatic, Black Cross. Written by Fred Van Lente. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Templars",
     "read": "07. AC Templars/AC Templars 2016 (1)",
@@ -3103,6 +3178,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 2 of 9. In the bustling streets of Shanghai, Darius Gift has come unstuck, his head turned by a pretty girl and a stunning smile. His tenuous position as a newly initiated member of the Templar Order is under threat, until he is rescued by the mysterious figure that is Black Cross. Written by Fred Van Lente. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Templars",
     "read": "07. AC Templars/AC Templars 2016 (2)",
@@ -3116,6 +3192,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 3 of 9. In the infamous pleasure tower that dominates the Shanghai nightlife, the Great World, Black Cross battles with the triads that have pursued him through the city night. With time running out, Black Cross has to find the missing information that will reveal what is about to happen in China. Written by Fred Van Lente. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Templars",
     "read": "07. AC Templars/AC Templars 2016 (3)",
@@ -3129,6 +3206,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 4 of 9. The streets of Shanghai have erupted into utter chaos as Black Cross finally evades the henchmen of Big-Eared Du and heads to the International Settlement to establish just how mush trouble the Shanghai Rite is in, and he learns that the corruption goes deeper than he ever could have imagined. Written by Fred Van Lente. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Templars",
     "read": "07. AC Templars/AC Templars 2016 (4)",
@@ -3142,6 +3220,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 5 of 9. With the revelation that the puppet master of the corruption in the Shanghai rite is a dangerous political figure, Black Cross is forced to take matters into his own hands as the honor of the Order is at stake. But a moment of distraction could destroy everything he's worked for! Written by Fred Van Lente. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Templars",
     "read": "07. AC Templars/AC Templars 2016 (5)",
@@ -3155,6 +3234,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 6 of 9. Brand new arc! New characters! In this explosive opener to the brand new arc, the events that happened in Shanghai take on a whole new meaning as the Templars call on Juhani Otso Berg, legendary Sigma Team leader, to try and discover the truth about the mysterious last-known Black Cross. Written by Fred Van Lente. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Templars",
     "read": "07. AC Templars/AC Templars 2016 (6)",
@@ -3168,6 +3248,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 7 of 9. Under the watchful eyes of Abstergo, Dre Bolden has been viewing the memories that Otso Berg hopes hide the missing piece in the puzzle threatening to dismantle the Templars. As Dre relives the experiences of his Barbary Coast based ancestor, he realizes how much he has to learn about the people who hold his life in their hands. Written by Fred Van Lente. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Templars",
     "read": "07. AC Templars/AC Templars 2016 (7)",
@@ -3181,6 +3262,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 8 of 9. Things are not all they seem in the Abstergo facility - not for Dre, and definitely not for Otso. When Dre realises he hasn't been told the whole truth, it's time for his survival instincts to kick in... only question is: who can he trust? Written by Fred Van Lente. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Templars",
     "read": "07. AC Templars/AC Templars 2016 (8)",
@@ -3194,6 +3276,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 9 of 9. With the reality of his situation now almost preternaturally clear to Dre, there is only one possible course of action... he needs to get away from Abstergo. With no clue how to do this, he lets his instincts take over, and finds that he has hidden depths he never knew of... and skills he couldn't have imagined! . Written by Fred Van Lente. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Templars",
     "read": "07. AC Templars/AC Templars 2016 (9)",
@@ -3207,6 +3290,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Assassin's Creed: Templars - Volume 1: Black Cross is a trade paperback that collects the first five issues of the comic-book series Assassin's Creed: Templars by author Fred Van Lente. Published by Titan Comics on 9 November 2016. In 1927, Darius Gift, young, handsome, terribly entitled, is given his first mission for the ancient Templar Order, and the chance to clear his tarnished family name. All doesn't quite go to plan when he arrives in Shanghai, however, and his inexperience jeopardizes the whole operation. Thankfully, he isn't the only Templar new to the city, as the enigmatic Black Cross is stalking the shadows. And saving Darius from failure! Collecting the first arc of the brand new explosive Templars series, from the world of Assassin's Creed, Fred Van Lente and Dennis Calero offer a new perspective on the century-spanning feud between the Assassin Brotherhood and the Templar Order!",
     "contents": "Trade paperback collecting issues #1-5",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Templars",
     "collects": [267, 268, 269, 270, 271],
@@ -3220,6 +3304,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Assassin's Creed: Templars - Volume 2: Cross of War is trade paperback that collects the last four issues of the comic-book series Assassin's Creed: Templars from author and artist Dennis Calero. It was published by Titan Comics on 19 April 2017. Collects the incredible second arc of the riveting Black Cross saga! In the dungeons of Tripoli, a man will have his fortunes changed forever as he becomes an agent of honor for the legendary Templar Order!",
     "contents": "Trade paperback collecting issues #6-9",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Templars",
     "collects": [272, 273, 274, 275],
@@ -3233,6 +3318,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 1 of 4. Brand new story set in the stunning world of Assassin's Creed Syndicate. Dive into the sordid underworld of Victorian London, and the memories of New Yorker Tommy Greyling, as he teams up with Evie Frye and Henry Green to search for a Piece of Eden that has the potential to change the world. Tie-in to the Last Descendants young adult novel series by Matthew J. Kirby. Written by Ian Edginton. Art by Caspar Wijngaard. Published by Titan Comics (September 2016).",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Last Descendants",
     "read": "08. AC - Locus/AC Locus 01 Case In Point 2016",
@@ -3246,6 +3332,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 2 of 4. Pinkerton agent Tommy Greyling continues his hunt through the underworld of Victorian London, pursuing a murderer with the aid of Inspector Abberline and members of the Assassin Brotherhood. Written by Ian Edginton. Art by Caspar Wijngaard. Published by Titan Comics (October 2016).",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Last Descendants",
     "read": "08. AC - Locus/AC Locus 02 Last Descendants 2016",
@@ -3259,6 +3346,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 3 of 4. The streets of Victorian London grow darker as Tommy Greyling investigates a murder with implications far deeper than anyone anticipated, working alongside the Assassins to unravel the conspiracy. Written by Ian Edginton. Art by Caspar Wijngaard. Published by Titan Comics (November 2016).",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Last Descendants",
     "read": "08. AC - Locus/AC Locus 03 Last Descendants 2016",
@@ -3272,6 +3360,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 4 of 4. Final issue. Pinkerton agent Tommy Greyling's hunt across Victorian London reaches a heady climax as the true identity of his target is revealed and a climactic confrontation unfolds. Written by Ian Edginton. Art by Caspar Wijngaard. Published by Titan Comics (December 2016).",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Last Descendants",
     "read": "08. AC - Locus/AC Locus 04 Last Descendants 2016",
@@ -3285,6 +3374,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Collected edition of the 4-issue limited series. A return to the Victorian London of Assassin's Creed Syndicate and a tie-in to the Last Descendants young adult novel series by Matthew J. Kirby. Pinkerton agent Tommy Greyling teams up with Evie Frye and Henry Green to hunt a murderer — and a Piece of Eden that could change the world — while in the present day, teenager Sean relives Tommy's memories through the Animus. Written by Ian Edginton. Art by Caspar Wijngaard. Published by Titan Comics.",
     "contents": "Trade paperback collecting 4 issues",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Last Descendants",
     "collects": [278, 279, 280, 281],
@@ -3298,6 +3388,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 1 of 12. With the Phoenix Project nearing its completion, tensions are running high for both the Brotherhood and the Templar Order. A new world order is on the horizon and only Charlotte and her new allies have the knowledge and skill to save humanity from subjugation. Written by Dan Watters & Alex Paknadel. Art by Jose Holder. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Uprising",
     "read": "10. AC - Uprising/AC Uprising 2016 (1)",
@@ -3311,6 +3402,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 2 of 12. The infamous Black Cross shows up to investigate recent happenings at the Project Phoenix labs causing unease amongst the Templar Order. Meanwhile, Charlotte begins to question her allegiances. Written by Dan Watters & Alex Paknadel. Art by Jose Holder. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Uprising",
     "read": "10. AC - Uprising/AC Uprising 2016 (2)",
@@ -3324,6 +3416,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 3 of 12. While Charlotte encounters an unusual experience within the jury-rigged Animus, Arend and Kyoshi head to Abstergo HQ in search of answers... but find an ambush waiting for them! Written by Dan Watters & Alex Paknadel. Art by Jose Holder. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Uprising",
     "read": "10. AC - Uprising/AC Uprising 2016 (3)",
@@ -3337,6 +3430,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 4 of 12. End of Arc 1. Discovering a link dating back to the Spanish Civil War, Charlotte de la Cruz entered the Animus in the hopes of learning more about the mysterious enemies that have the Assassin Brotherhood on high alert, but now finds herself trapped in the limbo-like Memory Corridor. Worse of all, it seems an ally is not all they appear to be. Written by Dan Watters & Alex Paknadel. Art by Jose Holder. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Uprising",
     "read": "10. AC - Uprising/AC Uprising 2016 (4)",
@@ -3350,6 +3444,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 5 of 12. While Charlotte tries to get traitor Guernica to spill the beans, My'Shell comes back to the Assassin HQ with a badly beaten Berg. That's senior Templar Master Otso Berg. The Assassins, especially Galina, are shall we say less than keen to see him. A very wary temporary truce of sorts is called, and both sides discuss what they know of the new group. Essentially both groups are now compromised, with Juno followers in place within both Assassins and Templars, and only one or two of them known at this point. A reluctant alliance is formed to find and secure the Koh-i-Noor jewel, a Piece of Eden Juno is after. So, off to the Animus again for Charlotte. Written by Dan Watters & Alex Paknadel. Art by Jose Holder. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Uprising",
     "read": "10. AC - Uprising/AC Uprising 2016 (5)",
@@ -3363,6 +3458,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 6 of 12. Forced into an uneasy alliance with Master Templar Otso Berg, our Assassins now look to the past for answers. Hoping to discover the location of the Koh-I-Noor, a devastating Isu weapon that could turn the tide in the upcoming battle, Charlotte de la Cruz has entered the memories of her ancestor, the Spanish anarchist Assassin Ignacio Cardona. Written by Dan Watters & Alex Paknadel. Art by Jose Holder. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Uprising",
     "read": "10. AC - Uprising/AC Uprising 2016 (6)",
@@ -3376,6 +3472,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 7 of 12. Through the memories of her ancestor Ignacio Cardona, Charlotte discovered the true location of the Koh-I-Noor before quickly succumbing to its power. Now it's Otso Berg's turn to take his own Animus trip — into the memories of Albert Bolden, the enigmatic former Black Cross. Written by Dan Watters & Alex Paknadel. Art by Jose Holder. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Uprising",
     "read": "10. AC - Uprising/AC Uprising 2016 (7)",
@@ -3389,6 +3486,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 8 of 12. The final installment of the second story arc. The Phoenix Project saga continues as Charlotte's team, allied with Otso Berg, closes in on the Koh-i-Noor in Spain. Written by Dan Watters & Alex Paknadel. Art by Jose Holder. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Uprising",
     "read": "10. AC - Uprising/AC Uprising 2016 (8)",
@@ -3402,6 +3500,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 9 of 12. The race for the Koh-I-Noor continues as Charlotte and her Assassin cell head to Spain in order to thwart the Isu deity Juno's rise to power! The Phoenix Project saga reaches its heady climax in this final arc of Assassin's Creed Uprising! Written by Dan Watters & Alex Paknadel. Art by Jose Holder. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Uprising",
     "read": "10. AC - Uprising/AC Uprising 2016 (9)",
@@ -3415,6 +3514,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 10 of 12. With a powerful artifact in their possession, the Instruments of the First Will step up their game — taking the fight directly to the Assassins! The Phoenix Project saga reaches its heady climax in this final arc of Assassin's Creed Uprising! Written by Dan Watters & Alex Paknadel. Art by Jose Holder. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Uprising",
     "read": "10. AC - Uprising/AC Uprising 2016 (10)",
@@ -3428,6 +3528,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 11 of 12. With Juno's new form nearing completion, our Assassins make a final all-out assault on the Phoenix Project labs. But are they already too late? The Phoenix Project saga reaches its heady climax in this final arc of Assassin's Creed Uprising! Written by Dan Watters & Alex Paknadel. Art by Jose Holder. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Uprising",
     "read": "10. AC - Uprising/AC Uprising 2016 (11)",
@@ -3441,6 +3542,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 12 of 12. Time has run out for our modern-day Assassins! With a new world order on the horizon, Charlotte and her cell are faced with the biggest threat the Brotherhood has ever encountered as they race to halt the impending resurrection of the Isu deity Juno, her fanatical acolytes, and their plans for global domination! The final chapter of Assassin's Creed Uprising. Written by Dan Watters & Alex Paknadel. Art by Jose Holder. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Uprising",
     "read": "10. AC - Uprising/AC Uprising 2016 (12)",
@@ -3454,6 +3556,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "A game-changing new chapter in the ongoing Assassin's Creed saga! With the Phoenix Project nearing its completion, tensions are running high for both the Brotherhood and the Templar Order. A new world order is on the horizon and only Charlotte and her new allies have the knowledge and skill to save humanity from subjugation! A new world order is on the horizon and only Charlotte and her new allies have the knowledge and skill to save humanity from subjugation! Published by Titan Comics. Collects issues #1-4.",
     "contents": "Trade paperback collecting issues #1-4",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Uprising",
     "collects": [283, 284, 285, 286],
@@ -3467,6 +3570,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "The Phoenix project saga begins to unravel in this second thrilling chapter of Assassin's Creed Uprising! Our modern day Assassins take the fight to the heart of the Spanish Civil War in order to secure a valuable artifact that could change the course of history. But when a brand new enemy rears its ugly head, both the Brotherhood and Templar Order are forced to form a shaky alliance. Published by Titan Comics. Collects issues #5-8.",
     "contents": "Trade paperback collecting issues #5-8",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Uprising",
     "collects": [287, 288, 289, 290],
@@ -3480,6 +3584,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "The final chapter of Assassin's Creed: Uprising concludes the Phoenix Project Saga in epic fashion - the end of a ten-year storyline straight from the video games! Time has run out for our modern-day assassins! While fan-favorite characters Juno, Otso Berg and Black Cross face the advent of a new world order, Charlotte and her cell confront the biggest threat the brotherhood has ever encountered... and not all of them will survive!. Collects issues #9-12.",
     "contents": "Trade paperback collecting issues #9-12",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Uprising",
     "collects": [291, 292, 293, 294],
@@ -3493,6 +3598,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 1 of 4. Featuring Ezio Auditore. Templar agent Otso Berg's Animus research leads him to 15th Century Florence, and the memories of the legendary figure Ezio Auditore da Firenze. In a final meeting with his good friend Leonardo da Vinci, the Assassin shares a treasured moment from his past involving one of the Italian artist's most famous subjects. Written by Ian Edginton. Art by Valeria Favoccia. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Reflections",
     "read": "11/AC Reflections 2017 (1)",
@@ -3506,6 +3612,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 2 of 4. Featuring Altaïr Ibn-La'Ahad. Master Templar Juhani Otso Berg, now operating as the Black Cross to root out treachery from within the Order, uses Abstergo's Animus to search the past exploits of the Assassin Brotherhood. His search leads him to the Ibn-La'Ahad dynasty and the dusty plains of Western China during the rise of the Mongol Empire. Written by Ian Edginton. Art by Valeria Favoccia. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Reflections",
     "read": "11/AC Reflections 2017 (2)",
@@ -3519,6 +3626,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 3 of 4. Featuring Edward Kenway. Join everyone's favourite pirate Assassin Edward Kenway and his trusty quartermaster Adéwalé as the two come to blows with the notorious pirate captain Ned Low on their final swashbuckling skirmish together. Written by Ian Edginton. Art by Valeria Favoccia. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Reflections",
     "read": "11/AC Reflections 2017 (3)",
@@ -3532,6 +3640,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 4 of 4. Final issue. Featuring Ratonhnhaké:ton (Connor). Gaining new insight from the escapades of Ezio Auditore, Darim Ibn-La'Ahad, and Edward Kenway, Black Cross Otso Berg's search now leads him to colonial America and to the later life of Ratonhnhaké:ton, whose legendary skills and cunning helped shape the American Revolution. Written by Ian Edginton. Art by Valeria Favoccia. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Reflections",
     "read": "11/AC Reflections 2017 (4)",
@@ -3545,6 +3654,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Anthology series featuring short stories about fan-favourite protagonists: Ezio, Edward Kenway, Connor, and Altair. Each issue focuses on a different character. Published by Titan Comics.",
     "contents": "Trade paperback collecting 4 issues",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Reflections",
     "collects": [298, 299, 300, 301],
@@ -3558,6 +3668,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 1 of 4. Go back to where it all began, in this brand-new series spinning out of the smash-hit Assassin's Creed game. Witness the birth of the Creed, from the mother of all Assassins. Written by Anthony Del Col & Anne Toole. Art by PJ Kaiowa. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Origins (Comic)",
     "read": "12. AC - Origins/AC Origins 2018 (1)",
@@ -3571,6 +3682,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 2 of 4. Direct tie-in to the videogame Assassin's Creed Origins. Rome, 44 BC: hours after Caesar's death, Mark Antony turns the mob on the senators, and Aya, hunted through the city, is taken in by Brutus and Cassius. In Alexandria fourteen years later, Cleopatra watches Octavian's army close in. Written by Anthony Del Col & Anne Toole. Art by PJ Kaiowa. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Origins (Comic)",
     "read": "12. AC - Origins/AC Origins 2018 (2)",
@@ -3584,6 +3696,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 3 of 4. Direct tie-in to the videogame Assassin's Creed Origins. Witness the very beginning of the Assassin's Creed. Now a prisoner of Caesar's ally Mark Antony, Aya prepares for what may be her final judgment. Written by Anthony Del Col & Anne Toole. Art by PJ Kaiowa. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Origins (Comic)",
     "read": "12. AC - Origins/AC Origins 2018 (3)",
@@ -3597,6 +3710,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 4 of 4. Final issue. Direct tie-in to the smash-hit videogame Assassin's Creed: Origins. Witness the very beginning of the Assassin's Creed! The shocking climax to the birth of the Creed, as the first assassin faces her nemesis in a conflict that will have consequences for millennia to come. Written by Anthony Del Col & Anne Toole. Art by PJ Kaiowa. Published by Titan Comics.",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Origins (Comic)",
     "read": "12. AC - Origins/AC Origins 2018 (4)",
@@ -3610,6 +3724,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Bear witness to the inception of the Assassin Brotherhood in a brand new comic series spinning out of Ubisoft's Assassin's Creed Origins! Ancient Egypt, a land of majesty and intrigue, is disappearing in a ruthless fight for power. Unveil dark secrets and forgotten myths as we journey to the very beginnings of the Assassin Brotherhood and beyond. Written by Anthony Del Col & Anne Toole. Art by PJ Kaiowa. Published by Titan Comics (October 2018).",
     "contents": "112-page trade paperback collecting all 4 issues",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Origins (Comic)",
     "read": "12. AC - Origins/AC Origins - Special Edition 2021",
@@ -3624,6 +3739,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 1 of 2, \"Chapter 1: Die Glocke.\" Eddie Gorm is the boss of the docks, and his only obsession is running his small operation — diverting military rations, trafficking alcohol, and settling scores in London's East End. The war? The Nazis? That's someone else's problem. But when death knocks at his door, he has no choice: he becomes the only man who can save the world from atomic horror. Written by Guillaume Dorison. Art by Jean-Baptiste Hostache. English translation by Jessica Burton. Published by Titan Comics (August 2018); originally published in French by Les Deux Royaumes (October 2016).",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Conspiracies",
     "read": "13. AC - Conspiracies Cycle 2/AC Conspiracies 2018 (1)",
@@ -3637,6 +3753,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 2 of 2, \"Chapter 2: Project Rainbow.\" In April 1939, Nazi Germany launches a race against the Allies to build the first nuclear bomb. Colonel Boris Pash of the Assassin Brotherhood discovers the Nazi mission is merely a decoy — Hitler is seeking a far superior weapon: Die Glocke. Pash sends English Assassin Eddie Gorm to neutralize its advancement. From Templar plans to Tesla's quantum teleportation, Eddie uncovers a secret war far beyond his reality playing out in 1943. Written by Guillaume Dorison. Art by Patrick Pion. English translation by Jessica Burton. Published by Titan Comics (September 2018); originally published in French by Les Deux Royaumes (December 2017).",
     "contents": "Single issue comic book",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Conspiracies",
     "read": "13. AC - Conspiracies Cycle 2/AC Conspiracies 2018 (2)",
@@ -3650,6 +3767,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "A new era — a new adventure — a new Assassin! Europe, World War II. On the sidelines of the race for the atomic bomb, discover the story of Eddie Gorm and his integration into the Assassin Brotherhood while he infiltrates the Templars to foil their plan to create a devastating weapon. English collected edition combining both French volumes (Die Glocke and Le Projet Rainbow). Written by Guillaume Dorison. Art by Jean-Baptiste Hostache and Patrick Pion. Published by Titan Comics (December 2018).",
     "contents": "104-page paperback collecting issues #1-2",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Conspiracies",
     "collects": [308, 309],
@@ -3663,6 +3781,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Volume 1 of 2. The world of Assassin's Creed visits a new era in the Vietnam War! Tomo, one of the youngest members of the Japanese Assassin cell, has uncovered a conspiracy. More of a man of science than a man of action, Tomo investigates further, leading him to follow the footsteps of Assassins that operated during the Vietnam War. But what secrets will he uncover? Written by Guillaume Dorison. Art by Ennio Bufi. Originally published in French by Les Deux Royaumes (March 2019); English edition by Titan Comics (February 2020).",
     "contents": "48-page hardcover graphic novel",
+    "maker": "Titan Comics",
     "type": "Graphic Novel",
     "series": "Assassin's Creed: Bloodstone",
     "characters": [72, 236, 237]
@@ -3675,6 +3794,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Volume 2 of 2. The second volume of the epic Assassin's Creed adventure set in the Vietnam War. Tomo, one of the youngest members of the Japanese Assassin cell, has uncovered a conspiracy. In this thrilling sequel, what secrets will Tomo uncover in his ancestor's memories? What horrific experiments took place secretly during the Vietnam War? Written by Guillaume Dorison. Art by Ennio Bufi. Originally published in French by Les Deux Royaumes (October 2019); English edition by Titan Comics (January 2021).",
     "contents": "48-page hardcover graphic novel",
+    "maker": "Titan Comics",
     "type": "Graphic Novel",
     "series": "Assassin's Creed: Bloodstone",
     "characters": [72, 236, 237, 53]
@@ -3687,6 +3807,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "The secret struggle between Assassins and Templars hits the Vietnam War in a special, complete edition of this exciting graphic novel. Collects both volumes of the Bloodstone series in a single hardcover. Written by Guillaume Dorison. Art by Ennio Bufi. Published by Titan Comics (January 2022).",
     "contents": "96-page hardcover collecting both Bloodstone volumes",
+    "maker": "Titan Comics",
     "type": "Graphic Novel",
     "series": "Assassin's Creed: Bloodstone",
     "read": "17/AC - Bloodstone - Complete Collection 2022",
@@ -3701,6 +3822,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 1 of 3. Blades clash in this prequel to Ubisoft's Assassin's Creed Valhalla. Norway. Mid-9th century CE. Eivor, a Viking warrior, observes a village raided by a neighboring kingdom. Bloodshed and mayhem erupt as she seizes the attack in her own favor — but will her victory be a blessing to her clan or a terrible curse? Elsewhere, another Viking searches for a different kind of prize, one of crucible steel. Written by Cavan Scott. Art by Martín Túnica. Published by Dark Horse Comics (October 2020).",
     "contents": "Single issue comic book (32 pages)",
+    "maker": "Dark Horse",
     "type": "Comic Book",
     "series": "Assassin's Creed Valhalla: Song of Glory",
     "read": "14. AC Valhalla - Song of Glory/AC Valhalla Song of Glory 2020 (1)",
@@ -3714,6 +3836,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 2 of 3. Eivor's prisoner makes her an offer she can't refuse, leading her to the merciless mountains in search of a mysterious treasure. But she's not alone in this hunt — danger lurks at every turn. Meanwhile, her brother tests out his new sword in a surprise attack. Written by Cavan Scott. Art by Martín Túnica. Published by Dark Horse Comics (November 2020).",
     "contents": "Single issue comic book (32 pages)",
+    "maker": "Dark Horse",
     "type": "Comic Book",
     "series": "Assassin's Creed Valhalla: Song of Glory",
     "read": "14. AC Valhalla - Song of Glory/AC Valhalla Song of Glory 2020 (2)",
@@ -3727,6 +3850,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 3 of 3. Final issue. As the rival Vikings retaliate, the King of Stavanger and his people are vulnerable with both of their champions seeking glory elsewhere. Eivor's prize is within her reach, but will she choose the power it could bring or does her destiny lie with her kingdom? And back at the merchant's castle, Sigurd faces off with the Assassin for a more personal treasure. Written by Cavan Scott. Art by Martín Túnica. Published by Dark Horse Comics (December 2020).",
     "contents": "Single issue comic book (32 pages)",
+    "maker": "Dark Horse",
     "type": "Comic Book",
     "series": "Assassin's Creed Valhalla: Song of Glory",
     "read": "14. AC Valhalla - Song of Glory/AC Valhalla Song of Glory 2020 (3)",
@@ -3740,6 +3864,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Fearless Vikings confront their destiny in this glory-seeking prequel to Ubisoft's Assassin's Creed Valhalla. Norway. Mid-9th Century CE. Eivor, a Viking warrior, observes a village raided by a neighboring kingdom. Bloodshed and mayhem erupt as she seizes the attack in her own favor — but will her victory be a blessing or a curse? Elsewhere in the east, another Viking searches for a different kind of prize, one of crucible steel. Written by Cavan Scott. Art by Martín Túnica. Published by Dark Horse Comics (April 2021).",
     "contents": "72-page hardcover collecting all 3 issues",
+    "maker": "Dark Horse",
     "type": "Graphic Novel",
     "series": "Assassin's Creed Valhalla: Song of Glory",
     "collects": [314, 315, 316],
@@ -3753,6 +3878,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Not long before the exploits of Eivor Wolf-Kissed, Jarl Stensson and his [sons], Ulf and Björn, make their way to England at the behest of Halfdan Ragnarsson and Ivarr the Boneless. Filled with excitement, confidence and bloodlust, the [two] brothers are eager to go to war against Aelfred the Great and his Anglo Saxon army. But they would do well not to underestimate what awaits them on those green shores. Published by Tokyopop.",
     "contents": "Standalone graphic novel",
+    "maker": "Tokyopop",
     "type": "Graphic Novel",
     "read": "14. AC Valhalla/AC Valhalla_ Blood Brothers 2021",
     "characters": [217, 218, 184, 186, 187]
@@ -3765,6 +3891,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Ties into the mythological realm segments of Valhalla. Follows Baldr in Asgard as he confronts a threat to the Norse gods. Published by Dark Horse Comics. 3-issue limited series.",
     "contents": "Trade paperback collecting 3 issues",
+    "maker": "Dark Horse",
     "type": "Comic Book",
     "series": "Assassin's Creed Valhalla: Forgotten Myths",
     "read": "15/AC_Valhalla Forgotten Myths 3 chpt. edition 2022",
@@ -3779,6 +3906,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 1 of 3. A prequel tied to the Dawn of Ragnarök expansion. Thor, Baldr, and Heimdall discover a fire giant from Muspelheim threatening Asgard's borders. In the aftermath of the battle, Baldr learns that the Muspels are now massing at the gates of Svartalfheim and sets out on a journey to broker lasting peace among the realms. Written by Alexander M. Freed. Art by Martín Túnica, colors by Michael Atiyeh. Published by Dark Horse Comics.",
     "contents": "Single issue comic book",
+    "maker": "Dark Horse",
     "type": "Comic Book",
     "series": "Assassin's Creed Valhalla: Forgotten Myths",
     "read": "15/ACV Forgotten Myths 2022 (1)",
@@ -3792,6 +3920,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 2 of 3. Baldr and Loki brave immense peril to seek out rare items as gifts for the Muspel princess Eysa, hoping Baldr can win her heart and restore peace among the nine realms as the fire giants of Muspelheim continue to threaten war. Written by Alexander M. Freed. Art by Martín Túnica, colors by Michael Atiyeh. Published by Dark Horse Comics.",
     "contents": "Single issue comic book",
+    "maker": "Dark Horse",
     "type": "Comic Book",
     "series": "Assassin's Creed Valhalla: Forgotten Myths",
     "read": "15/ACV Forgotten Myths 2022 (2)",
@@ -3805,6 +3934,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 3 of 3. The explosive conclusion of the miniseries. Baldr commands the dwarves defending Svartalfheim against the fire giants massing at their gates, while a nighttime visit from a forbidden love complicates everything. Written by Alexander M. Freed. Art by Martín Túnica, colors by Michael Atiyeh. Published by Dark Horse Comics.",
     "contents": "Single issue comic book",
+    "maker": "Dark Horse",
     "type": "Comic Book",
     "series": "Assassin's Creed Valhalla: Forgotten Myths",
     "read": "15/ACV Forgotten Myths 2022 (3)",
@@ -3883,6 +4013,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Volume 6 of the Assassin's Creed: Dynasty series. In the 14th year of the Tianbao Era (CE 755) An Lushan, a military governor with ties to the Knights Templar, leads his elite corps to rebel against the Tang Dynasty, and the ill-prepared Tang empire falters under the threat. The two capitals Luoyang and Chang'an fall and China falls under the oppression of the cruel An Lushan. As the Tang dynasty starts to crumble, Li E, a shady Assassin trained by the Hidden Ones in the far West, teams up with Tang loyalists to turn the tide and save both the dynasty and the country from this crisis. This volume was published only in French, by Mana Books (April 2023); Tokyopop's English edition ended at Vol. 5.",
     "contents": "Paperback manhua (French language, Mana Books)",
+    "maker": "Mana Books",
     "type": "Manga",
     "series": "Assassin's Creed: Dynasty",
     "characters": [74, 227]
@@ -3908,6 +4039,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Volume 1 of 4. Set in 1526 AD during China's Ming Empire. Shao Jun, China's last Assassin, returns to her homeland after escaping to Europe. She seeks vengeance and to restore balance following the decimation of her fellow Assassins during the emperor's political purge. Story and art by Minoji Kurata. Published by VIZ Media.",
     "contents": "Paperback manga (160 pages)",
+    "maker": "VIZ Media",
     "type": "Manga",
     "series": "Assassin's Creed: Blade of Shao Jun",
     "read": "16/AC Blade of Shao Jun 01 2019",
@@ -3922,6 +4054,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Volume 2 of 4. Shao Jun, the last Assassin in China, continues her mission of vengeance. As she systematically eliminates her enemies, the full scope of the Templar Order's conspiracy for the Great Ming Empire gradually comes to light. Story and art by Minoji Kurata. Published by VIZ Media.",
     "contents": "Paperback manga (160 pages)",
+    "maker": "VIZ Media",
     "type": "Manga",
     "series": "Assassin's Creed: Blade of Shao Jun",
     "read": "16/AC Blade of Shao Jun 02 2020",
@@ -3936,6 +4069,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Volume 3 of 4. The tension escalates as enemies threaten the lives of Shao Jun's loved ones, forcing her to pursue and eliminate Lord Wei Bin — a confrontation that proves a true challenge for China's last Assassin. Story and art by Minoji Kurata. Published by VIZ Media.",
     "contents": "Paperback manga (160 pages)",
+    "maker": "VIZ Media",
     "type": "Manga",
     "series": "Assassin's Creed: Blade of Shao Jun",
     "read": "16/AC Blade of Shao Jun 03 2021",
@@ -3950,6 +4084,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Volume 4 of 4. The final volume. Shao Jun's enemies have been defeated, her primary target lies ahead, and her closest companion is within reach. Trained by the greatest of the Assassins, she must draw upon all her combat skills to complete this final mission. Story and art by Minoji Kurata. Published by VIZ Media.",
     "contents": "Paperback manga (160 pages)",
+    "maker": "VIZ Media",
     "type": "Manga",
     "series": "Assassin's Creed: Blade of Shao Jun",
     "read": "16/AC Blade of Shao Jun 04 2022",
@@ -3964,6 +4099,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Volume 1 of 2. Manga adaptation of Assassin's Creed IV: Black Flag. The title stars Edward Kenway in the 18th century and Masato Yagyu in the present as Masato relives Edward's memories under the eye of Abstergo Industries. In 1715, pirates established a lawless republic in the Caribbean and ruled the land and seas. These outlaws paralyzed navies, halted international trade, and plundered vast fortunes. Into this world sails a young, cocky, and fearsome captain named Edward Kenway. Written by Takashi Yano. Art by Kenji Oiwa. Originally serialized in Shueisha's Jump X in 2013; English edition published by Titan Comics (August 2017).",
     "contents": "Paperback manga (224 pages)",
+    "maker": "Titan Comics",
     "type": "Manga",
     "series": "Assassin's Creed: Awakening",
     "collects": [629, 630, 631, 632, 633, 634],
@@ -3977,6 +4113,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Volume 2 of 2. Final volume. The second half of the Assassin's Creed IV: Black Flag manga adaptation serialized in Shueisha's Jump X. Edward Kenway broke the law of the Assassins Brotherhood, but is offered a chance at redemption. Written by Takashi Yano. Art by Kenji Oiwa. English edition published by Titan Comics (October 2017).",
     "contents": "Paperback manga (192 pages)",
+    "maker": "Titan Comics",
     "type": "Manga",
     "series": "Assassin's Creed: Awakening",
     "characters": [14, 223, 21, 111, 106, 110]
@@ -3989,6 +4126,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 1 of 3. An anthology of two self-contained, non-canon stories. In the first tale, Rafael Albuquerque is joined by writer Ale Santos and colourist Marcelo Maiolo to tell a story set during the 1970s Brazilian Dictatorship, where a Revolutionary Fighter is captured and sent to a military basement, also known as Torture Rooms. In the second tale, European writer/artist Stéphane Louis and colourist Véra Daviet weave a tale set in a future where the Templars are on the verge, yet again, of eliminating the Assassin Brotherhood once and for all. Published by Massive Publishing (November 2023).",
     "contents": "Single issue comic book (32 pages, contains 2 short stories)",
+    "maker": "Massive Publishing",
     "type": "Comic Book",
     "series": "Assassin's Creed: Visionaries"
   },
@@ -4000,6 +4138,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 2 of 3. Cover-titled 'Visionaries Presents: Shinobi & Uncivil War.' In the first tale SHINOBI, writer Bray Dornback and artist Ryan Benjamin bring us to the Shogunate age of Feudal Japan — the target is a rival clan member and the kill has to be perfect; failure means certain death and instant dishonor. A true Shinobi must protect his clan, even at the cost of his own life, pride, and honor. Then in UNCIVIL WAR, writer Chuck Austen and artist Patrick Olliffe take us to the American Civil War, where a newly liberated slave, William Jones, uncovers a plot to assassinate leaders of the Union, including the President. Published by Massive Publishing (March 2024).",
     "contents": "Single issue comic book (32 pages, contains 2 short stories)",
+    "maker": "Massive Publishing",
     "type": "Comic Book",
     "series": "Assassin's Creed: Visionaries"
   },
@@ -4011,6 +4150,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 3 of 3. Cover-titled 'Visionaries: Powder Decima.' In the first tale DECIMA, one bloody night, before recorded time, a young warrior watches as her family and the rest of their village are brutally slaughtered. The only hope of saving her tribe is to pick up an axe, steel her nerves, and join the fray — a tale of loss, respect, and valour, stepping into the far reaches of human history, further than previously ventured in the Assassin's Creed universe. Written by Ed Brisson, art by Chris Johnson. Then in POWDER, the Templars expand their influence around the globe while flooding China with opium during the Opium Wars, and a pair of Assassins from separate guilds sow chaos amid the Templar fleet. Written by Fred Kennedy, art by Nick Marinkovich. Published by Massive Publishing (October 2024).",
     "contents": "Single issue comic book (32 pages, contains 2 short stories)",
+    "maker": "Massive Publishing",
     "type": "Comic Book",
     "series": "Assassin's Creed: Visionaries"
   },
@@ -4022,6 +4162,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Anthology trade paperback collecting all 3 issues of the Visionaries series — six self-contained, non-canon short stories spanning prehistory, Feudal Japan, the 1970s Brazilian Dictatorship, the American Civil War, the Opium Wars, and a Templar-dominated future. Each tale is told by a different creative team. Published by Massive Publishing in partnership with Studio Lounak, licensed from Ubisoft.",
     "contents": "Trade paperback collecting issues #1-3",
+    "maker": "Massive Publishing",
     "type": "Comic Book",
     "series": "Assassin's Creed: Visionaries",
     "collects": [336, 337, 338]
@@ -4034,6 +4175,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Graphic novel set in the world of AC Mirage. Years before the events of Assassin's Creed Mirage, a young Fuladh must return to his homeland to investigate political unrest that could point to a secret Order of the Ancients' stronghold. But in uncovering what's behind the chaos and violence in Adulis, Fuladh and Roshan discover a brutal cult oppressing the local peoples, and set out to defeat it.",
     "contents": "72-page hardcover collecting all 3 issues",
+    "maker": "Dark Horse",
     "type": "Graphic Novel",
     "series": "Assassin's Creed Mirage: A Soar of Eagles",
     "collects": [635, 636, 637],
@@ -4107,6 +4249,7 @@ const AC_DATABASE = [
     "category": "Figurine",
     "description": "Chibi-style collectible figure of Shao Jun, approximately 10cm tall. Part of the Ubisoft Heroes Collection by Ubicollectibles.",
     "contents": "Shao Jun chibi figure (10cm)",
+    "maker": "Ubicollectibles",
     "type": "Ubisoft Heroes",
     "characters": [42]
   },
@@ -4118,6 +4261,7 @@ const AC_DATABASE = [
     "category": "Figurine",
     "description": "Chibi-style collectible figure of Ezio Auditore, approximately 10cm tall. Part of the Ubisoft Heroes Collection by Ubicollectibles.",
     "contents": "Ezio chibi figure (10cm)",
+    "maker": "Ubicollectibles",
     "type": "Ubisoft Heroes",
     "characters": [1]
   },
@@ -4129,6 +4273,7 @@ const AC_DATABASE = [
     "category": "Figurine",
     "description": "Chibi-style collectible figure of male Eivor, approximately 10cm tall. Part of the Ubisoft Heroes Collection by Ubicollectibles.",
     "contents": "Eivor (male) chibi figure (10cm)",
+    "maker": "Ubicollectibles",
     "type": "Ubisoft Heroes",
     "characters": [32]
   },
@@ -4140,6 +4285,7 @@ const AC_DATABASE = [
     "category": "Figurine",
     "description": "Chibi-style collectible figure of female Eivor, approximately 10cm tall. Part of the Ubisoft Heroes Collection by Ubicollectibles.",
     "contents": "Eivor (female) chibi figure (10cm)",
+    "maker": "Ubicollectibles",
     "type": "Ubisoft Heroes",
     "characters": [32]
   },
@@ -4738,6 +4884,7 @@ const AC_DATABASE = [
     "category": "Music",
     "description": "Limited edition vinyl boxset featuring 70 tracks spanning 12 Assassin's Creed games across 5 LPs. A 15th anniversary celebration of the franchise's iconic music. Published by Laced Records.",
     "contents": "5xLP vinyl boxset with tracks from AC1 through AC Valhalla",
+    "maker": "Laced Records",
     "type": "Vinyl Soundtrack"
   },
   {
@@ -4748,6 +4895,7 @@ const AC_DATABASE = [
     "category": "Music",
     "description": "Limited Edition heavyweight translucent red and black splatter vinyl featuring 44 tracks from the 2025 open-world RPG action game\nIncludes three albums across 5 LPs. Published by Laced Records.",
     "contents": "4xLP vinyl boxset with tracks from AC Shadows",
+    "maker": "Laced Records",
     "type": "Vinyl Soundtrack"
   },
   {
@@ -4758,6 +4906,7 @@ const AC_DATABASE = [
     "category": "Music",
     "description": "Double vinyl featuring the original score by The Flight for AC Shadows. Published by Laced Records.",
     "contents": "2xLP vinyl with original score",
+    "maker": "Laced Records",
     "type": "Vinyl Soundtrack"
   },
   {
@@ -4768,6 +4917,7 @@ const AC_DATABASE = [
     "category": "Music",
     "description": "Single LP featuring music by TEKE::TEKE for AC Shadows. Published by Laced Records.",
     "contents": "1xLP vinyl",
+    "maker": "Laced Records",
     "type": "Vinyl Soundtrack"
   },
   {
@@ -4778,6 +4928,7 @@ const AC_DATABASE = [
     "category": "Music",
     "description": "Single LP featuring music by Thunderdrum ft. Tiggs Da Author for AC Shadows. Published by Laced Records.",
     "contents": "1xLP vinyl",
+    "maker": "Laced Records",
     "type": "Vinyl Soundtrack"
   },
   {
@@ -4798,6 +4949,7 @@ const AC_DATABASE = [
     "category": "Music",
     "description": "Vinyl release of the Assassin's Creed Mirage soundtrack by Brendan Angelides: 41 tracks on two LPs, ending with OneRepublic's \"Mirage\" featuring Mishaal Tamer. Gatefold sleeve with an obi strip and a 12-inch insert with the credits and a note from the composer. Pressed in two colours: translucent natural for North America (19 April 2024, UPC 196588652714) and translucent amber for the rest of the world (17 May 2024, UPC 196588937514). Released by Milan Records with Ubisoft Music.",
     "contents": "Two 140 g vinyl LPs (41 tracks) in a gatefold sleeve with obi strip and insert",
+    "maker": "Milan Records",
     "type": "Vinyl Soundtrack"
   },
   {
@@ -4808,6 +4960,7 @@ const AC_DATABASE = [
     "category": "Music",
     "description": "Vinyl release of the Dawn of Ragnarök expansion soundtrack: 28 tracks on two LPs. Side A is Einar Selvik's three-song EP Blood Fire Tears; sides B to D are Stephanie Economou's score, featuring Ari Mason and Wilderun, ending with the bonus track \"The Seeker (Extended)\". Gold vinyl with black smoke, in a gatefold sleeve with printed inner sleeves. Released by Lakeshore Records in partnership with Ubisoft in September 2022 (LKS36217, UPC 780163621723).",
     "contents": "Two gold and black smoke vinyl LPs (28 tracks) in a gatefold sleeve with printed inner sleeves",
+    "maker": "Lakeshore Records",
     "type": "Vinyl Soundtrack"
   },
   {
@@ -4818,6 +4971,7 @@ const AC_DATABASE = [
     "category": "Music",
     "description": "Vinyl release of Lofi Girl's collaboration with Assassin's Creed Shadows, issued digitally in March 2025 as \"Stealthy beats to relax to\": 20 lo-fi remixes of the game's themes by The Flight, and of Jesper Kyd's Ezio's Family, by 18 producers including Living Room, Ambulo, Nogymx, Loafy Building and Kainbeats. Limited edition on two red marbled LPs in a gatefold sleeve with printed inner sleeves and a sticker insert. Released by Lofi Records with Ubisoft on 4 July 2025 (LOFICOMP18LP, EAN 3760427310010).",
     "contents": "Two 180 g red marbled vinyl LPs (20 tracks) in a gatefold sleeve with printed inner sleeves and a sticker insert",
+    "maker": "Lofi Records",
     "type": "Vinyl Soundtrack"
   },
   {
@@ -4828,6 +4982,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "After securing his freedom from a Viking clan, Edward, a scribe and reluctant monk, returns to find his brother missing and strange documents in a language he innately understands. Written by Mathieu Gabella. Published by Dark Horse Comics. 88 pages.",
     "contents": "Hardcover graphic novel",
+    "maker": "Dark Horse",
     "type": "Graphic Novel",
     "read": "14. AC Valhalla/AC Valhalla - The Hidden Codex 2024",
     "characters": [215, 216, 56, 32, 187, 33]
@@ -4840,6 +4995,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "The ultimate guide to the millennia-long struggle between the Assassin Brotherhood and the Templar Order. Bursting with timelines, concept art, locations, history, character profiles, and technology. Published by Titan Books.",
     "contents": "Hardcover reference guide with timelines, concept art, character profiles, and history",
+    "maker": "Titan Books",
     "type": "Companion Book"
   },
   {
@@ -4850,6 +5006,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Special Initiate Edition of the official AC Unity guide, packaged in a decorative chalice. Includes the complete official guide with 32 pages of exclusive bonus content. Published by Prima Games.",
     "contents": "Official guide with 32 pages of extras, decorative chalice packaging",
+    "maker": "Prima Games",
     "type": "Official Guide"
   },
   {
@@ -5038,6 +5195,7 @@ const AC_DATABASE = [
     "category": "Drinkware",
     "description": "Set of two shot glasses featuring Assassin's Creed designs. Loot Crate exclusive.",
     "contents": "Shot glass set",
+    "maker": "Loot Crate",
     "type": "Drinkware"
   },
   {
@@ -5048,6 +5206,7 @@ const AC_DATABASE = [
     "category": "Drinkware",
     "description": "Black Flag themed hip flask. Loot Crate Gaming July 2016 exclusive.",
     "contents": "Hip flask",
+    "maker": "Loot Crate",
     "type": "Drinkware"
   },
   {
@@ -5148,6 +5307,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "A visually stunning exploration of the Assassin's Creed universe through detailed infographics, covering characters, weapons, locations, and key events across the franchise. By Guillaume Delalande. Assassin's Creed Infographics gives you the keys to understanding the many features of this vast universe. Each page contains unique infographics and illustrations to take you on a visual journey. Published by Titan Books.",
     "contents": "Hardcover book with infographics, data visualizations, and illustrated statistics",
+    "maker": "Titan Books",
     "type": "Companion Book"
   },
   {
@@ -5324,6 +5484,7 @@ const AC_DATABASE = [
     "category": "Board & Card Games",
     "description": "Officially licensed social deduction card game for 2-8 players. Players take on roles as Assassins or Templars in a game of bluffing and strategy. French language only. Designed by Sébastien Moricard. Published by Bra*Jeux.",
     "contents": "Card game with role cards, action cards, and rulebook (French language)",
+    "maker": "Bra*Jeux",
     "type": "Card Game"
   },
   {
@@ -5344,6 +5505,7 @@ const AC_DATABASE = [
     "category": "Jewelry & Accessories",
     "description": "Metal collectible coin/medallion featuring 'LIBERTE EGALITE UNITY' from AC Unity, packaged in a red velvet drawstring pouch. Loot Crate November 2014 exclusive.",
     "contents": "Metal coin/medallion, red velvet pouch",
+    "maker": "Loot Crate",
     "type": "Coin"
   },
   {
@@ -5388,6 +5550,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "The Assassin's Creed FCBD 2016 Edition is an exclusive two-issue one-shot from Titan Comics that ties into both their Assassins and Templars ongoing series and was given away as part of the 2016 Free Comic Book Day on 7 May.\n\nThe book showcases two new stories from the series' protagonists: 21st century Assassin Charlotte de la Cruz and the early 20th century Templar Albert Bolden.\n\nIn \"The Chair\", set in 2016 around issues seven and eight of the Assassins storyline, Charlotte relives the memories of the Assassin Elsie in Saint-Domingue in 1791. \"Great Wall\" takes place in March 1927 during the first issue of Templars.",
     "contents": "26 pages comic",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "read": "06/AC Free Comic Book Day 2016",
     "characters": [60, 65, 206, 230]
@@ -5400,6 +5563,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "The Assassin's Creed FCBD 2021 Edition is an exclusive two-issue one-shot from Tokyopop that ties into both their English publications of Valhalla: Blood Brothers and Dynasty series written by Feng Zisu and Xu Xianzhe, respectively. The book features sneak peeks from the comics, depicting each series' respective first chapters, \"An Invitation from England\" and \"The Flower Banquet (Part 1)\".",
     "contents": "38 pages comic",
+    "maker": "Tokyopop",
     "type": "Comic Book",
     "characters": [74, 217, 218]
   },
@@ -5423,6 +5587,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Assassin's Creed: Valhalla is a short French webcomic created by Glénat Editions. The comic, written by Mathieu Gabella with art by Paolo Traisci and colors by Fabien Alquier, was released on 26 November 2020. It served as a tie-in to the video game of the same name, and followed the Viking shieldmaiden Eivor Varinsdottir of the Raven Clan as she raided a monastery.",
     "contents": "Eight pages comic",
+    "maker": "Glénat",
     "type": "Comic Book",
     "characters": [32, 215]
   },
@@ -5481,6 +5646,7 @@ const AC_DATABASE = [
     "category": "Statue",
     "description": "Crouched Altair figure from the Assassin's Creed. Produced in 2007 by First 4 Figures, limited to 1,000 units worldwide and used as a gift for some Ubisoft employees.",
     "contents": "Crouched Altair figure with display base",
+    "maker": "First 4 Figures",
     "type": "Statue",
     "characters": [2]
   },
@@ -5525,6 +5691,7 @@ const AC_DATABASE = [
     "category": "Jewelry & Accessories",
     "description": "Rare collectible medal distributed to members of Ubisoft's Assassin's Creed Mentors Guild — an invite-only community ambassador program founded in 2017 and folded into the wider Ubisoft Star Player Program on 13 July 2022. Limited to 130 pieces, never sold at retail. Ships in a black presentation box labelled 'Ubisoft Star Player'. The medal's obverse bears the Assassin's Creed logo with an x/130 serial beneath it; the reverse is engraved 'MENTORS GUILD'.",
     "contents": "Medal, black 'Ubisoft Star Player' presentation box",
+    "maker": "Ubisoft",
     "type": "Medal"
   },
   {
@@ -6584,6 +6751,7 @@ const AC_DATABASE = [
     "category": "Board & Card Games",
     "description": "Officially licensed board game set in Constantinople during the events of Assassin's Creed Revelations. Players take on the role of Master Assassins competing in Templar-sponsored arena contests. Published by Cryptozoic Entertainment.",
     "contents": "Game board, character cards, weapon cards, contract cards, guard tokens, one six-sided die, rulebook",
+    "maker": "Cryptozoic Entertainment",
     "type": "Board Game"
   },
   {
@@ -6594,6 +6762,7 @@ const AC_DATABASE = [
     "category": "Board & Card Games",
     "description": "Officially licensed Monopoly edition spanning the Assassin's Creed franchise. Abstergo Credits replace cash and historical AC locations replace properties. Tokens include Altair, Ezio, Connor, Edward, Aveline and Arno. Published by Winning Moves under Hasbro license.",
     "contents": "Game board, 6 collectible tokens, property cards, Leap of Faith and Treasure Chest cards, Abstergo Credits money, houses, hotels, 2 dice, rulebook",
+    "maker": "Winning Moves",
     "type": "Board Game"
   },
   {
@@ -6604,6 +6773,7 @@ const AC_DATABASE = [
     "category": "Board & Card Games",
     "description": "Officially licensed Monopoly edition themed on Assassin's Creed Syndicate's Victorian London. Properties are replaced with iconic London landmarks from the game. Published by Winning Moves under Hasbro license.",
     "contents": "Game board, 6 Syndicate-themed tokens (Big Ben, Steam Ship, Bowler Hat, Crown, Gun, Knuckle Duster), property cards, Chance and Community Chest cards, money, houses, hotels, 2 dice, rulebook",
+    "maker": "Winning Moves",
     "type": "Board Game"
   },
   {
@@ -6614,6 +6784,7 @@ const AC_DATABASE = [
     "category": "Board & Card Games",
     "description": "Officially licensed Risk edition themed around the centuries-long conflict between Assassins and Templars. Five Assassin factions battle for territorial control using custom Assassin and Templar Insignia pieces, Piece of Eden ability cards, and Memory Fragment cards. Published by Winning Moves under Hasbro license.",
     "contents": "Game board, 5 sets of custom faction pieces (Assassin and Templar Insignias), Piece of Eden ability cards, Memory Fragment cards, dice, rulebook",
+    "maker": "Winning Moves",
     "type": "Board Game"
   },
   {
@@ -6624,6 +6795,7 @@ const AC_DATABASE = [
     "category": "Board & Card Games",
     "description": "Officially licensed Stratego edition pitting Assassins against Templars. Includes three game variants: Classic, Duel, and a Special mode that introduces Pieces of Eden with unique powers. Published by Jumbo International (SKU 19815).",
     "contents": "Game board, 30 red pieces, 30 blue pieces, 2 player screens, Piece of Eden sticker sheet, rulebook",
+    "maker": "Jumbo",
     "type": "Board Game"
   },
   {
@@ -6634,6 +6806,7 @@ const AC_DATABASE = [
     "category": "Board & Card Games",
     "description": "Officially licensed cooperative miniatures board game bridging the events of Assassin's Creed Brotherhood and Revelations. Players control Italian Assassins on stealth, parkour and combat missions across a branching campaign of Memories. Kickstarter funded in 2018; retail released June 2021. Published by Triton Noir.",
     "contents": "Game board, Assassin and enemy miniatures, Memory campaign cards, skill cards, dice, tokens, campaign book, rulebook",
+    "maker": "Triton Noir",
     "type": "Board Game"
   },
   {
@@ -6644,6 +6817,7 @@ const AC_DATABASE = [
     "category": "Board & Card Games",
     "description": "Expansion for Assassin's Creed: Brotherhood of Venice that takes the Assassins to Rome against the Papal Guards and the Followers of Romulus. Adds new Assassins, enemies and Memories. Published by Triton Noir.",
     "contents": "New miniatures (Assassins, Papal Guards, Followers of Romulus), new Memory cards, new scenarios, rules supplement",
+    "maker": "Triton Noir",
     "type": "Board Game"
   },
   {
@@ -6654,6 +6828,7 @@ const AC_DATABASE = [
     "category": "Board & Card Games",
     "description": "Modern-day expansion for Assassin's Creed: Brotherhood of Venice set in 21st-century Tokyo. Adds playable characters Layla Hassan, Rebecca Crane, Shaun Hastings and Kiyoshi Takakura, along with modern enemies and equipment. Published by Triton Noir.",
     "contents": "Modern-day Assassin miniatures (Layla, Rebecca, Shaun, Kiyoshi), modern enemy miniatures, new equipment cards, new Memory cards, rules supplement",
+    "maker": "Triton Noir",
     "type": "Board Game"
   },
   {
@@ -6664,6 +6839,7 @@ const AC_DATABASE = [
     "category": "Board & Card Games",
     "description": "Competitive versus-mode expansion for Assassin's Creed: Brotherhood of Venice. 2-4 players face off inside a Borgia fortress, splitting into Assassin and Crow teams for asymmetric confrontations. Published by Triton Noir.",
     "contents": "Borgia fortress board tiles, Crow miniatures, versus-mode cards, tokens, rules supplement",
+    "maker": "Triton Noir",
     "type": "Board Game"
   },
   {
@@ -6674,6 +6850,7 @@ const AC_DATABASE = [
     "category": "Board & Card Games",
     "description": "Fourth expansion for Assassin's Creed: Brotherhood of Venice, set in the post-Angkor Khmer Empire of Cambodia. Renaissance Assassins hunt a rogue Brotherhood member with the aid of Shao Jun through a dozen Memories in the jungle. Kickstarter funded 2023; retail released October 2024. Published by Triton Noir.",
     "contents": "Shao Jun miniature, rogue Assassin miniature, Khmer Empire enemies, jungle environment tiles, new Memory cards, rules supplement",
+    "maker": "Triton Noir",
     "type": "Board Game"
   },
   {
@@ -6684,6 +6861,7 @@ const AC_DATABASE = [
     "category": "Board & Card Games",
     "description": "Officially licensed Assassin's Creed trivia and party game. Players pick the Assassin or Templar path and race to become Master Assassin or Master Templar by answering questions spanning the AC universe, using skill and bonus cards along the way. Originally released in French as 'Boîte Assassin ou Templier'. Designed by Alain T. Puysségur. 2-4 players, ages 14+. Published by Hachette Heroes (ISBN 9782017134541).",
     "contents": "Game board, 300 question cards, 14 special/bonus/skill cards, rulebook",
+    "maker": "Hachette",
     "type": "Board Game"
   },
   {
@@ -6694,6 +6872,7 @@ const AC_DATABASE = [
     "category": "Board & Card Games",
     "description": "Officially licensed cooperative escape-room board game featuring Ezio Auditore and Leonardo da Vinci. Set in Amboise in 1519 and across nine Renaissance European cities, the game offers three replayable scenarios with nine possible endings. Originally released in French as 'Escape Game Assassin's Creed'. Designed by Nicolas Lozzi. 2+ players, ages 12+. Published by Hachette Heroes (ISBN 9782017094364).",
     "contents": "3 scenarios (9 possible endings), 9 European city cards, 200 gameplay cards, 2 booklets/guides",
+    "maker": "Hachette",
     "type": "Board Game",
     "characters": [1, 4]
   },
@@ -6705,6 +6884,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Illustrated in-universe hardcover companion book presented as the journal of the Hidden One Hytham. Chronicles Viking culture, history, lore, and mythology from the world of Assassin's Creed Valhalla. Written by Rick Barba. Published by Dark Horse Books, July 11, 2023 (ISBN 9781506735214).",
     "contents": "Hardcover in-universe journal with illustrations, maps, and lore entries",
+    "maker": "Dark Horse",
     "type": "Companion Book",
     "characters": [56]
   },
@@ -6716,6 +6896,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Deluxe edition of the in-universe Hidden One journal companion book. Adds a protective slipcase, an exclusive cover, and a folio containing two gallery-quality prints. Written by Rick Barba. Published by Dark Horse Books, July 11, 2023 (ISBN 9781506735221).",
     "contents": "Hardcover in-universe journal, protective slipcase, exclusive cover, folio with 2 gallery-quality prints",
+    "maker": "Dark Horse",
     "type": "Companion Book",
     "characters": [56]
   },
@@ -6944,6 +7125,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Officially licensed poster collection from Insight Editions featuring forty full-color, removable posters of iconic imagery and concept art from across the franchise, with significant focus on Assassin's Creed IV: Black Flag (Edward Kenway, Blackbeard, ships, environments). Released 22 October 2013. ISBN 9781608873005.",
     "contents": "40 full-color removable posters in a softcover binder",
+    "maker": "Insight Editions",
     "type": "Art Book"
   },
   {
@@ -6954,6 +7136,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Hardcover history book pairing Assassin's Creed artwork with essays by around fifty historians from Historia magazine. Covers six historical periods featured in the games: the Peloponnesian Wars, Ptolemaic Egypt, Renaissance Italy, the Golden Age of Piracy, the French Revolution, and Victorian England. Edited by Victor Battaggion (Historia) and Aymar Azaïzia (Ubisoft Brand Director). Released 9 October 2019. French language only. Published by Les Arènes / Historia (ISBN 9782711201822).",
     "contents": "Hardcover history book (French language only)",
+    "maker": "Les Arènes",
     "type": "Art Book"
   },
   {
@@ -6964,6 +7147,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Hardcover atlas of the Assassin's Creed universe by French gaming journalist Guillaume Delalande. Combines previously unpublished maps, diagrams, and drawings to chart every era featured in the series — from Crusade-era Jerusalem to Renaissance Italy, colonial America, Revolutionary Paris, Victorian London, and ancient Greece and Egypt. 192 pages. Published by Abrams Books (ISBN 9781419752759).",
     "contents": "Hardcover atlas (192 pages)",
+    "maker": "Abrams Books",
     "type": "Art Book"
   },
   {
@@ -6974,6 +7158,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Hardcover search-and-find book with original illustrations by Florent Llamas spanning over 2000 years of Assassin's Creed history. Readers must locate 13 iconic Assassins hidden across detailed period scenes from across the franchise. Released 7 September 2021. Published by Titan Books (ISBN 9781789096705).",
     "contents": "Hardcover search-and-find book (40 pages)",
+    "maker": "Titan Books",
     "type": "Gamebook"
   },
   {
@@ -7030,6 +7215,7 @@ const AC_DATABASE = [
     "category": "Home Decor",
     "description": "Officially licensed LED logo lamp by Neamedia Icons. Features the 3D Assassin's Creed logo on a dark base, with DNA helix engravings on the underside referencing the Animus and the genetic-memory premise. Rechargeable battery providing up to 12 hours of autonomy. Dimensions: 22cm × 5cm × 8cm, 0.4kg. First available October 2023.",
     "contents": "LED logo lamp (22cm × 5cm × 8cm), USB charging cable",
+    "maker": "Neamedia Icons",
     "type": "Lamp"
   },
   {
@@ -7040,6 +7226,7 @@ const AC_DATABASE = [
     "category": "Home Decor",
     "description": "Officially licensed LED logo lamp by Neamedia Icons designed for Assassin's Creed Mirage. Features the 3D Mirage logo on a Baghdad-inspired base with mosaic-textured backdrop and a sandy-orange glow that evokes the game's setting. Rechargeable battery providing approximately 12 hours of autonomy. Dimensions: 20cm × 8cm. Released alongside the launch of AC Mirage.",
     "contents": "LED logo lamp (20cm × 8cm), USB charging cable",
+    "maker": "Neamedia Icons",
     "type": "Lamp"
   },
   {
@@ -7115,6 +7302,7 @@ const AC_DATABASE = [
     "category": "Board & Card Games",
     "description": "Display box of 24 Beyond Boosters from the Wizards of the Coast Universes Beyond crossover set. The set introduces the new 'Beyond Booster' product type — a mid-size 7-card pack with 1–4 rares or higher per pack. Released 5 July 2024.",
     "contents": "24 Beyond Boosters (7 cards per pack)",
+    "maker": "Wizards of the Coast",
     "type": "Card Game"
   },
   {
@@ -7125,6 +7313,7 @@ const AC_DATABASE = [
     "category": "Board & Card Games",
     "description": "Single Beyond Booster from the Wizards of the Coast Universes Beyond crossover set. The Beyond Booster is a new mid-size pack type debuted with this set. Released 5 July 2024.",
     "contents": "1 Beyond Booster pack (7 cards, 1-4 rares or higher)",
+    "maker": "Wizards of the Coast",
     "type": "Card Game"
   },
   {
@@ -7135,6 +7324,7 @@ const AC_DATABASE = [
     "category": "Board & Card Games",
     "description": "Display box of premium Collector Boosters from the Wizards of the Coast Universes Beyond crossover set. Collector Boosters carry the extended-art and foiled treatments — 1 mythic rare and 16 rares are exclusive to this product line — and are the only place to find the ultra-rare serialized double-rainbow foil cards printed in the historical figure's spoken language. Released 5 July 2024.",
     "contents": "12 Collector Boosters (premium foil and extended-art cards)",
+    "maker": "Wizards of the Coast",
     "type": "Card Game"
   },
   {
@@ -7145,6 +7335,7 @@ const AC_DATABASE = [
     "category": "Board & Card Games",
     "description": "Single Collector Booster from the Wizards of the Coast Universes Beyond crossover set, containing the premium foiled and extended-art treatments — including the chance at one of the ultra-rare serialized double-rainbow foil cards printed in the historical figure's spoken language. Released 5 July 2024.",
     "contents": "1 Collector Booster pack (premium foil and extended-art cards)",
+    "maker": "Wizards of the Coast",
     "type": "Card Game"
   },
   {
@@ -7155,6 +7346,7 @@ const AC_DATABASE = [
     "category": "Board & Card Games",
     "description": "All-in-one product from the Wizards of the Coast Universes Beyond crossover set, packing 9 Beyond Boosters with the accessories typical of the MTG Bundle line: basic lands, a foil alt-art promo, a Spindown life counter, and a card storage box. Released 5 July 2024.",
     "contents": "9 Beyond Boosters, 40 basic lands (20 foil + 20 non-foil), 1 alt-art foil promo card, 1 Spindown life counter, card storage box",
+    "maker": "Wizards of the Coast",
     "type": "Card Game"
   },
   {
@@ -7165,6 +7357,7 @@ const AC_DATABASE = [
     "category": "Board & Card Games",
     "description": "Two-player learn-to-play product from the Wizards of the Coast Universes Beyond crossover set. The Blue-Black deck features Ezio as a master assassin; the White-Red deck features the Viking shieldmaiden Eivor. Each deck contains exclusive cards (a foil mythic rare, plus rares and uncommons with unique artwork) not found in boosters. Released 5 July 2024.",
     "contents": "2 ready-to-play 60-card decks (Ezio Blue/Black, Eivor White/Red), 2 deck boxes, how-to-play guide, 2 double-sided reference cards",
+    "maker": "Wizards of the Coast",
     "type": "Card Game"
   },
   {
@@ -7380,6 +7573,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Volume 1. English print collection of the Webtoon series that continues Edward Kenway's story after Assassin's Creed IV: Black Flag, following the pirate Assassin into 18th-century Southeast Asia while his descendant Noa Kim relives his memories in the present day. Noa Kim is kidnapped by Abstergo in Macau and forced to explore the memories of one of his ancestors through their Animus program. That ancestor turns out to be Edward Kenway, the legendary pirate and Assassin! Held under Abstergo's thumb, Kim finds himself thrust into an adventure that spans Southeast Asia as Kenway searches for vaults from the First Civilization. Collects episodes 1-7 of the webtoon. Story by ARC. Art by Tabii. Published by VIZ Media under the VIZ Signature imprint (November 2025).",
     "contents": "Paperback graphic novel (224 pages)",
+    "maker": "VIZ Media",
     "type": "Graphic Novel",
     "series": "Assassin's Creed: Forgotten Temple",
     "characters": [14, 224]
@@ -7392,6 +7586,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Volume 2. English print collection of the Webtoon series that continues Edward Kenway's story after Assassin's Creed IV: Black Flag, following the pirate Assassin into 18th-century Southeast Asia while his descendant Noa Kim relives his memories in the present day. Abstergo Industries' plans to scavenge Edward Kenway's memories for details of the Lost City are in full swing, and kidnapped college student Noa Kim is... cooperating with their scheme? As Noa relives Kenway's memories, he follows the Assassin through an adventure across Southeast Asia, battling ninjas, warriors, and the Templar Order at every turn. Newly allied with the self-interested Madam Lee, Noa will soon discover that Kenway is in for the fight of his life! Collects episodes 8-14 of the webtoon. Story by ARC. Art by Tabii. Published by VIZ Media under the VIZ Signature imprint (February 2026).",
     "contents": "Paperback graphic novel (224 pages)",
+    "maker": "VIZ Media",
     "type": "Graphic Novel",
     "series": "Assassin's Creed: Forgotten Temple",
     "characters": [14, 224]
@@ -7404,6 +7599,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Volume 3. English print collection of the Webtoon series that continues Edward Kenway's story after Assassin's Creed IV: Black Flag, following the pirate Assassin into 18th-century Southeast Asia while his descendant Noa Kim relives his memories in the present day. Conflict is a constant in Kenway's life, but he's never navigated one like this before! Madam Lee has proved a formidable ally, but nothing can last forever in a world as fraught with deception and violence as this one. Plus, Noa Kim's search bleeds into his real life, and he discovers some interesting changes in himself! Collects episodes 15-21 of the webtoon. Story by ARC. Art by Tabii. Published by VIZ Media under the VIZ Signature imprint (May 2026).",
     "contents": "Paperback graphic novel (200 pages)",
+    "maker": "VIZ Media",
     "type": "Graphic Novel",
     "series": "Assassin's Creed: Forgotten Temple",
     "characters": [14, 224]
@@ -7416,6 +7612,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Volume 4. English print collection of the Webtoon series that continues Edward Kenway's story after Assassin's Creed IV: Black Flag, following the pirate Assassin into 18th-century Southeast Asia while his descendant Noa Kim relives his memories in the present day. Exploring Kenway's memories is having a strange effect on Kim. He's suddenly capable of things he could never do before, like fearlessly leaping off a roof and landing on both feet, or fighting three men all alone and coming out unscathed. Could his ancestor's memories be changing Kim for the worse? Collects episodes 22-28 of the webtoon. Story by ARC. Art by Tabii. Published by VIZ Media under the VIZ Signature imprint (August 2026).",
     "contents": "Paperback graphic novel (184 pages)",
+    "maker": "VIZ Media",
     "type": "Graphic Novel",
     "series": "Assassin's Creed: Forgotten Temple",
     "characters": [14, 224]
@@ -7428,6 +7625,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 1 of 6. English single-issue release of the Assassin's Creed IV: Black Flag manga. Jump back into the world of Edward Kenway in this manga adaptation: return to the Golden Age of Pirates once more and relive the adventures of the brilliant young captain, while in the present day a young man named Masato experiences Edward's memories through Abstergo's Animus. Original story by Ubisoft, script by Takashi Yano, art by Kenji Oiwa, lettering by Amoona Saohin. Originally serialized in Japanese by Shueisha; black-and-white interior presented in its original right-to-left reading format. Cover A by Kenji Oiwa, with variant covers by Kenji Oiwa (B), Sonia Leong (C), Kate Brown (D), and Nana Lee & John Aggs (E), plus a blank sketch cover (F). Published by Titan Comics (November 2016).",
     "contents": "Single issue manga (48 pages)",
+    "maker": "Titan Comics",
     "type": "Manga",
     "series": "Assassin's Creed: Awakening",
     "read": "09. AC - Awakening/AC Awakening 2016 (1)",
@@ -7441,6 +7639,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 2 of 6. With his mother in a coma and her life in the Templars' hands, Masato keeps reliving Edward Kenway's life as an 18th-century pirate turned unwilling Assassin, hoping to find the answers he seeks. But this next voyage could kill them both. Original story by Ubisoft, script by Takashi Yano, art by Kenji Oiwa, lettering by Amoona Saohin. Originally serialized in Japanese by Shueisha; black-and-white interior presented in its original right-to-left reading format. Cover A by Kenji Oiwa, with variant covers by Kate Brown (B) and John Aggs (C). Published by Titan Comics (December 2016).",
     "contents": "Single issue manga (32 pages)",
+    "maker": "Titan Comics",
     "type": "Manga",
     "series": "Assassin's Creed: Awakening",
     "read": "09. AC - Awakening/AC Awakening 2016 (2)",
@@ -7454,6 +7653,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 3 of 6. The third chapter of the Assassin's Creed IV: Black Flag manga, published in English for the first time. Edward Kenway meets a new enemy. Original story by Ubisoft, script by Takashi Yano, art by Kenji Oiwa, lettering by Amoona Saohin. Originally serialized in Japanese by Shueisha; black-and-white interior presented in its original right-to-left reading format. Cover A by Kenji Oiwa, with variant covers by Andie Tong (B) and Yifeng Jiang (C). Published by Titan Comics (January 2017).",
     "contents": "Single issue manga (36 pages)",
+    "maker": "Titan Comics",
     "type": "Manga",
     "series": "Assassin's Creed: Awakening",
     "read": "09. AC - Awakening/AC Awakening 2016 (3)",
@@ -7467,6 +7667,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 4 of 6. Edward Kenway starts a new mission but faces trouble immediately, as a mysterious group of Assassins attacks! Plus, some old faces return, and the Animus suffers a glitch in the present day. Original story by Ubisoft, script by Takashi Yano, art by Kenji Oiwa, lettering by Amoona Saohin. Originally serialized in Japanese by Shueisha; black-and-white interior presented in its original right-to-left reading format. Cover A by Kenji Oiwa, with variant covers by Andie Tong (B) and Amrit Birdi (C). Published by Titan Comics (February 2017).",
     "contents": "Single issue manga (40 pages)",
+    "maker": "Titan Comics",
     "type": "Manga",
     "series": "Assassin's Creed: Awakening",
     "read": "09. AC - Awakening/AC Awakening 2016 (4)",
@@ -7480,6 +7681,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 5 of 6. After a vicious battle with a group of Assassins, Edward Kenway tries to get some downtime and bumps into some old sparring buddies. One of them takes Edward on a dangerous mission into the jungle, where he meets a deadly new foe. Meanwhile, the present day brings dangers of its own. Original story by Ubisoft, script by Takashi Yano, art by Kenji Oiwa, lettering by Amoona Saohin. Originally serialized in Japanese by Shueisha; black-and-white interior presented in its original right-to-left reading format. Cover A by Kenji Oiwa, with variant covers by Roy Allan Martinez (B) and Amrit Birdi (C). Published by Titan Comics (March 2017).",
     "contents": "Single issue manga (40 pages)",
+    "maker": "Titan Comics",
     "type": "Manga",
     "series": "Assassin's Creed: Awakening",
     "read": "09. AC - Awakening/AC Awakening 2016 (5)",
@@ -7493,6 +7695,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 6 of 6. Final issue. Edward must survive the attack of Ah Tabai, who claims to be the Mentor of the Assassin Brotherhood, while Masato, who suffered the same wound in the present day, learns Abstergo's secrets: the video game test was an act, he is a long-lost descendant of Edward Kenway, and he must return to his ancestor's memories to save his mother. Original story by Ubisoft, script by Takashi Yano, art by Kenji Oiwa, lettering by Amoona Saohin. Originally serialized in Japanese by Shueisha; black-and-white interior presented in its original right-to-left reading format. Cover A by Doubleleaf, with variant covers by Sonia Leong (B) and Mauro Mandalari (C). Published by Titan Comics (April 2017).",
     "contents": "Single issue manga (40 pages)",
+    "maker": "Titan Comics",
     "type": "Manga",
     "series": "Assassin's Creed: Awakening",
     "read": "09. AC - Awakening/AC Awakening 2016 (6)",
@@ -7506,6 +7709,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 1 of 3. Years before the events of Assassin's Creed Mirage, a young Fuladh must return to his homeland to investigate political unrest that could point to a secret Order of the Ancients' stronghold. But in order to discover what's behind the chaos and violence in Adulis, Fuladh and Roshan will have to confront a more immediate danger. Script by Michael Avon Oeming, art by Mirko Colak, colors by Lauren Affe, letters by Mirko Colak, cover by Julie Dillon. Published by Dark Horse Comics (March 2025).",
     "contents": "Single issue comic book (32 pages)",
+    "maker": "Dark Horse",
     "type": "Comic Book",
     "series": "Assassin's Creed Mirage: A Soar of Eagles",
     "read": "19/AC Mirage - A Soar of Eagles 001 2025",
@@ -7519,6 +7723,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 2 of 3. Fuladh and Roshan have returned to Fuladh's homeland to find it under the thumb of a cruel warlord. To save his community and escape with their lives, Fuladh and his allies will confront an enemy who will put their strength and skill to the ultimate test. Script by Michael Avon Oeming, art by Mirko Colak, colors by Lauren Affe, letters by Comicraft's Jimmy Betancourt, cover by Julie Dillon. Published by Dark Horse Comics (May 2025).",
     "contents": "Single issue comic book (32 pages)",
+    "maker": "Dark Horse",
     "type": "Comic Book",
     "series": "Assassin's Creed Mirage: A Soar of Eagles",
     "read": "19/AC Mirage - A Soar of Eagles 002 2025",
@@ -7532,6 +7737,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Issue 3 of 3. Final issue. Fuladh, Roshan, and their unlikely allies are put to the ultimate test to save Fuladh's homeland from the grip of a tyrant! Physical strength alone won't be enough when going head-to-head with a powerful man driven mad by delusions, so Fuladh and his allies will have to bring something more to the fight. Script by Michael Avon Oeming, art by Mirko Colak, colors by Lauren Affe, letters by Comicraft's Jimmy Betancourt, cover by Julie Dillon. Published by Dark Horse Comics (June 2025).",
     "contents": "Single issue comic book (32 pages)",
+    "maker": "Dark Horse",
     "type": "Comic Book",
     "series": "Assassin's Creed Mirage: A Soar of Eagles",
     "read": "19/AC Mirage - A Soar of Eagles 003 2025 (Son of Ultron-Empire)",
@@ -7545,6 +7751,7 @@ const AC_DATABASE = [
     "category": "Novel",
     "description": "Sequel to The Magus Conspiracy, seven years on. Pierrette Arnaud and Simeon Price are drawn from the 1869 opening of the Suez Canal through the Siege of Paris to the unfinished Eiffel Tower in 1889, against the Templar Countess Konstanze von Visler. Second book of The Engine of History. By Kate Heartfield. Published by Aconyte Books.",
     "contents": "Paperback novel",
+    "maker": "Aconyte Books",
     "type": "Novel",
     "series": "Assassin's Creed: The Engine of History",
     "characters": [78, 79, 39]
@@ -7557,6 +7764,7 @@ const AC_DATABASE = [
     "category": "Novel",
     "description": "Set during the 1609 witch-hunt in the Basque country of south-west France: sisters Margaux and Ermeline are pulled apart by the Assassins and the Templars when the Templar judge Pierre de Lancre arrives. Third Fragments novel. By Adrien Tomas. Published by 404 Editions. French language only: Titan's English edition was cancelled in 2025.",
     "contents": "Novel (French language, 311 pages)",
+    "maker": "404 Éditions",
     "type": "Novel",
     "series": "Assassin's Creed: Fragments"
   },
@@ -7568,6 +7776,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Volume 5 of the Webtoon series that continues Edward Kenway's story after Assassin's Creed IV: Black Flag. In 1725, Edward escapes the Paracel Islands and returns to Macau, where a deal with the Dutch East India Company leads him to Sun's floating gambling hall. Collects episodes 29-35 of the webtoon. Story by ARC. Art by Tabii. This volume is published in French by Mana Books (October 2025); VIZ Media's English edition has reached Vol. 4.",
     "contents": "Paperback graphic novel (French language, Mana Books, 192 pages)",
+    "maker": "Mana Books",
     "type": "Graphic Novel",
     "series": "Assassin's Creed: Forgotten Temple",
     "characters": [14]
@@ -7580,6 +7789,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Volume 6 of the Webtoon series that continues Edward Kenway's story after Assassin's Creed IV: Black Flag. The battle on Sun's ship decides the fight for Macau in 1725 and Madam Lee allies with the Chinese Assassins, while in the present day Noa Kim is pulled out of the Animus. Collects episodes 36-42 of the webtoon. Story by ARC. Art by Tabii. This volume is published in French by Mana Books (January 2026); VIZ Media's English edition has reached Vol. 4.",
     "contents": "Paperback graphic novel (French language, Mana Books, 192 pages)",
+    "maker": "Mana Books",
     "type": "Graphic Novel",
     "series": "Assassin's Creed: Forgotten Temple",
     "characters": [14, 224]
@@ -7592,6 +7802,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Volume 7 of the Webtoon series that continues Edward Kenway's story after Assassin's Creed IV: Black Flag. Noa Kim's present-day fight in Cebu takes up half the volume, while in 1725 Edward is ambushed at sea on the way to Manila. Continues from episode 43 of the webtoon. Story by ARC. Art by Tabii. This volume is published in French by Mana Books (April 2026); VIZ Media's English edition has reached Vol. 4.",
     "contents": "Paperback graphic novel (French language, Mana Books, 224 pages)",
+    "maker": "Mana Books",
     "type": "Graphic Novel",
     "series": "Assassin's Creed: Forgotten Temple",
     "characters": [14, 224]
@@ -7604,6 +7815,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Volume 2 (chapters 9-20). The shinobi war for Iga continues in 1561, from the Imagawa mansion in Mikawa to the mountains of Iga, and a flashback to 1541 shows how Tsuyu met Alvaro. Story and art by regujie. English edition by VIZ Media, scheduled for November 17, 2026; first published in Japanese by Kodansha (March 2026).",
     "contents": "208 pages manga",
+    "maker": "VIZ Media",
     "type": "Manga",
     "series": "Assassin's Creed Shadows: Tales of Iga",
     "characters": [200, 229, 228, 201]
@@ -7616,6 +7828,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Collects The Fall and its sequel The Chain in one softcover volume: Daniel Cross's story in the present day and his ancestor Nikolai Orelov's in Tsarist Russia and the United States. Written and drawn by Karl Kerschl and Cameron Stewart. Published by UbiWorkshop as part of the Assassin's Creed III UbiWorkshop Edition (2012), and sold on its own from late 2013.",
     "contents": "208-page softcover collecting The Fall (3 issues) and The Chain",
+    "maker": "UbiWorkshop",
     "type": "Comic Book",
     "series": "Assassin's Creed: The Fall",
     "collects": [236, 237, 238, 240],
@@ -7629,6 +7842,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Prestige-format one-shot reissue of The Fall (#1-3) with all-new covers and revised dialogue and colours. Written and drawn by Karl Kerschl and Cameron Stewart. Published by Massive Publishing with Lounak Comics (April 2024). Released with five covers; cover A is by Moy R.",
     "contents": "Prestige-format one-shot (80 pages)",
+    "maker": "Massive Publishing",
     "type": "Comic Book",
     "series": "Assassin's Creed: The Fall",
     "collects": [236, 237, 238],
@@ -7642,6 +7856,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Special edition of the Origins comic (#1-4), Aya's story in Egypt and Rome from 44 to 30 BCE, with behind-the-scenes process pages, a cover gallery, creator interviews and concept art from the game. Written by Anne Toole and Anthony Del Col. Art by PJ Kaiowa. Colours by Dijjo Lima. Published by Titan Comics (November 2020).",
     "contents": "128-page paperback collecting all 4 issues with bonus material",
+    "maker": "Titan Comics",
     "type": "Comic Book",
     "series": "Assassin's Creed: Origins (Comic)",
     "collects": [303, 304, 305, 306],
@@ -7655,6 +7870,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Showcase of selected artwork from the world of Edward Kenway, remade with modern art technology for Black Flag Resynced: concept art, high-fidelity characters, photorealistic textures, ships and environment art, with each piece accompanied by the artist's own commentary. Sections cover the locations, characters, creatures and naval battles, with some comparisons to the original game. Written by Paul Davies, who also wrote The Art of Assassin's Creed IV: Black Flag. Published by Titan Books (14 July 2026).",
     "contents": "Hardcover art book (192 pages, 301 x 228 mm)",
+    "maker": "Titan Books",
     "type": "Art Book"
   },
   {
@@ -7773,6 +7989,7 @@ const AC_DATABASE = [
     "category": "Statue",
     "description": "Stylised designer-vinyl figure of a hooded Ezio Auditore da Firenze in his white robes with red sash, in a menacing stance with both hidden blades extended. Designed by Mark Landwehr and Sven Wasch (coarse) in their sculpting style, which makes the figure look chiselled from solid stone. 14\" x 5\" (35.5 x 12.7 cm), rotocast vinyl, limited to 200 pieces. Sold exclusively through the Ubi Workshop store from June 2014 at US$399.",
     "contents": "Rotocast vinyl figure in colour-printed box with sponge insert",
+    "maker": "Coarse",
     "type": "Coarse",
     "characters": [1]
   },
@@ -7988,6 +8205,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "A seven-page crossover side story written and drawn by Makoto Yukimura, creator of the Viking manga Vinland Saga, in which Vinland Saga's Thorfinn has an unlikely meeting with Eivor. Made to promote Assassin's Creed Valhalla in Japan, it was posted free on Ubisoft Japan's website on 23 October 2020 and printed the next day in the December 2020 issue of Kodansha's Monthly Afternoon, the magazine that serializes Vinland Saga. Ubisoft also published it in translation, including an English edition on its Assassin's Creed Valhalla website.",
     "contents": "Seven-page manga (Japanese original, with Ubisoft's English translation)",
+    "maker": "Kodansha",
     "type": "Manga",
     "characters": [32]
   },
@@ -8058,6 +8276,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Official strategy guide for AC Rogue, covering the PlayStation 3 and Xbox 360 versions. Released alongside the game on 11 November 2014. Published by Prima Games.",
     "contents": "Softcover strategy guide with walkthroughs, maps, and collectible locations",
+    "maker": "Prima Games",
     "type": "Official Guide"
   },
   {
@@ -8068,6 +8287,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "French-language illustrated history book based on Discovery Tour: Ancient Egypt from Assassin's Creed Origins, and with La Grèce antique the first of Larousse's \"Discovery Book by Assassin's Creed\" series (tagline \"L'histoire est notre terrain de jeu\"). Illustrated almost entirely with game art and concept art, it covers daily life in ancient Egypt, the pyramids and how they were built, embalming and mummification, the lands of the Nile and the tombs of the dead, up to Egypt in Cleopatra's time, with \"Dans le jeu\" boxes comparing the game with history. Aya and Bayek are on the cover. For readers aged 10 and up, recommended to go with the French 6e history curriculum. Published by Larousse under the direction of Carine Girac-Marinier, 23 September 2020, €14.95 (ISBN 9782035982810).",
     "contents": "Hardcover book (96 pages, about 26 x 26 cm), French language",
+    "maker": "Larousse",
     "type": "Companion Book",
     "series": "Discovery Book by Assassin's Creed",
     "characters": [26, 27]
@@ -8080,6 +8300,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "French-language illustrated history book based on Discovery Tour: Ancient Greece from Assassin's Creed Odyssey, published alongside L'Égypte des pharaons as the start of Larousse's \"Discovery Book by Assassin's Creed\" series. Illustrated with game art and concept art, it walks through the streets of Athens, its temples and the great sites of Greek culture, with themes on politics and philosophy, famous sites, daily life, conflicts and battles, art, and religion and myths, including Sparta and the Spartan education. Kassandra and Alexios are on the cover. For readers aged 10 and up, recommended to go with the French 6e history curriculum. Published by Larousse under the direction of Carine Girac-Marinier, 23 September 2020, €14.95 (ISBN 9782035996695).",
     "contents": "Hardcover book (96 pages, about 26 x 26 cm), French language",
+    "maker": "Larousse",
     "type": "Companion Book",
     "series": "Discovery Book by Assassin's Creed",
     "characters": [30, 31]
@@ -8092,6 +8313,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "French-language illustrated history book based on Discovery Tour: Viking Age from Assassin's Creed Valhalla, the third in Larousse's \"Discovery Book by Assassin's Creed\" series. It follows the Viking world from Scandinavia to England: Viking society and clans, navigation and shipbuilding, rites and ceremonies, Anglo-Saxon monasteries, England from the Viking raids to the Normans, and Norse mythology with Asgard, Valhalla and Jotunheim. Eivor appears inside in a box on how she was created. Foreword by historian Ryan Lavelle. Published by Larousse under the direction of Carine Girac-Marinier, 21 September 2022, €16.95 (ISBN 9782036016187).",
     "contents": "Hardcover book (96 pages, about 26 x 26 cm), French language",
+    "maker": "Larousse",
     "type": "Companion Book",
     "series": "Discovery Book by Assassin's Creed",
     "characters": [32]
@@ -8104,6 +8326,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "French-language illustrated history book tied to Assassin's Creed Mirage, the fourth in Larousse's \"Discovery Book by Assassin's Creed\" series. It explores 9th-century Baghdad, capital of the Abbasid Empire: the Round City founded by al-Mansur, its districts, gardens and grand bazaar, the palaces, mosques and mausoleums, the roles of the caliph, the vizier and the qadis, maritime trade, policing and prisons, and the daily life of the city's men and women. Basim is on the back cover. Foreword by Raphaël Weyland. Published by Larousse under the direction of Carine Girac-Marinier, 18 October 2023, €19.95 (ISBN 9782036041820).",
     "contents": "Hardcover book (96 pages, about 26 x 26 cm), French language",
+    "maker": "Larousse",
     "type": "Companion Book",
     "series": "Discovery Book by Assassin's Creed",
     "characters": [34]
@@ -8116,6 +8339,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "French-language illustrated history book tied to Assassin's Creed Shadows, the fifth in Larousse's \"Discovery Book by Assassin's Creed\" series. It covers 16th-century Japan, the age of samurai and ninja, with a double page per theme across seven parts: medieval Japan, between seas and mountains, society and daily life, religions, arts and sports, agriculture and food, and economic life. Topics include Buddhist temples and Shinto shrines, village and castle life, clothing, sumo, Noh theatre, the tea ceremony, money and taxes, and a page on Yasuke, the African samurai. Naoe and Yasuke are on the cover. Foreword by Stéphanie-Anne Ruatta of the Assassin's Creed Shadows team. Published by Larousse under the direction of Carine Girac-Marinier, 28 May 2025, €19.95 (ISBN 9782036056565).",
     "contents": "Hardcover book (96 pages, about 26 x 26 cm), French language",
+    "maker": "Larousse",
     "type": "Companion Book",
     "series": "Discovery Book by Assassin's Creed",
     "characters": [45, 46]
@@ -8640,6 +8864,7 @@ const AC_DATABASE = [
     "category": "Jewelry & Accessories",
     "description": "Pocket watch sold by Ubisoft's own shop in Japan from 21 December 2019 at ¥13,200, designed specially in a collaboration between Ubisoft Japan and the game studio. The antique silver front lid has the Assassin crest over a sunburst inside a ring of words from the Creed, and the back carries the Assassin's Creed title logo; inside is a dark dial with Roman numerals and the crest. It runs on a Japanese quartz movement, with the case and chain made in China. The dial is about 4.5 cm across and the chain about 34 cm long.",
     "contents": "Pocket watch on a chain",
+    "maker": "Ubisoft",
     "type": "Watch"
   },
   {
@@ -8662,6 +8887,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Nonfiction illustrated guide to the historical periods of the games, from Assassin's Creed to Assassin's Creed Syndicate, written for middle-grade and young adult fans by Rick Barba and published by Scholastic on 25 October 2016. Each period first shows how the games' characters fit into it, then turns to the real history: the Crusades, the Italian Renaissance, Colonial America, the French Revolution and Victorian England, with the true stories behind battles, assassinations and figures such as George Washington, Leonardo da Vinci and Blackbeard. It is illustrated with game art alongside historical artworks, artifacts and photographs. Jacob Frye and Edward Kenway are on the cover. It was announced as Assassin's Creed: Through the Ages. The trade paperback is ISBN 9781338099140; a school-market edition sold through Scholastic's school channels at $9.99 carries ISBN 9781338133769.",
     "contents": "Paperback book (128 pages, 8 x 10 in)",
+    "maker": "Scholastic",
     "type": "Companion Book",
     "characters": [38, 14]
   },
@@ -8685,6 +8911,7 @@ const AC_DATABASE = [
     "category": "Figurine",
     "description": "Designer vinyl art toy of Master 9 Eyes (M9E), the chunky futuristic samurai created by the artist Daytoner, in an Assassin's Creed Shadows colourway: a red and black puffer jacket covered in Assassin insignia, with a katana backpack whose panel shows artwork of Naoe and Yasuke and their names in Japanese. Six samurai swords fit in his hands or the backpack. 1/12 scale, about 15 cm (5.9\") tall and 28 cm wide, on a black display base. Made by PureArts with Daytoner and sold in a lidded box marked \"M9E Prototype Edition, Ubisoft + Daytoner\". Released in 2025 at US$150 as a limited edition; the edition size was never announced.",
     "contents": "Vinyl figure, display base, six swords, lidded box",
+    "maker": "PureArts",
     "type": "PureArts",
     "characters": [45, 46]
   },
@@ -8720,6 +8947,7 @@ const AC_DATABASE = [
     "category": "Board & Card Games",
     "description": "Competitive board game from Mantic Games in which each player relives one Assassin's memories on their own era board, moving through historic locations, gaining equipment and taking on targets drawn from a shared Memory deck. Every assassination is a stealth or combat challenge that rivals can make harder with Animus cards, and failure costs desync. The game ends when a player has eliminated four targets, and the highest score earns the title of Master Assassin. The Standard Edition covers four eras, each with a sculpted plastic bust: Assassin's Creed (Altaïr), Assassin's Creed II (Ezio), Assassin's Creed III (Connor) and Valhalla (Eivor). Designed by Jack Caesar for 2-4 players aged 12+, about 30 minutes or more a game. Funded on Kickstarter in 2025 and released in 2026 at £40 / US$65.",
     "contents": "4 Assassin busts (Altaïr, Ezio, Connor, Eivor), 4 player boards, 100 Memory cards, 64 Assassin cards, 30 Animus cards, Animus Cloud, 4 score markers, 4 reference booklets, 35 desync tokens",
+    "maker": "Mantic Games",
     "type": "Board Game",
     "characters": [2, 1, 16, 32]
   },
@@ -8731,6 +8959,7 @@ const AC_DATABASE = [
     "category": "Board & Card Games",
     "description": "Limited Collector's Edition of Mantic Games' Assassin's Creed: Animus, the competitive board game in which each player relives an Assassin's memories and races to eliminate four targets. It comes in the Master Assassin's chest, a storage box modelled on an Assassin's chest with pull-out drawers, and covers ten eras with 16 sculpted plastic busts: Altaïr, Ezio, Connor, Aveline, Edward, Adéwalé, Arno, Evie, Jacob, Bayek, Kassandra, Alexios, Eivor (female and male), Naoe and Yasuke. It adds a Special Event deck, acrylic desync tokens in a cloth bag, a metal Piece of Eden first-player coin and a 3D Animus card holder. Designed by Jack Caesar for 2-4 players aged 12+. Released in October 2026 at £175; no edition size was announced.",
     "contents": "Master Assassin's chest with drawers, 16 Assassin busts, 10 Assassin player boards, character booklets and cards for 16 Assassins, Animus cards, Subject 16 cards, Special Event cards, central scoring board, acrylic desync tokens, cloth bag, metal Piece of Eden first-player coin, 3D Animus card holder, rulebook",
+    "maker": "Mantic Games",
     "type": "Board Game",
     "characters": [2, 1, 16, 19, 14, 18, 36, 39, 38, 26, 30, 31, 32, 45, 46]
   },
@@ -8778,6 +9007,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Volume 3, the final volume of the official manga that tells the prequel to Assassin's Creed Shadows. The shinobi war for Iga comes to its end as the fates of two men and one woman cross and drift apart. Story and art by regujie. Published in Japanese by Kodansha on November 19, 2026; no English or French edition of this volume has been announced yet.",
     "contents": "192 pages manga (Japanese language, Kodansha)",
+    "maker": "Kodansha",
     "type": "Manga",
     "series": "Assassin's Creed Shadows: Tales of Iga",
     "characters": [200, 229, 228, 201]
@@ -8790,6 +9020,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Collector's edition that binds all five TOKYOPOP volumes of Assassin's Creed: Dynasty into a single hardcover, with sprayed edges and foil details on the cover. In the 14th year of the Tianbao Era (CE 755) An Lushan, a military governor with ties to the Knights Templar, leads his elite corps to rebel against the Tang Dynasty. As the dynasty starts to crumble, Li E, a shady Assassin trained by the Hidden Ones in the far West, teams up with Tang loyalists to save both the dynasty and the country. By Xu Xianzhe and Zhang Xiao. Published by TOKYOPOP, scheduled for December 15, 2026, at US$44.99. Not to be confused with the 2025 box set of the five paperbacks.",
     "contents": "1,124-page hardcover collecting Volumes 1-5",
+    "maker": "Tokyopop",
     "type": "Manga",
     "series": "Assassin's Creed: Dynasty",
     "collects": [323, 324, 325, 326, 327],
@@ -8803,6 +9034,7 @@ const AC_DATABASE = [
     "category": "Jewelry & Accessories",
     "description": "Official pin sold by the Ubisoft Gear Shop for Assassin's Creed Black Flag Resynced: the Black Flag Assassin crest with a skull at its centre, in solid hallmarked 925 sterling silver made from recycled silver, with a polished edge on a darkened, textured background. About 1.3 x 1.6 cm, with a clutch back. Made in the EU by Cloud Factory. Pre-ordered until June 2026 and shipped from July 2026, at US$44.95. Not to be confused with the metal brooch in the game's Collector's Edition.",
     "contents": "925 sterling silver pin, branded black jewelry box, certificate of authenticity",
+    "maker": "Ubisoft",
     "type": "Jewelry"
   },
   {
@@ -8813,6 +9045,7 @@ const AC_DATABASE = [
     "category": "Jewelry & Accessories",
     "description": "Official necklace sold by the Ubisoft Gear Shop for Assassin's Creed Black Flag Resynced: a pendant of the Black Flag Assassin crest with a skull at its centre, in solid hallmarked 925 sterling silver made from recycled silver, with a polished edge on a darkened, textured background. The pendant is about 1.6 x 2 cm and hangs on an adjustable curb chain of 45 to 50 cm. Made in the EU by Cloud Factory. Pre-ordered until June 2026 and shipped from July 2026, at US$79.95.",
     "contents": "925 sterling silver pendant on an adjustable chain, branded black jewelry box, certificate of authenticity",
+    "maker": "Ubisoft",
     "type": "Jewelry"
   },
   {
@@ -8823,6 +9056,7 @@ const AC_DATABASE = [
     "category": "Home Decor",
     "description": "Officially licensed LED table lantern by Neamedia Icons in the style of a Japanese andon: a dark wooden frame and base around four paper-look panels. Two panels carry brush-drawn portraits in a red frame with a red Assassin crest, one of Naoe, hooded with her katana over her shoulder, and one of Yasuke's kabuto helmet; the other two are patterned with red Assassin crests and katanas. Mains powered, with an inline on/off switch. 14 x 14 x 25 cm, wood and PVC. Listed in November 2024 and released for the game's launch in March 2025, at €39.90; later restocks went on into 2027. EAN 3760116368001.",
     "contents": "LED lantern (14 x 14 x 25 cm), power cable with on/off switch",
+    "maker": "Neamedia Icons",
     "type": "Lamp",
     "characters": [45, 46]
   },
@@ -8834,6 +9068,7 @@ const AC_DATABASE = [
     "category": "Board & Card Games",
     "description": "Real-world treasure hunt by Unsolved Hunts, made with Ubisoft for Assassin's Creed Black Flag Resynced. In the 18th century Edward Kenway went looking for Eldoria, a lost island said to hold a crystal skull and a mountain of gold; Abstergo reopens the case and the player, as an Abstergo operative, works through 15 riddles of rising difficulty to find the exact spot. The riddles are solved at home with the box and an online interface, and the first player to pinpoint the spot wins a real chest buried in the Caribbean: gold coins minted for the hunt and a hand-carved rock-crystal skull set with a fire opal, together worth about US$500,000. The hunt opened in November 2026 and is expected to run for years. French language, for ages 18 and up. Released in French shops on 27 November 2026 at €44.90 (EAN 3760423960127). Unsolved Hunts also sold it directly in tiers up to the €199.99 \"Seigneur Pirate\" pack, which adds a notebook, a Kenway flag, a replica hunt coin, a seal and calligraphy set and two non-Assassin's Creed games.",
     "contents": "Box with the 15 riddles on parchment, map of the Caribbean, message in a bottle with an encrypted message, Project Eldoria file, access to the online interface",
+    "maker": "Unsolved Hunts",
     "type": "Board Game",
     "characters": [14]
   },
@@ -8855,6 +9090,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "French-language holiday activity book for adults from Larousse, with a double page for each game from Assassin's Creed (2007) to Shadows, each with its own era and region, from Egypt and Greece to Renaissance Italy, revolutionary Paris, Victorian London and feudal Japan. More than 200 quizzes and games: history and game quizzes, crosswords, mazes, sudoku and matching exercises, with a history note and a \"Making of\" note on each spread, Ubisoft artwork throughout and the answers at the back. Texts by Clément Bouhélier. Published on 6 May 2026 at €6.95 (ISBN 9782036091030).",
     "contents": "Paperback activity book (64 pages, 19.5 x 27 cm), French language",
+    "maker": "Larousse",
     "type": "Companion Book",
     "characters": [26, 30, 45, 46, 2, 1, 17, 19]
   },
@@ -8950,6 +9186,7 @@ const AC_DATABASE = [
     "category": "Music",
     "description": "Laced Records' five-LP box set of the music of Assassin's Creed IV Black Flag, mastered for vinyl by Joe Caithness: 79 tracks. Discs 1 and 2 hold Brian Tyler's score, and disc 2 also carries multiplayer music by The Flight (Joe Henson and Alexis Smith) and Christian Henson; discs 3 and 4 hold 41 sea shanties and tavern songs, sung by Sean Dagher, Nils Brown, Michiel Schrey and others; disc 5 holds Olivier Deriviere's Freedom Cry score, recorded with the Haitian ensemble La Troupe Makandal. Rigid board box with new cover art by Jeff Langevin, and five spined inner sleeves with archive artwork from Ubisoft. Two editions: black vinyl (LMLP357, EAN 5063176127112) and the \"Seven Deadly Seas\" Exclusive Edition on blue vinyl, sold only by Laced Records (LMLP357X, EAN 5063176127310). Announced on 2 June 2026 at US$128 / £100, for release in January 2027. A two-LP selection of 36 tracks was announced the same day.",
     "contents": "Five heavyweight vinyl LPs (79 tracks) in spined inner sleeves, rigid board box",
+    "maker": "Laced Records",
     "type": "Vinyl Soundtrack"
   },
   {
@@ -8960,6 +9197,7 @@ const AC_DATABASE = [
     "category": "Music",
     "description": "Laced Records' two-LP selection from the music of Assassin's Creed IV Black Flag, mastered for vinyl by Joe Caithness: 36 tracks. Disc 1 holds 14 pieces from Brian Tyler's score, from the Main Theme to Ships of Legend; disc 2 holds 22 sea shanties, from Randy Dandy Oh and Drunken Sailor to Star of the County Down, sung by Sean Dagher, Nils Brown, Michiel Schrey and others. Wide-spined sleeve with new cover art by Jeff Langevin, and two printed inner sleeves with archive artwork from Ubisoft. Two editions: black vinyl (LMLP357S, EAN 5063176127013) and the \"Master of the Caribbean\" Exclusive Edition, one blue disc and one orange, sold only by Laced Records (LMLP357SX, EAN 5063176127211). Announced on 2 June 2026 at US$42 / £36, for release in January 2027. A five-LP box set of 79 tracks was announced the same day.",
     "contents": "Two heavyweight vinyl LPs (36 tracks) in printed inner sleeves, wide-spined sleeve",
+    "maker": "Laced Records",
     "type": "Vinyl Soundtrack"
   },
   {
@@ -9017,6 +9255,7 @@ const AC_DATABASE = [
     "category": "Board & Card Games",
     "description": "Mini playing cards from Room One's Assassin's Creed Legacy Version II series, officially licensed by Ubisoft and drawn after the MeoWorld cat figurines: 55 custom cards in a tuck box half the size of a poker deck, with cat Assassins in place of the court cards. The tuck box is printed in gold foil, with a fish pattern inside. Released in January 2026 at US$12.",
     "contents": "One 55-card mini deck in a tuck box",
+    "maker": "Room One",
     "type": "Card Game"
   },
   {
@@ -9060,6 +9299,7 @@ const AC_DATABASE = [
     "category": "Puzzles",
     "description": "Blind-boxed mini jigsaw puzzles from Room One, officially licensed by Ubisoft, with the MeoWorld cat versions of the Assassins. Each box holds one 70-piece puzzle, drawn like a playing card, and a wooden display easel. Ten designs: Altaïr, Ezio, Shao Jun, Bayek, Kassandra, Arno, Jacob, Eivor and Basim, plus a secret edition found in about one box in 45. Released in November 2026 at US$9 a box, also sold as a display box of nine.",
     "contents": "One 70-piece mini puzzle (one of ten designs) and a wooden display easel",
+    "maker": "Room One",
     "type": "Puzzle",
     "characters": [2, 1, 42, 26, 30, 36, 38, 32, 34]
   },

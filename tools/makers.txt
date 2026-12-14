@@ -24,13 +24,20 @@
 #
 # The item card says "Publisher" on books and comics, "Label" on music and
 # "Maker" on everything else; the field is "maker" for all of them.
+404 Éditions
+Abrams Books
 ABYstyle
 Accutime
+Aconyte Books
 Art4Fans
 Attakus
 BIXLER
 Blend Cota Studios
 Bona Fide Studio
+Bra*Jeux
+CITIC Press Group
+Coarse
+Cryptozoic Entertainment
 Damtoys
 Dark Horse
 Displate
@@ -38,38 +45,65 @@ DPI Merchandising
 Elbenwald
 Exquisite Gaming
 FiGPiN
+First 4 Figures
 Flydigi
 Funko
 GB eye
+Glénat
 Good Loot
 Good Smile Company
 GravaStar
 GUNNAR
 Hachette
 Hot Toys
+Insight Editions
 Iron Studios
 Jazwares
+Jumbo
 King Ice
+Kodansha
+Laced Records
+Lakeshore Records
 Landstalker Props
+Larousse
+Les Arènes
+Lofi Records
 Loot Crate
 Makeship
+Mana Books
+Mantic Games
+Massive Publishing
 McFarlane Toys
 Mega Bloks
+Milan Records
+Neamedia Icons
 NECA
 Nemesis Now
 Numskull
+Piggyback
+Prima Games
 PureArts
 Ravenforge
 Room One
+Scholastic
 Square Enix
 SuperGroupies
+Titan Books
+Titan Comics
+Tokyopop
 Trefl
 Triforce
+Triton Noir
 Ubicollectibles
 Ubisoft
 UbiWorkshop
 Unimax
+Unsolved Hunts
+VIZ Media
+WildStorm
+Winning Moves
 WISEBLOCK
+Wizards of the Coast
 Wrebbit3D
 Xtreme Play
 Youtooz
