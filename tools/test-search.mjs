@@ -164,8 +164,15 @@ for (const [words, field, values] of S.words.kinds) {
         check(sameWords(read(word).understood, [values.join(' or ')]), `"${word}" is understood as ${values.join(' or ')}`, read(word).understood);
     }
 }
-// Makers are text: they find more than the Type value does
-check(find('pureArts').length >= ofType('PureArts').length && read('pureArts').understood.length === 0, 'a maker is plain text');
+// Makers are text: they find more than the maker field alone does
+check(find('pureArts').length >= where(i => i.maker === 'PureArts').length && read('pureArts').understood.length === 0, 'a maker is plain text');
+// A type says what the item is, so its word filters like the Type dropdown, and a maker narrows it as text
+finds('busts', ofType('Bust'));
+finds('plushies', ofType('Plush'));
+finds('vinyl figures', ofType('Vinyl Figure'));
+check(ofType('Scale Statue').length > 0 && same(find('scale statues'), ofType('Scale Statue')), '"scale statues" is the Scale Statue type', find('scale statues').length);
+check(same(find('funko vinyl figures'), ofType('Vinyl Figure').filter(i => find('"funko"').includes(i))) && find('funko vinyl figures').length > 0, '"funko vinyl figures" is the Funko ones');
+check(new Set(DB.map(i => i.type)).has('PureArts') === false && new Set(DB.map(i => i.type)).has('Funko Pop') === false, 'no type is a brand');
 check(same(find('statues by pureArts'), inCategory('Statue').filter(i => find('"purearts"').includes(i))), '"statues by pureArts" is the PureArts statues');
 // An item's "maker" is part of its text, so a maker or publisher is found
 // even where the name and the description don't say it

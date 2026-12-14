@@ -40,6 +40,7 @@ ACDb (Assassin's Creed Collector's Database) is a fan-made, solo-maintained stat
 - **Field values must match:**
   - `game` values must match `SHORT_GAME_NAMES` in `js/app.js`.
   - Categories must match the Category list in `.github/ISSUE_TEMPLATE/missing-item.yml`. The validator reads its categories from there ("Not sure" isn't one), so a new category goes into that form first, and its list-page name into `CATEGORY_PLURALS` in `tools/build-item-pages.py`.
+- **Types** (`type`) say what the item is, never who made it: "Scale Statue", "Vinyl Figure", "Art Book", not "PureArts" or "Funko Pop" (the brand goes in `maker`, and the validator rejects a maker's name as a type). Use a type the category already has when one fits; an item that is simply its category's kind takes the category's name ("Statue", "Figurine"), which shows no type badge. A new type must be one every such item's own entry can be sorted by.
 - **Makers** (`maker`: every new item gets one, unless nothing confirms it):
   - The value must be a name in `tools/makers.txt`, spelled as it is there. A new maker goes into that list first. The rules for choosing one are at the top of that file.
   - Never a guess: an item whose maker can't be confirmed has no `maker`.

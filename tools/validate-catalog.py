@@ -26,7 +26,8 @@ Checks:
   series     no two series names that differ only in case or punctuation
   makers     an item's "maker" is one of the names in tools/makers.txt,
              spelled as it is there; the list has no two spellings of one
-             maker; a warning for a listed maker no item has
+             maker; a warning for a listed maker no item has; and no
+             item's "type" is a maker's name
   share      every item has its s/<slug>.html share page
   aliases    js/slug-aliases.js: every old slug points at an existing item,
              isn't a current item's slug, and has its share page
@@ -704,6 +705,11 @@ def maker_key(name):
     return re.sub(r"[^a-z0-9]+", "", plain.casefold())
 
 
+def maker_key_words(name):
+    """A name as its words, each without capitals, accents or punctuation."""
+    return [word for word in (maker_key(part) for part in name.split()) if word]
+
+
 def check_makers(items, makers, errors, warnings):
     """An item's maker must be on the list in tools/makers.txt, spelled as
     it is there, and the list must name each maker once."""
@@ -738,6 +744,27 @@ def check_makers(items, makers, errors, warnings):
     for name in makers:
         if name not in used:
             warnings.append(f'tools/makers.txt: no item has the maker "{name}"')
+
+    # A type says what the item is, never who made it. Until Dec 2026 about
+    # 240 items had a brand as their type (PureArts, Funko Pop, McFarlane);
+    # this keeps one from coming back. A type and a listed maker clash when
+    # one's words begin the other's ("Funko Pop" and "Funko", "McFarlane" and
+    # "McFarlane Toys"). A product line that isn't a maker's name (Nendoroid,
+    # TUBBZ) gets past this: it is a brand all the same.
+    maker_words = [(name, maker_key_words(name)) for name in makers]
+    reported = set()
+    for pos, item in enumerate(items, 1):
+        kind = item.get("type")
+        if not isinstance(kind, str) or kind in reported:
+            continue
+        words = maker_key_words(kind)
+        for name, other in maker_words:
+            shorter = min(len(words), len(other))
+            if shorter and words[:shorter] == other[:shorter]:
+                reported.add(kind)
+                errors.append(f'entry {pos} ("{item.get("name", "?")}"): type "{kind}" is the maker "{name}"; '
+                              'the type says what the item is (Statue, Vinyl Figure), the maker goes in "maker"')
+                break
 
 
 def check_worker_ceiling(highest_id, errors, warnings):
