@@ -6,12 +6,70 @@
 # - The maker is the company whose brand the item was sold under, as printed
 #   on it. A statue PureArts made for Ubicollectibles is Ubicollectibles. A
 #   product line gives way to its company: a Funko Pop is Funko.
-# - A book takes the publisher of the edition the entry describes.
+#   The name is spelled the maker's own way (NECA, Youtooz, UbiWorkshop),
+#   even where an item's name spells it differently.
+# - A collaboration takes the brand named first: Coarse x Ubi Workshop is
+#   Coarse. Something sold or given out under Ubisoft's own name is Ubisoft,
+#   whoever made it.
+# - A book takes the publisher of the edition the entry describes: a
+#   translation is its own publisher's, not the original's. A novel whose
+#   entry describes no one edition takes the publisher of the first edition
+#   in the entry's language.
 # - A game edition (collector's edition, special edition, steelbook) is Ubisoft.
 # - Never a guess. An item whose maker can't be confirmed has no "maker".
 # - Imprints of one publisher share a name when the difference means nothing
-#   to a collector: Dark Horse Comics, Books and Deluxe are all "Dark Horse".
-#   Titan Books and Titan Comics stay two.
+#   to a collector: Dark Horse Comics, Books and Deluxe are all "Dark Horse",
+#   and Hachette Partworks and Hachette Heroes are "Hachette". Titan Books and
+#   Titan Comics stay two.
 #
 # The item card says "Publisher" on books and comics, "Label" on music and
 # "Maker" on everything else; the field is "maker" for all of them.
+ABYstyle
+Accutime
+Art4Fans
+Attakus
+BIXLER
+Blend Cota Studios
+Bona Fide Studio
+Damtoys
+Dark Horse
+Displate
+DPI Merchandising
+Elbenwald
+Exquisite Gaming
+FiGPiN
+Flydigi
+Funko
+GB eye
+Good Loot
+Good Smile Company
+GravaStar
+GUNNAR
+Hachette
+Hot Toys
+Iron Studios
+Jazwares
+King Ice
+Landstalker Props
+Loot Crate
+Makeship
+McFarlane Toys
+Mega Bloks
+NECA
+Nemesis Now
+Numskull
+PureArts
+Ravenforge
+Room One
+Square Enix
+SuperGroupies
+Trefl
+Triforce
+Ubicollectibles
+Ubisoft
+UbiWorkshop
+Unimax
+WISEBLOCK
+Wrebbit3D
+Xtreme Play
+Youtooz
