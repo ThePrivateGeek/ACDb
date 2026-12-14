@@ -73,10 +73,10 @@ ACDb (Assassin's Creed Collector's Database) is a fan-made, solo-maintained stat
 | `python3 tools/validate-catalog.py` | After any data change. It also runs as the pre-commit hook (`git config core.hooksPath .githooks`). Fix reported entries; don't skip the hook. |
 | `python3 tools/build-share-pages.py` | After adding, renaming or removing items (writes `s/<slug>.html` share pages) |
 | `python3 tools/build-images.py` | After adding or removing gallery images (`_NN.webp`) |
-| `python3 tools/build-item-pages.py` | After adding, renaming or removing items, or changing an item's text or main photo: writes the search-engine pages in `item/` and `items/` and `sitemap.xml` (`--check` writes nothing; the validator fails until it's run) |
+| `python3 tools/build-item-pages.py` | After adding, renaming or removing items, or changing an item's text, maker or main photo: writes the search-engine pages in `item/` and `items/` and `sitemap.xml` (`--check` writes nothing; the validator fails until it's run) |
 | `python3 tools/serve.py` | The local preview on port 8000 (see Environment) |
 | `python3 tools/propose-makers.py --md <sheet>` | To see which items have no maker yet and what their text suggests (writes a review sheet; changes nothing) |
-| `python3 tools/apply-makers.py <table>` | To write approved makers into `database.js` from `id;maker` lines (`--dry-run` writes nothing); then run the validator |
+| `python3 tools/apply-makers.py <table>` | To write approved makers into `database.js` from `id;maker` lines (`--dry-run` writes nothing); then run `build-item-pages.py` (the item pages name the maker) and the validator |
 | `python3 tools/build-thumbs.py` | After adding, replacing or removing item images: writes the small card copies in `images/thumbs/` and `js/thumbs.js` (only redoes what changed; the validator fails until it's run) |
 | `python3 tools/flag-large-images.py` | Sanity check after adding images |
 | `python3 tools/make-portrait.py <image> <slug> --box L,T,W` | A character portrait: crops a 3:4 box and writes `images/characters/<slug>.webp` (300x400); then set the character's `image` |

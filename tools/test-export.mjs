@@ -89,9 +89,9 @@ check(C.csvCell('a;b', ';') === '"a;b"', 'with semicolons, a semicolon forces qu
 
 // ---- buildCSV ----
 const ITEMS = [
-    { id: 1, name: 'Altaïr Statue', game: "Assassin's Creed", year: 2008, category: 'Statue', type: 'Statue' },
+    { id: 1, name: 'Altaïr Statue', game: "Assassin's Creed", year: 2008, category: 'Statue', type: 'Statue', maker: 'PureArts' },
     { id: 2, name: 'Tantō Replica', game: "Assassin's Creed Shadows", year: 2025, category: 'Replica', type: 'Replica' },
-    { id: 3, name: 'Renaissance', game: "Assassin's Creed II", year: 2009, category: 'Novel', type: 'Novel', series: 'Assassin\'s Creed (novels)' },
+    { id: 3, name: 'Renaissance', game: "Assassin's Creed II", year: 2009, category: 'Novel', type: 'Novel', maker: 'Penguin Books', series: 'Assassin\'s Creed (novels)' },
     { id: 4, name: 'Untouched', game: 'General', year: 2020, category: 'Statue', type: 'Statue' },
     { id: 5, name: 'Wished For', game: 'General', year: 2021, category: 'Statue', type: 'Statue' },
     { id: 6, name: 'Junk Price', game: 'General', year: 2021, category: 'Statue', type: 'Statue' },
@@ -120,10 +120,10 @@ const C1 = byId(rowsC);
 const S1 = byId(rowsS);
 const col = name => rowsC[0].indexOf(name);
 
-check(rowsC[0].length === 17 && rowsC[0].join('|') === 'ID|Name|Game|Year|Category|Type|Series|Owned|Wishlist|Copies|Condition|Original box|Price paid|Acquired|Read|Finished reading|Notes',
-    'the header row is the 17 columns', rowsC[0]);
-check(rowsC.every(r => r.length === 17), 'every row has 17 cells (commas)', rowsC.map(r => r.length));
-check(rowsS.every(r => r.length === 17), 'every row has 17 cells (semicolons)', rowsS.map(r => r.length));
+check(rowsC[0].length === 18 && rowsC[0].join('|') === 'ID|Name|Game|Year|Category|Type|Maker|Series|Owned|Wishlist|Copies|Condition|Original box|Price paid|Acquired|Read|Finished reading|Notes',
+    'the header row is the 18 columns', rowsC[0]);
+check(rowsC.every(r => r.length === 18), 'every row has 18 cells (commas)', rowsC.map(r => r.length));
+check(rowsS.every(r => r.length === 18), 'every row has 18 cells (semicolons)', rowsS.map(r => r.length));
 check(!('4' in C1), 'an item with no data is left out');
 check('3' in C1 && C1['3'][col('Owned')] === 'no', 'an item only read is in');
 check('5' in C1 && C1['5'][col('Wishlist')] === 'yes', 'an item only wished for is in');
@@ -153,6 +153,8 @@ check(C1['2'][col('Copies')] === '2' && C1['3'][col('Copies')] === '0', 'copies'
 check(C1['3'][col('Read')] === 'yes' && C1['3'][col('Finished reading')] === '2026-01-02', 'a novel has yes and its date');
 check(C1['1'][col('Read')] === '' && C1['1'][col('Finished reading')] === '', 'a statue has empty read columns');
 check(C1['3'][col('Series')] === "Assassin's Creed (novels)" && C1['1'][col('Series')] === '', 'series, or empty');
+check(C1['1'][col('Maker')] === 'PureArts' && C1['3'][col('Maker')] === 'Penguin Books' && S1['3'][col('Maker')] === 'Penguin Books', 'the maker, publishers too');
+check(C1['2'][col('Maker')] === '' && C1['2'][col('Type')] === 'Replica' && C1['2'][col('Owned')] === 'yes', 'no maker is an empty cell, and the cells after it stay in their columns', C1['2']);
 check(C1['1'][col('Notes')].includes('=SUM') && !comma.includes('\n\'=SUM'), 'a formula on a later line of a note is left alone');
 check(C1['1'][col('Year')] === '2008' && C1['1'][col('ID')] === '1', 'id and year are numbers');
 check(C.buildCSV(ITEMS, getData, 'nonsense') === comma, 'an unknown format falls back to commas');

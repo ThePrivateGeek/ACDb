@@ -38,7 +38,7 @@
         comma: { delimiter: ',', decimal: '.' },
         semicolon: { delimiter: ';', decimal: ',' }
     };
-    const CSV_COLUMNS = ['ID', 'Name', 'Game', 'Year', 'Category', 'Type', 'Series', 'Owned', 'Wishlist',
+    const CSV_COLUMNS = ['ID', 'Name', 'Game', 'Year', 'Category', 'Type', 'Maker', 'Series', 'Owned', 'Wishlist',
         'Copies', 'Condition', 'Original box', 'Price paid', 'Acquired', 'Read', 'Finished reading', 'Notes'];
 
     // One cell. Text that a spreadsheet would run as a formula (it starts
@@ -73,7 +73,7 @@
             if (!hasAnyData(data)) return;
             const readable = A.isReadable(item);
             rows.push([
-                item.id, item.name, item.game, item.year, item.category, item.type, item.series || '',
+                item.id, item.name, item.game, item.year, item.category, item.type, item.maker || '', item.series || '',
                 yesNo(data.owned), yesNo(data.wishlist), data.copies || 0,
                 A.formatCondition(data.condition || ''), yesNo(data.hasBox),
                 csvPrice(data.pricePaid, decimal), data.acquiredDate || '',

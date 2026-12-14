@@ -77,6 +77,10 @@ CATEGORY_PLURALS = {
 # Categories whose plural isn't a countable noun ("9 official music"):
 # their introduction counts "items" instead
 UNCOUNTABLE = {"Music", "Drinkware", "Home Decor", "Jewelry & Accessories", "Tech & Gadgets"}
+# What an item's "maker" is called, by category: a book's is its publisher,
+# a record's its label. The same rule as makerLabel() in js/utils.js; change both.
+PUBLISHER_CATEGORIES = {"Novel", "Comic Book", "Art & Reference"}
+LABEL_CATEGORIES = {"Music"}
 # The two game values that aren't games: (short title, page heading)
 GAME_TITLES = {
     "General": ("General merchandise", "Assassin's Creed general merchandise"),
@@ -351,6 +355,10 @@ def item_page(item, ctx):
     ]
     if item["type"] != category:
         facts.append(("Type", esc(item["type"])))
+    if item.get("maker"):
+        label = ("Publisher" if category in PUBLISHER_CATEGORIES
+                 else "Label" if category in LABEL_CATEGORIES else "Maker")
+        facts.append((label, esc(item["maker"])))
     if item.get("series"):
         facts.append(("Series", esc(item["series"])))
     facts.append(("ACDb id", f'<span class="badge badge-plain item-id">#{item["id"]}</span>'))
