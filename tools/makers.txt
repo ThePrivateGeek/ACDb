@@ -10,7 +10,8 @@
 #   even where an item's name spells it differently.
 # - A collaboration takes the brand named first: Coarse x Ubi Workshop is
 #   Coarse. Something sold or given out under Ubisoft's own name is Ubisoft,
-#   whoever made it.
+#   whoever made it; so is what came with Ubisoft's own editions, bundles
+#   and pre-orders, when a source or the item itself shows that it did.
 # - A book takes the publisher of the edition the entry describes: a
 #   translation is its own publisher's, not the original's. A novel whose
 #   entry describes no one edition takes the publisher of the first edition
@@ -24,6 +25,17 @@
 #
 # The item card says "Publisher" on books and comics, "Label" on music and
 # "Maker" on everything else; the field is "maker" for all of them.
+#
+# Items without a maker (8 on 15 Dec 2026). Each was looked up and nothing
+# confirms one, so they stay empty until a box, a page or a record turns up:
+# - made for Ubisoft's developers or the press, with no maker recorded: the
+#   two developer's busts (ids 467, 468), the tomahawk press kit (469) and
+#   the Syndicate power bank (363)
+# - retailer bonuses and promo items no source names a maker for: the Best
+#   Buy coin (455), the Qisahn statuette (589), the AC III bracelet (611)
+# - a shop's licensed item whose maker isn't named: the Hot Topic pocket
+#   watch (730)
+20th Century Fox
 404 Éditions
 Abrams Books
 ABYstyle
@@ -31,6 +43,7 @@ Accutime
 Aconyte Books
 Art4Fans
 Attakus
+Beijing United Publishing
 BIXLER
 Blend Cota Studios
 Bona Fide Studio
@@ -55,7 +68,9 @@ Good Smile Company
 GravaStar
 GUNNAR
 Hachette
+harmonia mundi
 Hot Toys
+Ikon Collectables
 Insight Editions
 Iron Studios
 Jazwares
@@ -80,6 +95,8 @@ Neamedia Icons
 NECA
 Nemesis Now
 Numskull
+Penguin Books
+Penny Arcade
 Piggyback
 Prima Games
 PureArts
@@ -100,6 +117,7 @@ UbiWorkshop
 Unimax
 Unsolved Hunts
 VIZ Media
+Welbeck
 WildStorm
 Winning Moves
 WISEBLOCK

@@ -40,7 +40,7 @@ ACDb (Assassin's Creed Collector's Database) is a fan-made, solo-maintained stat
 - **Field values must match:**
   - `game` values must match `SHORT_GAME_NAMES` in `js/app.js`.
   - Categories must match the Category list in `.github/ISSUE_TEMPLATE/missing-item.yml`. The validator reads its categories from there ("Not sure" isn't one), so a new category goes into that form first, and its list-page name into `CATEGORY_PLURALS` in `tools/build-item-pages.py`.
-- **Makers** (`maker`, optional; being filled in, in batches the owner reviews):
+- **Makers** (`maker`: every new item gets one, unless nothing confirms it):
   - The value must be a name in `tools/makers.txt`, spelled as it is there. A new maker goes into that list first. The rules for choosing one are at the top of that file.
   - Never a guess: an item whose maker can't be confirmed has no `maker`.
   - Write makers with `tools/apply-makers.py`, not by hand; a new item's entry takes its `maker` line straight before `"type"`.

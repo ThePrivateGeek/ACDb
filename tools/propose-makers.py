@@ -218,8 +218,16 @@ def originals(text, named):
     return out
 
 
+# Items already looked up with nothing to confirm a maker (the record is in
+# tools/makers.txt). They are never proposed again from their text or type:
+# id 467's type says Ubicollectibles and nothing else does.
+LOOKED_UP = {363, 455, 467, 468, 469, 589, 611, 730}
+
+
 def propose(item):
     """(tier, maker or "", why) for one item."""
+    if item["id"] in LOOKED_UP:
+        return "D", "", "looked up on 15 Dec 2026: nothing confirms a maker (see tools/makers.txt)"
     name, kind = re.sub(EXCLUSIVE, "", item["name"]), item["type"]
     text = item["description"] + " " + item["contents"]
     in_name, in_text = find(name), find(text)

@@ -19,6 +19,7 @@ const AC_DATABASE = [
     "category": "Statue",
     "description": "Assassin's Creed Limited Collector's Edition Statue.",
     "contents": "Statue of Altair Ibn-La'Ahad",
+    "maker": "Ubisoft",
     "type": "Statue",
     "characters": [2]
   },
@@ -30,6 +31,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Hardcover art book offered as a pre-order bonus through EB Games/GameStop for the original Assassin's Creed.",
     "contents": "Hardcover art book with concept art",
+    "maker": "Ubisoft",
     "type": "Art Book"
   },
   {
@@ -1395,6 +1397,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Updated edition with 120 additional pages covering Assassin's Creed III and Assassin's Creed: The Chain.",
     "contents": "Updated hardcover encyclopedia with additional 120 pages",
+    "maker": "UbiWorkshop",
     "type": "Art Book"
   },
   {
@@ -1405,6 +1408,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Final updated edition incorporating information from Assassin's Creed IV: Black Flag and Assassin's Creed: Brahman.",
     "contents": "Updated hardcover encyclopedia",
+    "maker": "UbiWorkshop",
     "type": "Art Book"
   },
   {
@@ -2292,6 +2296,7 @@ const AC_DATABASE = [
     "category": "Steelbook",
     "description": "Steelbook Blu-ray edition of the Assassin's Creed movie featuring Callum Lynch in a free fall pose.",
     "contents": "Blu-ray film in steelbook case",
+    "maker": "20th Century Fox",
     "type": "Steelbook",
     "characters": [57]
   },
@@ -2384,6 +2389,7 @@ const AC_DATABASE = [
     "category": "Novel",
     "description": "Novelization of Ezio Auditore's origin story in Renaissance Italy, covering his transformation from a Florentine nobleman's son into a Master Assassin. By Oliver Bowden.",
     "contents": "Paperback novel",
+    "maker": "Penguin Books",
     "type": "Novel",
     "series": "Oliver Bowden Novels",
     "characters": [1, 4, 5, 10, 9, 11, 8, 91, 97, 12, 95, 93, 94, 92, 90, 98, 96, 89, 257, 24]
@@ -2396,6 +2402,7 @@ const AC_DATABASE = [
     "category": "Novel",
     "description": "Continues Ezio's story as he travels to Rome to confront Cesare Borgia and rebuilds the Assassin Brotherhood. By Oliver Bowden.",
     "contents": "Paperback novel",
+    "maker": "Penguin Books",
     "type": "Novel",
     "series": "Oliver Bowden Novels",
     "characters": [1, 6, 9, 12, 4, 7, 8, 5, 95, 96, 10]
@@ -2408,6 +2415,7 @@ const AC_DATABASE = [
     "category": "Novel",
     "description": "The full life story of Altair Ibn-La'Ahad, framed as Niccolo Polo's account, covering events from the first game and beyond through Altair's later years. By Oliver Bowden.",
     "contents": "Paperback novel",
+    "maker": "Penguin Books",
     "type": "Novel",
     "series": "Oliver Bowden Novels",
     "characters": [2, 84, 88, 87, 86, 85, 209, 195, 210, 202]
@@ -2420,6 +2428,7 @@ const AC_DATABASE = [
     "category": "Novel",
     "description": "Novelization of an aging Ezio's journey to Constantinople to uncover Altair's secrets hidden beneath Masyaf, navigating Ottoman-era political intrigue. By Oliver Bowden.",
     "contents": "Paperback novel",
+    "maker": "Penguin Books",
     "type": "Novel",
     "series": "Oliver Bowden Novels",
     "characters": [1, 13, 2, 99, 100, 101, 102, 42, 12, 243, 244, 159]
@@ -2432,6 +2441,7 @@ const AC_DATABASE = [
     "category": "Novel",
     "description": "Told partly through Haytham Kenway's journal, this novel explores the Kenway family saga, offering a Templar perspective on the events of AC III. By Oliver Bowden.",
     "contents": "Paperback novel",
+    "maker": "Penguin Books",
     "type": "Novel",
     "series": "Oliver Bowden Novels",
     "characters": [15, 113, 246, 16, 22, 14, 260, 112, 117, 23, 114, 116]
@@ -2444,6 +2454,7 @@ const AC_DATABASE = [
     "category": "Novel",
     "description": "Novelization of Edward Kenway's pirate adventures in the Caribbean during the Golden Age of Piracy. By Oliver Bowden.",
     "contents": "Paperback novel",
+    "maker": "Penguin Books",
     "type": "Novel",
     "series": "Oliver Bowden Novels",
     "characters": [14, 21, 105, 103, 109, 18, 245, 107, 110, 104, 106, 111, 108, 196, 246]
@@ -2456,6 +2467,7 @@ const AC_DATABASE = [
     "category": "Novel",
     "description": "Follows Arno Dorian during the French Revolution as he joins the Assassin Brotherhood and pursues those responsible for his adoptive father's murder. By Oliver Bowden.",
     "contents": "Paperback novel",
+    "maker": "Penguin Books",
     "type": "Novel",
     "series": "Oliver Bowden Novels",
     "characters": [37, 36, 130, 127, 129]
@@ -2468,6 +2480,7 @@ const AC_DATABASE = [
     "category": "Novel",
     "description": "A prequel/companion to Syndicate set in Victorian London, following Assassin Henry Green and events leading up to the arrival of Jacob and Evie Frye. By Oliver Bowden.",
     "contents": "Paperback novel",
+    "maker": "Penguin Books",
     "type": "Novel",
     "series": "Oliver Bowden Novels",
     "characters": [41, 154, 144, 39, 38, 43, 40, 140, 155]
@@ -2480,6 +2493,7 @@ const AC_DATABASE = [
     "category": "Novel",
     "description": "Abstergo employee Simon Hathaway relives the memories of Joan of Arc's companion-at-arms, exploring the role of a Sword of Eden in the Hundred Years' War. By Christie Golden.",
     "contents": "Paperback novel",
+    "maker": "Penguin Books",
     "type": "Novel",
     "characters": [75, 158, 157]
   },
@@ -2491,6 +2505,7 @@ const AC_DATABASE = [
     "category": "Novel",
     "description": "Abstergo employee Simon Hathaway relives the memories of Joan of Arc's companion-at-arms, exploring the role of a Sword of Eden in the Hundred Years' War. By Christie Golden.",
     "contents": "Premium hardcover edition features exclusive art sketches and behind the scenes interviews, as well as a special code to unlock Assassin's Creed rewards through Ubisoft Club's loyalty program.",
+    "maker": "Ubisoft",
     "type": "Novel",
     "collects": [214],
     "characters": [75, 158, 157]
@@ -2503,6 +2518,7 @@ const AC_DATABASE = [
     "category": "Novel",
     "description": "YA novel. Teenagers are recruited by Assassins and Templars to use the Animus, reliving ancestors' memories during the 1863 New York City draft riots to find a Piece of Eden. By Matthew Kirby.",
     "contents": "Paperback novel",
+    "maker": "Scholastic",
     "type": "Novel",
     "series": "Assassin's Creed: Last Descendants",
     "characters": [76, 77, 73, 235, 158]
@@ -2515,6 +2531,7 @@ const AC_DATABASE = [
     "category": "Novel",
     "description": "YA novel. The young protagonists are sent into memories from the time of the Mongol Empire, searching for a prong of the Trident of Eden. By Matthew Kirby.",
     "contents": "Paperback novel",
+    "maker": "Scholastic",
     "type": "Novel",
     "series": "Assassin's Creed: Last Descendants",
     "characters": [76, 77, 235, 158, 51]
@@ -2527,6 +2544,7 @@ const AC_DATABASE = [
     "category": "Novel",
     "description": "YA novel. The conclusion of the trilogy, where the teens must locate the final prong of the Trident of Eden across multiple historical eras. By Matthew Kirby.",
     "contents": "Paperback novel",
+    "maker": "Scholastic",
     "type": "Novel",
     "series": "Assassin's Creed: Last Descendants",
     "characters": [76, 77, 235, 158, 24]
@@ -2539,6 +2557,7 @@ const AC_DATABASE = [
     "category": "Novel",
     "description": "A prequel to AC Origins, following a young Bayek in ancient Egypt as he trains to become a Medjay and the events that shaped him before the game's story. By Oliver Bowden.",
     "contents": "Paperback novel",
+    "maker": "Penguin Books",
     "type": "Novel",
     "series": "Oliver Bowden Novels",
     "characters": [26, 27]
@@ -2551,6 +2570,7 @@ const AC_DATABASE = [
     "category": "Novel",
     "description": "Novelization following the Eagle Bearer during the Peloponnesian War in ancient Greece, uncovering the Cult of Kosmos and her family's legacy. By Gordon Doherty.",
     "contents": "Paperback novel",
+    "maker": "Penguin Books",
     "type": "Novel",
     "characters": [30, 31, 173, 174, 175, 181, 176, 259, 177, 180, 179, 178, 204]
   },
@@ -2562,6 +2582,7 @@ const AC_DATABASE = [
     "category": "Novel",
     "description": "Geirmund's Saga is a tie-in novel to Assassin's Creed Valhalla. Follows Norse warrior Geirmund Hel-hide during the Viking invasion of England, offering a parallel story to the game's events. By Matthew Kirby.",
     "contents": "Paperback novel",
+    "maker": "Penguin Books",
     "type": "Novel",
     "characters": [80, 32, 186, 187, 191, 56, 190, 183]
   },
@@ -2573,6 +2594,7 @@ const AC_DATABASE = [
     "category": "Novel",
     "description": "Follows Shao Jun as she returns to Ming Dynasty China to rebuild the Brotherhood after training with Ezio Auditore in Italy. By Yan Leisheng.",
     "contents": "Paperback novel",
+    "maker": "Aconyte Books",
     "type": "Novel",
     "series": "Yan Leisheng Shao Jun Novels",
     "characters": [42]
@@ -2585,6 +2607,7 @@ const AC_DATABASE = [
     "category": "Novel",
     "description": "Continues Shao Jun's story as she pursues the eunuch Zhang Yong from the Ming coast to the Mongolian frontier in 1530. By Yan Leisheng.",
     "contents": "Paperback novel",
+    "maker": "Aconyte Books",
     "type": "Novel",
     "series": "Yan Leisheng Shao Jun Novels",
     "characters": [42]
@@ -2609,6 +2632,7 @@ const AC_DATABASE = [
     "category": "Novel",
     "description": "Follows acrobat Pierrette Arnaud and Assassin Simeon Price from London to Paris between 1851 and 1862, as they protect Ada Lovelace's Engine of History from the Templar-allied Magus. First book of The Engine of History. By Kate Heartfield.",
     "contents": "Paperback novel",
+    "maker": "Aconyte Books",
     "type": "Novel",
     "series": "Assassin's Creed: The Engine of History",
     "characters": [78, 79]
@@ -2621,6 +2645,7 @@ const AC_DATABASE = [
     "category": "Novel",
     "description": "Sword of the White Horse is a tie-in novel and sequel to Assassin's Creed Valhalla. Follows Niamh, a blind Norse-Gaelic woman and Hidden One, in the court of King Alfred's Wessex, as she protects a sacred artifact. By Elsa Sjunneson.",
     "contents": "Paperback novel",
+    "maker": "Aconyte Books",
     "type": "Novel",
     "characters": [81, 56, 191, 32]
   },
@@ -2632,6 +2657,7 @@ const AC_DATABASE = [
     "category": "Novel",
     "description": "Constantinople, 867 - A murderous plot is afoot. Assisted by the Order of the Ancients, the emperor schemes to assassinate his son and throw the city into chaos. In response, the Hidden Ones have dispatched Assassin acolyte Hytham to join his mentor, Basim Ibn Ishaq, to infiltrate the palace and foil the emperor's plan. But that is not his only mission... Hytham's brotherhood have entrusted him with uncovering where Basim's true loyalties lie and whether the master Assassin's personal obsessions outweigh his sense of duty. For Hytham to succeed, he must tread carefully, for Constantinople is a city of shadows, and danger hides in all of them.. By Jaleigh Johnson.",
     "contents": "Paperback novel",
+    "maker": "Aconyte Books",
     "type": "Novel",
     "characters": [56, 34]
   },
@@ -2643,6 +2669,7 @@ const AC_DATABASE = [
     "category": "Novel",
     "description": "Master Assassin Roshan's past is revealed as she joins a hunt along the Silk Road for a powerful lost artifact. A prequel companion to AC Mirage. By Maria Lewis.",
     "contents": "Paperback novel",
+    "maker": "Aconyte Books",
     "type": "Novel",
     "characters": [35, 133]
   },
@@ -2654,6 +2681,7 @@ const AC_DATABASE = [
     "category": "Novel",
     "description": "Set during the Boshin War in Japan, this novel follows characters caught between Assassins and Templars in the twilight of the samurai era. By Olivier Gay.",
     "contents": "Paperback novel",
+    "maker": "Titan Books",
     "type": "Novel",
     "series": "Assassin's Creed: Fragments"
   },
@@ -2665,6 +2693,7 @@ const AC_DATABASE = [
     "category": "Novel",
     "description": "Set in the Scottish Highlands, this Fragments novel follows characters caught in the Assassin-Templar conflict. By Alain T. Puyssegur.",
     "contents": "Paperback novel",
+    "maker": "Titan Books",
     "type": "Novel",
     "series": "Assassin's Creed: Fragments"
   },
@@ -2676,6 +2705,7 @@ const AC_DATABASE = [
     "category": "Novel",
     "description": "Interactive gamebook (choose-your-own-adventure) where the reader takes on the role of an Assassin on a mission along the Silk Road. French language only ('Le Livre dont vous etes l'Assassin'). By Mathieu Rivero.",
     "contents": "Interactive gamebook (French language only)",
+    "maker": "Hachette",
     "type": "Gamebook",
     "characters": [34, 56]
   },
@@ -2687,6 +2717,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "An exciting journey through history in which you must solve a series of puzzles and mysteries to save humanity and foil a malevolent Isu plot. Written by real-life escape-room creator James Hamer-Morton.",
     "contents": "Paperback puzzle book (224 pages)",
+    "maker": "Welbeck",
     "type": "Gamebook"
   },
   {
@@ -2708,6 +2739,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "A deluxe edition hardcover that celebrates fifteen years of the iconic video game saga. Features an exclusive cover, a protective slipcase, and a folio containing two gallery-quality lithograph prints. Written by Alex Calvin, it offers an insider's look at the genesis and creation of the award-winning franchise.",
     "contents": "Hardcover book (240 pages), protective slipcase, folio with two lithograph prints",
+    "maker": "Dark Horse",
     "type": "Art Book"
   },
   {
@@ -2718,6 +2750,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "An exclusive bundle honoring the fifteenth anniversary of Assassin's Creed. It features a sleek 240-page Ultimate Edition hardcover artbook with gold gilded pages and a satin ribbon marker, exploring the genesis of the franchise with gorgeous art and detailed interviews. Limited to just 1000 units.",
     "contents": "240-page hardcover art book, gold foil clamshell case, double-sided collector's coin (Brotherhood Crest/Apple of Eden), exclusive metal art plate, and a portfolio with two gallery-quality lithograph prints.",
+    "maker": "Dark Horse",
     "type": "Art Book"
   },
   {
@@ -3948,6 +3981,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Volume 1 of the Assassin's Creed: Dynasty series. In the 14th year of the Tianbao Era (CE 755) An Lushan, a military governor with ties to the Knights Templar, leads his elite corps to rebel against the Tang Dynasty, and the ill-prepared Tang empire falters under the threat. The two capitals Luoyang and Chang'an fall and China falls under the oppression of the cruel An Lushan. As the Tang dynasty starts to crumble, Li E, a shady Assassin trained by the Hidden Ones in the far West, teams up with Tang loyalists to turn the tide and save both the dynasty and the country from this crisis.",
     "contents": "Paperback manhua",
+    "maker": "Tokyopop",
     "type": "Manga",
     "series": "Assassin's Creed: Dynasty",
     "read": "18/AC Dynasty (1) 2022",
@@ -3961,6 +3995,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Volume 2 of the Assassin's Creed: Dynasty series. In the 14th year of the Tianbao Era (CE 755) An Lushan, a military governor with ties to the Knights Templar, leads his elite corps to rebel against the Tang Dynasty, and the ill-prepared Tang empire falters under the threat. The two capitals Luoyang and Chang'an fall and China falls under the oppression of the cruel An Lushan. As the Tang dynasty starts to crumble, Li E, a shady Assassin trained by the Hidden Ones in the far West, teams up with Tang loyalists to turn the tide and save both the dynasty and the country from this crisis.",
     "contents": "Paperback manhua",
+    "maker": "Tokyopop",
     "type": "Manga",
     "series": "Assassin's Creed: Dynasty",
     "read": "18/AC Dynasty (2) 2022",
@@ -3974,6 +4009,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Volume 3 of the Assassin's Creed: Dynasty series. In the 14th year of the Tianbao Era (CE 755) An Lushan, a military governor with ties to the Knights Templar, leads his elite corps to rebel against the Tang Dynasty, and the ill-prepared Tang empire falters under the threat. The two capitals Luoyang and Chang'an fall and China falls under the oppression of the cruel An Lushan. As the Tang dynasty starts to crumble, Li E, a shady Assassin trained by the Hidden Ones in the far West, teams up with Tang loyalists to turn the tide and save both the dynasty and the country from this crisis.",
     "contents": "Paperback manhua",
+    "maker": "Tokyopop",
     "type": "Manga",
     "series": "Assassin's Creed: Dynasty",
     "read": "18/AC Dynasty (3) 2022",
@@ -3987,6 +4023,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Volume 4 of the Assassin's Creed: Dynasty series. In the 14th year of the Tianbao Era (CE 755) An Lushan, a military governor with ties to the Knights Templar, leads his elite corps to rebel against the Tang Dynasty, and the ill-prepared Tang empire falters under the threat. The two capitals Luoyang and Chang'an fall and China falls under the oppression of the cruel An Lushan. As the Tang dynasty starts to crumble, Li E, a shady Assassin trained by the Hidden Ones in the far West, teams up with Tang loyalists to turn the tide and save both the dynasty and the country from this crisis.",
     "contents": "Paperback manhua",
+    "maker": "Tokyopop",
     "type": "Manga",
     "series": "Assassin's Creed: Dynasty",
     "read": "18/AC Dynasty (4) 2022",
@@ -4000,6 +4037,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Volume 5 of the Assassin's Creed: Dynasty series. In the 14th year of the Tianbao Era (CE 755) An Lushan, a military governor with ties to the Knights Templar, leads his elite corps to rebel against the Tang Dynasty, and the ill-prepared Tang empire falters under the threat. The two capitals Luoyang and Chang'an fall and China falls under the oppression of the cruel An Lushan. As the Tang dynasty starts to crumble, Li E, a shady Assassin trained by the Hidden Ones in the far West, teams up with Tang loyalists to turn the tide and save both the dynasty and the country from this crisis.",
     "contents": "Paperback manhua",
+    "maker": "Tokyopop",
     "type": "Manga",
     "series": "Assassin's Creed: Dynasty",
     "read": "18/AC Dynasty (5) 2022",
@@ -4026,6 +4064,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "In the 14th year of the Tianbao Era (CE 755) An Lushan, a military governor with ties to the Knights Templar, leads his elite corps to rebel against the Tang Dynasty, and the ill-prepared Tang empire falters under the threat. The two capitals Luoyang and Chang'an fall and China falls under the oppression of the cruel An Lushan.",
     "contents": "Volumes 1-5 of the Assassin's Creed: Dynasty series collected in a box set",
+    "maker": "Tokyopop",
     "type": "Manga",
     "series": "Assassin's Creed: Dynasty",
     "collects": [323, 324, 325, 326, 327],
@@ -4189,6 +4228,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Set in the Assassin's Creed universe, it tells the story of Arbaaz Mir, a member of the Indian Brotherhood of Assassins during the 19th century, who fights the increasing influence and occupation of the East India Company while also clashing with the Assassins' longtime enemies, the Templar Order.",
     "contents": "Standalone graphic novel",
+    "maker": "UbiWorkshop",
     "type": "Graphic Novel",
     "read": "03. 04/04 AC Brahman 2013",
     "characters": [43, 242, 155, 55]
@@ -4939,6 +4979,7 @@ const AC_DATABASE = [
     "category": "Music",
     "description": "Standard edition of The Piano Collection: 10 themes from across the series played by Nicolas Horvath on a 1928 Steinway Model A once owned by Nadia Boulanger, from the collection of the Musée de la musique in Paris, recorded at the Philharmonie de Paris in September 2025. Arranged for solo piano by Julie Lamontagne. Side A: Ezio's Family, Paris Suite, Florence Suite, Wessex Suite and Revelations; side B: Boston Suite, Black Flag, Unity, Baghdad Suite and America, with music by Jesper Kyd, Lorne Balfe, Brian Tyler, Chris Tilton, Sarah Schachner, Brendan Angelides and Sherine Tohamy. Harmonia Mundi HMM 335395, released on 22 May 2026 (EAN 3149020957318). A Deluxe Edition 2LP with 19 tracks followed in June 2026.",
     "contents": "One 180 g black vinyl LP (10 tracks, 41 minutes)",
+    "maker": "harmonia mundi",
     "type": "Vinyl Soundtrack"
   },
   {
@@ -5017,6 +5058,7 @@ const AC_DATABASE = [
     "category": "Novel",
     "description": "Official novelization of the 2016 Assassin's Creed film starring Michael Fassbender. Follows Callum Lynch as he relives the memories of his ancestor Aguilar during the Spanish Inquisition.",
     "contents": "Paperback novel",
+    "maker": "Penguin Books",
     "type": "Novel",
     "characters": [57, 58, 192, 157, 59, 193, 261, 199, 211, 212, 213, 214, 194, 42, 99, 196]
   },
@@ -5297,6 +5339,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Assassin's Creed: Into the Animus tells the full story behind the filmmaking journey, from the in-depth research into the horrors of the Spanish Inquisition to the intense shooting process in present-day Spain. Featuring the vivid concept art that helped bring the film to life, this deluxe volume also includes comprehensive imagery of the Assassins' signature weapons, behind-the-scenes details on the creation of the Animus, and photography of the death-defying stunts that are a hallmark of the franchise.",
     "contents": "Hardcover book, removable artifacts such as parkour stunt schematics and Callum Lynch's Animus Report",
+    "maker": "Insight Editions",
     "type": "Companion Book"
   },
   {
@@ -5495,6 +5538,7 @@ const AC_DATABASE = [
     "category": "Collector's Edition",
     "description": "Exclusive limited edition Blu-ray/DVD of the 2016 Assassin's Creed film, bundled with a collectible Hidden Dagger arm sleeve replica.",
     "contents": "Limited edition Blu-ray/DVD, Hidden Dagger arm sleeve replica",
+    "maker": "20th Century Fox",
     "type": "Collector's Edition"
   },
   {
@@ -5526,6 +5570,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "A non-canonical, sixteen-page graphic novel that was included as promotional material in the Limited Edition of Assassin's Creed and later distributed to EB Games store managers in 2007 to promote the game. The story served as a prelude to the game and introduced its protagonists by telling overlapping stories of the Levantine Assassin Altaïr Ibn-La'Ahad during the Third Crusade and Desmond Miles in 2012.",
     "contents": "Sixteen-page graphic novel",
+    "maker": "Ubisoft",
     "type": "Graphic Novel",
     "read": "00/AC1 2007",
     "characters": [2, 3]
@@ -5538,6 +5583,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Assassin's Creed is a non-canonical eight-page comic by Michael \"Gabe\" Krahulik and Jerry \"Tycho Brahe\" Holkins of Penny Arcade, a website focused on video game culture. Originally published online on 1 August 2007, it was included as promotional material in pre-ordered Limited Edition steelboxes of the game Assassin's Creed and follows its protagonist, Altaïr Ibn-La'Ahad, on one of his missions in Acre.",
     "contents": "Eight-page comic",
+    "maker": "Penny Arcade",
     "type": "Comic Book",
     "read": "00/AC1 webcomic 2007",
     "characters": [2]
@@ -5575,6 +5621,7 @@ const AC_DATABASE = [
     "category": "Comic Book",
     "description": "Caught in a secret war between the Templar Order and the Assassin Brotherhood, feudal Japan becomes a battleground for Assassins and shinobi alike!\n\nThrough its devious machinations, the Templar Order has increased its influence all over Japan, but hope has come to Iga. An Assassin and his young apprentice have come to the birthplace of ninjutsu seeking aid from legendary shinobi like Hattori Hanzo and Momochi Sandayu in their fight for justice.\n\nThere is one way to stem the tide of the Templars: one must live in the darkness but serve the light. Assassin’s Creed Shadows: Tales of Iga is the story of the ninja who protect Japan.",
     "contents": "192 pages manga",
+    "maker": "VIZ Media",
     "type": "Manga",
     "series": "Assassin's Creed Shadows: Tales of Iga",
     "characters": [228, 200, 229, 201]
@@ -5702,6 +5749,7 @@ const AC_DATABASE = [
     "category": "Jewelry & Accessories",
     "description": "A pendant came as a pre-order bonus given out to the first 10,000 Gold Editions of Assassin's Creed Odyssey in Italy.",
     "contents": "A silver pendant hung on a black leather cord",
+    "maker": "Ubisoft",
     "type": "Jewelry"
   },
   {
@@ -7115,6 +7163,7 @@ const AC_DATABASE = [
     "category": "Art & Reference",
     "description": "Press-only variant of the Second Edition Encyclopedia distributed at E3 2012. Features a unique silver cover and an additional 16-page section previewing Assassin's Creed III, with an exclusive foreword by Creative Director Alex Hutchinson. Handed out at E3 in a branded cloth bag alongside a promotional card for Assassin's Creed: Recollection. Extremely limited press giveaway.",
     "contents": "Hardcover encyclopedia (silver cover) with exclusive 16-page AC III preview, branded cloth bag, AC: Recollection promo card",
+    "maker": "UbiWorkshop",
     "type": "Art Book"
   },
   {
@@ -7292,6 +7341,7 @@ const AC_DATABASE = [
     "category": "Jewelry & Accessories",
     "description": "Officially licensed men's fragrance launched exclusively in Brazil by Ubisoft Brasil in partnership with Swiss perfumery Firmenich. Top notes of lavender, Sicilian lemon, absinthe, and Sichuan pepper; heart of jasmine, cinnamon, rose, and Indonesian ylang; base of coffee, leather, cumaru, agarwood, and gaiac. 50ml bottle in a Saverglass 'Jeans' flacon. Released 4 October 2015 at R$149. Brazil exclusive; production discontinued.",
     "contents": "50ml fragrance bottle and packaging (Brazil exclusive, discontinued)",
+    "maker": "Ubisoft",
     "type": "Fragrance"
   },
   {
@@ -7392,6 +7442,7 @@ const AC_DATABASE = [
     "category": "Board & Card Games",
     "description": "Assassin's Creed Revelations Playing Cards. Special promo. Featuring 12 different characters from Assassin's Creed Revelations.",
     "contents": "One playing cards deck",
+    "maker": "Ubisoft",
     "type": "Card Game"
   },
   {
@@ -7402,6 +7453,7 @@ const AC_DATABASE = [
     "category": "Tech & Gadgets",
     "description": "Promotional Assassin's Creed III Axe USB stick - 4GB",
     "contents": "Promotional Assassin's Creed III Axe USB stick - 4GB",
+    "maker": "Ubisoft",
     "type": "USB Stick"
   },
   {
@@ -7540,6 +7592,7 @@ const AC_DATABASE = [
     "category": "Board & Card Games",
     "description": "Assassin's Creed Revelations Playing Cards, light colour variant. Special promo. Featuring 12 different characters from Assassin's Creed Revelations.",
     "contents": "One playing cards deck",
+    "maker": "Ubisoft",
     "type": "Card Game"
   },
   {
@@ -8217,6 +8270,7 @@ const AC_DATABASE = [
     "category": "Replica/Prop",
     "description": "Officially licensed replica of Connor's tomahawk from Assassin's Creed III, its shape and colours taken from Ubisoft's game files. The blade and haft are PU latex over a fibreglass core, which gives it a realistic weight while staying soft. The haft has a red-banded collar, yellow cord wrapping and a hanging moulded feather on red beads. About 50 cm (19.7 inches) long. Sold by Jinx, which opened pre-orders at $44.99 in September 2012 ahead of the game's launch, and later also stocked by ThinkGeek, Entertainment Earth and, in the UK, Forbidden Planet.",
     "contents": "Latex tomahawk replica with fibreglass core",
+    "maker": "Ikon Collectables",
     "type": "Replica/Prop",
     "characters": [16]
   },
@@ -8831,6 +8885,7 @@ const AC_DATABASE = [
     "category": "Jewelry & Accessories",
     "description": "Replica of Arno Dorian's pocket watch from Assassin's Creed Unity, made for Ubisoft and sold only with the game in the Pocket Watch Bundle, an Amazon exclusive in the UK, Germany and France released on 13 November 2014 (£69.99 in the UK). The bundle also unlocked the Chemical Revolution mission and the Parade Pistol in the game. The hunter case is zinc alloy with an antique silver finish, and its lid is engraved with the Assassin crest inside baroque scrollwork and lined with red fabric. The skeleton dial shows the gears behind copper Roman numerals, and the watch hangs from a chain with a T-bar. It came in a black box with the Unity crest in silver.",
     "contents": "Pocket watch on a chain, black presentation box",
+    "maker": "Ubisoft",
     "type": "Watch",
     "characters": [36, 258]
   },
@@ -9080,6 +9135,7 @@ const AC_DATABASE = [
     "category": "Music",
     "description": "Deluxe edition of The Piano Collection: 19 themes from across the series played by Nicolas Horvath on a 1928 Steinway Model A once owned by Nadia Boulanger, from the collection of the Musée de la musique in Paris, recorded at the Philharmonie de Paris in September 2025. Arranged for solo piano by Julie Lamontagne. Music by Jesper Kyd, Lorne Balfe, Brian Tyler, Chris Tilton, Sarah Schachner, Austin Wintory, The Flight, Mike Georgiades, Brendan Angelides, Sherine Tohamy and Stephanie Economou, from Ezio's Family and the Florence, Rome, Paris, London, Boston and Iga suites to the Black Flag, Valhalla and Ragnarök suites. Two 180 g black LPs in a gold-crested gatefold sleeve with liner notes inside; sides A and B match the 10-track standard LP. Harmonia Mundi HMM 3353952, released on 26 June 2026 (EAN 3149020958520).",
     "contents": "Two 180 g black vinyl LPs (19 tracks, 82 minutes) in a gatefold sleeve with liner notes",
+    "maker": "harmonia mundi",
     "type": "Vinyl Soundtrack"
   },
   {
@@ -9102,6 +9158,7 @@ const AC_DATABASE = [
     "category": "Novel",
     "description": "Chinese novelisation of the Assassin's Creed: Dynasty manhua by Xu Xianzhe and Zhang Xiao, written by Fengdiuzi (疯丢子) and officially licensed by Ubisoft, with dozens of illustrations by the manhua's artists. In 755 An Lushan's rebellion sweeps across Hebei and Luoyang while Yang Guozhong's secret court faction, the Golden Turtle Pouch, has loyal generals executed. Li E, a crossbowman of the Anxi army taken in by the Hidden Ones after the Battle of Talas, returns to the Central Plains, fights beside the Yan family and other Tang loyalists, and is guided by the sword saint Pei Min to a hidden armoury that turns the war; Li Bai, Abe no Nakamaro and Yan Zhenqing also appear. Published as 刺客信条：王朝 in two paperback volumes by Beijing United Publishing (Lianhe Diyin imprint) in October 2024, at 99 yuan for the set (ISBN 9787559677662), with a poster and two bookmarks. Chinese language only.",
     "contents": "Two paperback volumes (Simplified Chinese, 608 pages in all), poster, two bookmarks",
+    "maker": "Beijing United Publishing",
     "type": "Novel",
     "series": "Assassin's Creed: Dynasty",
     "characters": [74, 226, 227]
