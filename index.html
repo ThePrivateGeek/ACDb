@@ -309,6 +309,7 @@
             </div>
         </div>
         <div class="stats-panel" id="statsPanel">
+            <!-- Row 1, how complete the collection is: bars of owned (or read) of total -->
             <div class="stats-grid">
                 <div class="stats-section">
                     <h4 class="section-head">By Game</h4>
@@ -319,17 +320,22 @@
                     <div class="stats-bars" id="statsByCategory"></div>
                 </div>
                 <div class="stats-section">
-                    <h4 class="section-head">Condition Breakdown</h4>
-                    <div class="stats-bars" id="statsByCondition"></div>
+                    <h4 class="section-head">By maker</h4>
+                    <div class="stats-bars" id="statsByMaker"></div>
                 </div>
                 <div class="stats-section">
                     <h4 class="section-head">Reading Progress</h4>
                     <div class="stats-bars" id="statsReading"></div>
                 </div>
             </div>
-            <!-- Spending (stats.js). The currency pick sits outside the redrawn
-                 list, so it keeps focus when a click redraws the panels. -->
+            <!-- Row 2, the visitor's copies and money: condition, then spending
+                 (stats.js). The currency pick sits outside the redrawn list,
+                 so it keeps focus when a click redraws the panels. -->
             <div class="stats-grid stats-grid-spending">
+                <div class="stats-section">
+                    <h4 class="section-head">Condition Breakdown</h4>
+                    <div class="stats-bars stats-figures" id="statsByCondition"></div>
+                </div>
                 <div class="stats-section">
                     <h4 class="section-head">Spending</h4>
                     <div class="stats-currency" id="statsCurrencyRow" hidden>

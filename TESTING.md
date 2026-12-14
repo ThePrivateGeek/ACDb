@@ -113,6 +113,7 @@ For simple item additions or image updates, skip to the "Data" section only.
 - [ ] Swipe works on mobile / touch simulation
 - [ ] Clicking image opens lightbox
 - [ ] Clicking category badge / type badge / game / maker / series closes the modal and filters the grid by that value (replaces existing filters)
+- [ ] The same five from the keyboard: open an item from the grid with Enter, and Tab goes Share, category, type (when shown), game, maker, series, each with the gold ring; Enter or Space on one closes the window, filters the grid and leaves focus on that item's card. A screen reader says 'Show all "Titan Comics" items, button'. Space in Notes still types a space. Over a reading order or on a profile Tab skips them (the game and series are ordinary links over a view)
 - [ ] Badges are NOT clickable in read-only modal (shared profile / leaderboard); the maker is plain text there, and in the modal opened over a reading order, a game's page or a character's page (a maker has no page to link to)
 - [ ] Character line: an item that shows a character has "Character" (one) or "Characters" (several) with gold links after the series line. The Reflections trade paperback (#302) lists six; the PureArts Animus Ezio 1/4 statue lists Ezio; the Pre-Order Art Book (#3) has no line. A link opens that character's page (also from the read-only modal on a profile)
 - [ ] Long character line: an item with more than eight characters shows the first six and a grey "Show all N" (Renaissance, #206: "Show all 19", after Ezio, Leonardo, Rodrigo Borgia, Mario, Machiavelli and Giovanni; The Secret Crusade, #208: "Show all 10"; the film novelization, #412: "Show all 15", ending with the four inmates and their four ancestors). The button shows the rest in place, disappears and moves focus to the seventh name; Tab reaches it with the gold ring and Enter works. Closing and reopening the item folds it again. An item with eight or fewer shows them all with no button (the WISEBLOCK Jackdaw Epic Warship set, #694: eight). The same in the read-only modal on a profile. The item's static page (`/item/<slug>`) always lists every character
@@ -161,12 +162,13 @@ For simple item additions or image updates, skip to the "Data" section only.
 - [ ] Sort control (% / # / Timeline segmented buttons) switches between percentage, count and game order
 - [ ] By Game — bars show owned/total with percentage, sorted correctly
 - [ ] By Category — same as above
-- [ ] Condition Breakdown — shows counts, Total Physical Items at top
+- [ ] By maker — third in the first row: one row per maker (90), "owned/total" with percentage, biggest maker first with nothing owned (Hachette 0/84). Own every Ravenforge item (7): it tops the % sort with a green "✓ 100%" and a gold bar, and no confetti fires (confetti is for games and categories). # sorts by owned count; Timeline leaves it in its last order. Clicking a row filters the collection to that maker alone (the Makers filter gets its gold edge). A long name (Beijing United Publishing) cuts off with its full name as the tooltip
+- [ ] Condition Breakdown — first in the second row; shows counts, Total Physical Items at top
 - [ ] Reading Progress — "Stories Read X/164" at top, then one bar per series plus "Standalone"; clicking a series filters to it (Standalone is not clickable)
 - [ ] 100% completion — the percentage gets a check and turns green (owned panels) or purple (Reading Progress); bars stay gold
 - [ ] Confetti fires when completing a game/category (mark last unowned item)
 - [ ] Celebration toast appears center-screen
-- [ ] A second row of three panels sits under the four: Spending, Spent by category, Collected by year. Three columns above 1024px, two at 1000px, one on phones; nothing scrolls sideways
+- [ ] Two rows of four panels: By Game, By Category, By maker, Reading Progress; then Condition Breakdown (a narrow column), Spending, Spent by category, Collected by year. Four columns above 1024px, two at 1000px, one on phones; nothing scrolls sideways. At 1200px every bar is still there (about 40px or more) and the labels cut off earlier ("Board & Card Gam…")
 - [ ] Spending: with no prices, "Add a price paid to an item to see your spending." and no currency control; Spent by category says "No prices yet"
 - [ ] Spending: Total spent, Items with a price ("7 / 8": priced of owned), Average per item and Most expensive match a hand count; the name opens the item card, Back closes it, and a long name cuts off with an ellipsis at 360px
 - [ ] An item with 3 copies and a price of 50 adds 50; a price of 0 counts as a price (and pulls the average down); an item that isn't owned adds nothing, even with a price

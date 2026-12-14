@@ -1550,21 +1550,25 @@ textarea:focus-visible {
     justify-content: space-between;
 }
 
+/* Two rows of four panels. Row 1 is completion (By Game, By Category, By
+   maker, Reading Progress): four equal columns of bars. */
 .stats-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr auto 1fr;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 1.5rem;
 }
 
-/* Spending, Spent by category, Collected by year: a second row of three.
-   Before the media queries, so they still make it two columns, then one. */
+/* Row 2 is the visitor's copies and money: Condition Breakdown, which has
+   no bars and takes only the room it needs, then Spending, Spent by category
+   and Collected by year. Before the media queries, so they still make it
+   two columns, then one. */
 .stats-grid-spending {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: auto repeat(3, minmax(0, 1fr));
     margin-top: var(--s5);
 }
 
-/* A long item name cuts off instead of widening its column */
-.stats-grid-spending > .stats-section {
+/* A long name cuts off instead of widening its column */
+.stats-section {
     min-width: 0;
 }
 
@@ -1637,6 +1641,17 @@ button.stats-bar-row {
     text-overflow: ellipsis;
 }
 
+/* Four panels across leave a narrow column below about 1400px. There the
+   label gives way so the bar keeps some room: 45% of the list's width,
+   between 96px and the 140px above (the full label is the row's tooltip) */
+.stats-bars:not(.stats-figures) {
+    container-type: inline-size;
+}
+
+.stats-bars:not(.stats-figures) .stats-bar-label {
+    width: clamp(calc(var(--s7) * 2), 45cqi, 140px);
+}
+
 .stats-bar-track {
     flex: 1;
 }
@@ -1650,9 +1665,14 @@ button.stats-bar-row {
     margin-bottom: var(--s3);
 }
 
-/* Figures without a bar (Spending) line up at the right edge */
+/* Figures without a bar (Condition Breakdown, Spending) line up at the
+   right edge, and a label is as wide as its words: no bar starts after it */
 .stats-figures .stats-bar-value {
     margin-left: auto;
+}
+
+.stats-figures .stats-bar-label {
+    width: auto;
 }
 
 /* The item name in "Most expensive"; a long one cuts off */

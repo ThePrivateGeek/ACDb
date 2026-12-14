@@ -242,6 +242,16 @@
         });
         renderBars(dom.statsByCategory, byCat, ownedByCat, null, true);
 
+        // By maker (or publisher, or label): the items that name one
+        const byMaker = {};
+        const ownedByMaker = {};
+        items.forEach(item => {
+            if (!item.maker) return;
+            byMaker[item.maker] = (byMaker[item.maker] || 0) + 1;
+            if (A.getItemData(item.id).owned) ownedByMaker[item.maker] = (ownedByMaker[item.maker] || 0) + 1;
+        });
+        renderBars(dom.statsByMaker, byMaker, ownedByMaker, null, true);
+
         // By Condition (owned items only) — simple count list + total copies
         const byCondition = {};
         let ownedCount = 0;
@@ -369,7 +379,7 @@
             row.className = 'stats-bar-row' + (clickable ? ' clickable' : '');
             if (clickable) row.dataset.label = label;
             row.innerHTML = `
-                <span class="stats-bar-label" title="${label}">${labelFn ? labelFn(label) : label}</span>
+                <span class="stats-bar-label" title="${A.escapeHTML(label)}">${A.escapeHTML(labelFn ? labelFn(label) : label)}</span>
                 <span class="progress stats-bar-track"><span class="progress-fill" style="width:${pct}%"></span></span>
                 <span class="stats-bar-value">${owned ? ownedCount + '/' + total + ' <span class="stats-bar-pct' + (pct === 100 ? ' done-' + done : '') + '">' + (pct === 100 ? '&#10003; ' : '') + pct + '%</span>' : total}</span>
             `;

@@ -154,10 +154,18 @@
         // the browse grid is hidden behind another view (profile, reading
         // order). A maker has no page to link to there, so it is plain text.
         const gridHidden = isReadOnlyOpen || isOverView;
+        // A shortcut is a button for the keyboard and screen readers too:
+        // Tab reaches it, and app.js answers Enter and Space like a click.
         [dom.modalBadge, dom.modalBadgeType, dom.modalGame, dom.modalMaker, dom.modalSeries].forEach(el => {
             el.classList.toggle('filter-link', !gridHidden);
-            if (gridHidden) el.removeAttribute('title');
-            else el.title = 'Show all "' + el.textContent + '" items';
+            if (gridHidden) {
+                ['title', 'role', 'tabindex', 'aria-label'].forEach(name => el.removeAttribute(name));
+            } else {
+                el.title = 'Show all "' + el.textContent + '" items';
+                el.setAttribute('role', 'button');
+                el.setAttribute('tabindex', '0');
+                el.setAttribute('aria-label', el.title);
+            }
         });
 
         // With no grid to filter, the game links to its page and the series to
