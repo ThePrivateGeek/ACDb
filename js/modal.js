@@ -150,30 +150,36 @@
         dom.modalReadLabel.textContent = 'Read on Internet Archive' +
             (item.readLang ? ` (${item.readLang.charAt(0).toUpperCase()}${item.readLang.slice(1)})` : '');
 
-        // Category/type/game/maker/series act as filter shortcuts, except when
-        // the browse grid is hidden behind another view (profile, reading
-        // order). A maker has no page to link to there, so it is plain text.
-        const gridHidden = isReadOnlyOpen || isOverView;
+        // Over another view (a reading order, a game's page) the game links
+        // to its page and the series to its reading page. "General" and the
+        // movie aren't games, and the Hachette collection isn't in any
+        // order, so those have no page.
+        const game = isOverView ? GAMES.find(g => g.name === item.game) : null;
+        const gameHash = game ? '#games/' + A.gameUrlSlug(game) : null;
+        const seriesHash = isOverView && item.series ? A.seriesHashFor(item.series) : null;
+        setModalLink(dom.modalGame, gameHash);
+        setModalLink(dom.modalSeries, seriesHash);
+
+        // Category, type, game, maker and series are filter shortcuts: over
+        // the grid they filter it, and over another view they leave for the
+        // collection, filtered (app.js), like a page's "Show in the
+        // collection". The two that have a page there are links to it
+        // instead (above). On someone's profile all five are plain text.
         // A shortcut is a button for the keyboard and screen readers too:
         // Tab reaches it, and app.js answers Enter and Space like a click.
         [dom.modalBadge, dom.modalBadgeType, dom.modalGame, dom.modalMaker, dom.modalSeries].forEach(el => {
-            el.classList.toggle('filter-link', !gridHidden);
-            if (gridHidden) {
+            const hasPage = (el === dom.modalGame && gameHash) || (el === dom.modalSeries && seriesHash);
+            const filters = !isReadOnlyOpen && !hasPage;
+            el.classList.toggle('filter-link', filters);
+            if (!filters) {
                 ['title', 'role', 'tabindex', 'aria-label'].forEach(name => el.removeAttribute(name));
             } else {
-                el.title = 'Show all "' + el.textContent + '" items';
+                el.title = 'Show all "' + el.textContent + '" items' + (isOverView ? ' in the collection' : '');
                 el.setAttribute('role', 'button');
                 el.setAttribute('tabindex', '0');
                 el.setAttribute('aria-label', el.title);
             }
         });
-
-        // With no grid to filter, the game links to its page and the series to
-        // its reading page instead. "General" and the movie aren't games, and
-        // the Hachette collection isn't in any order, so they stay plain text.
-        const game = isOverView ? GAMES.find(g => g.name === item.game) : null;
-        setModalLink(dom.modalGame, game ? '#games/' + A.gameUrlSlug(game) : null);
-        setModalLink(dom.modalSeries, isOverView && item.series ? A.seriesHashFor(item.series) : null);
 
         A.fillModalReadingOrder(item, isReadOnlyOpen);
         // "In 8 collections" (js/item-stats.js), once the counts arrive

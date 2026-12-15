@@ -1598,6 +1598,20 @@ window.ACDB = window.ACDB || {};
         // (profile/leaderboard), where the browse grid isn't visible.
         function applyModalFilter(kind, el) {
             if (!el.classList.contains('filter-link')) return;
+            if (ACDB.isModalOverView()) {
+                // Over another view (a reading order, a game's page) there is
+                // no grid behind the window: leave for the collection, like a
+                // page's "Show in the collection". The history entry the
+                // window pushed becomes the collection's, so Back returns to
+                // the page the window was over.
+                const value = el.textContent;
+                readOnlyHashPushed = false;
+                closeModal({ skipClearHash: true, skipHistoryPop: true, leaveFocus: true });
+                history.replaceState(null, '', window.location.pathname + window.location.search);
+                showMainContent();
+                applyExclusiveFilter(kind, value);
+                return;
+            }
             closeModal();
             // Closing put focus back on the card the window was opened from.
             // The filter redraws the grid (that card is always in it: the
