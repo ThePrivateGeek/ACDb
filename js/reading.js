@@ -57,9 +57,9 @@
 
     function getShowGames() {
         try {
-            return localStorage.getItem(SHOW_GAMES_KEY) !== 'hide';
+            return localStorage.getItem(SHOW_GAMES_KEY) === 'show';
         } catch {
-            return true;
+            return false;
         }
     }
 
