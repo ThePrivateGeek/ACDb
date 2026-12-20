@@ -7161,7 +7161,7 @@ const AC_DATABASE = [
     "game": "General",
     "year": 2012,
     "category": "Art & Reference",
-    "description": "Press-only variant of the Second Edition Encyclopedia distributed at E3 2012. Features a unique silver cover and an additional 16-page section previewing Assassin's Creed III, with an exclusive foreword by Creative Director Alex Hutchinson. Handed out at E3 in a branded cloth bag alongside a promotional card for Assassin's Creed: Recollection. Extremely limited press giveaway.",
+    "description": "Press-only variant of the First Edition Encyclopedia distributed at E3 2012. Features a unique silver cover and an additional 16-page section previewing Assassin's Creed III, with an exclusive foreword by Creative Director Alex Hutchinson. Handed out at E3 in a branded cloth bag alongside a promotional card for Assassin's Creed: Recollection. Extremely limited press giveaway.",
     "contents": "Hardcover encyclopedia (silver cover) with exclusive 16-page AC III preview, branded cloth bag, AC: Recollection promo card",
     "maker": "UbiWorkshop",
     "type": "Art Book"
