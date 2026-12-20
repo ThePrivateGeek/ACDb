@@ -137,7 +137,8 @@
     // The message in the middle of the screen, for a big moment. Completing
     // a set is green, the owned colour. With `rank` it is a leaderboard
     // milestone (js/rank.js) and gold: that place's medal, the message as
-    // its title and `note` as a line under it.
+    // its title and `note` as a line under it. It stays 5 seconds, most of
+    // the confetti's run.
     const MEDALS = ['', 'gold', 'silver', 'bronze'];
     let celebrationTimer = null;
 
@@ -165,28 +166,90 @@
         }
         el.classList.add('visible');
         clearTimeout(celebrationTimer);
-        celebrationTimer = setTimeout(() => { el.classList.remove('visible'); }, rank === null ? 3000 : 4500);
+        celebrationTimer = setTimeout(() => { el.classList.remove('visible'); }, 5000);
     }
 
-    function launchConfetti() {
-        const colors = ['#c9a84c', '#d4b85a', '#27ae60', '#2ecc71', '#fff'];
+    // Confetti for a big moment: three volleys, about a second apart, each a
+    // burst from both bottom corners that rises, spreads and falls, with a
+    // shower from the top all the while. The two corners never fire
+    // together, and no two runs are timed alike: in each volley one corner,
+    // picked by chance, goes first and the other answers a third to half a
+    // second later, and the second and third volleys come a little early or
+    // late. About 6 seconds from the first
+    // piece to the last, the owner's call (see DESIGN.md: past 5 seconds it
+    // should really have a way to pause; it ends by itself and is hidden
+    // under reduced motion, in style.css). Completing a set is gold, green
+    // (owned) and white; `kind` 'rank', a leaderboard milestone, is gold and
+    // white only.
+    const CONFETTI_VOLLEYS = [
+        // when it fires (seconds), how far that may shift either way, and
+        // how high it reaches, as a share of the first's
+        { at: 0, shift: 0, reach: 1 },
+        { at: 1, shift: 0.12, reach: 0.8 },
+        { at: 2, shift: 0.12, reach: 1 }
+    ];
+    const CONFETTI_COLOURS = {
+        set: ['--gold', '--gold-strong', '--owned', '--owned-text', '--text'],
+        rank: ['--gold', '--gold-strong', '--gold-deep', '--text']
+    };
+    // A plain piece is a small rectangle, the most common shape
+    const CONFETTI_SHAPES = ['', '', 'confetti-strip', 'confetti-dot'];
+
+    function launchConfetti(kind) {
+        const colours = CONFETTI_COLOURS[kind] || CONFETTI_COLOURS.set;
+        const phone = window.innerWidth <= 768;
+        const between = (min, max) => min + Math.random() * (max - min);
+        const pick = list => list[Math.floor(Math.random() * list.length)];
         const container = document.createElement('div');
         container.className = 'confetti-container';
-        document.body.appendChild(container);
 
-        for (let i = 0; i < 60; i++) {
+        // `left` in %, `delay` and `duration` in seconds; `vars` are the
+        // piece's own path (see the keyframes in style.css)
+        const add = (className, left, delay, duration, vars) => {
             const piece = document.createElement('div');
-            piece.className = 'confetti-piece';
-            piece.style.left = Math.random() * 100 + '%';
-            piece.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
-            piece.style.animationDelay = Math.random() * 0.5 + 's';
-            piece.style.animationDuration = (1.5 + Math.random() * 1.5) + 's';
-            piece.style.width = (4 + Math.random() * 6) + 'px';
-            piece.style.height = (4 + Math.random() * 6) + 'px';
+            piece.className = `confetti-piece ${className} ${pick(CONFETTI_SHAPES)}`;
+            piece.style.left = left + '%';
+            piece.style.backgroundColor = `var(${pick(colours)})`;
+            piece.style.animationDelay = delay.toFixed(2) + 's';
+            piece.style.animationDuration = duration.toFixed(2) + 's';
+            piece.style.setProperty('--size', (phone ? between(7, 13) : between(9, 16)).toFixed(1) + 'px');
+            piece.style.setProperty('--spin', Math.round(between(-900, 900)) + 'deg');
+            piece.style.setProperty('--flip', Math.round(between(540, 1620)) + 'deg');
+            Object.entries(vars).forEach(([name, value]) => piece.style.setProperty(name, value));
             container.appendChild(piece);
+        };
+
+        // A burst: up to a peak somewhere over the page, then down past the
+        // bottom edge a little further along. 1 is the left corner. Each
+        // corner's shot also reaches a little higher or lower than its
+        // volley's, so the two sides of one volley differ as well.
+        const burst = phone ? 22 : 45;
+        CONFETTI_VOLLEYS.forEach(({ at, shift, reach }) => {
+            const start = at + between(-shift, shift);
+            const first = Math.random() < 0.5 ? 1 : -1;
+            [first, -first].forEach((side, order) => {
+                const fired = start + (order === 0 ? 0 : between(0.3, 0.5));
+                const height = reach * between(0.9, 1.05);
+                for (let i = 0; i < burst; i++) {
+                    const peak = between(6, 58);
+                    add('confetti-burst', side === 1 ? -1 : 101, fired + between(0, 0.2), between(2.6, 3.2), {
+                        '--ax': (side * peak).toFixed(1) + 'vw',
+                        '--ay': (-Math.min(96, between(38, 94) * height)).toFixed(1) + 'vh',
+                        '--ex': (side * (peak + between(2, 18))).toFixed(1) + 'vw'
+                    });
+                }
+            });
+        });
+        // The shower: from the first burst's peak until the last one's
+        const shower = phone ? 65 : 130;
+        for (let i = 0; i < shower; i++) {
+            add('confetti-rain', between(0, 100), between(0.35, 3), between(2.3, 3), {
+                '--dx': between(-12, 12).toFixed(1) + 'vw'
+            });
         }
 
-        setTimeout(() => container.remove(), 3500);
+        document.body.appendChild(container);
+        setTimeout(() => container.remove(), 6500);
     }
 
     // Story publications whose read status can be tracked. Art books, guides

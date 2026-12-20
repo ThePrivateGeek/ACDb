@@ -142,7 +142,7 @@
             setTimeout(() => celebrate(c), 1000);
             return;
         }
-        if (c.rank === 1) A.launchConfetti();
+        if (c.rank === 1) A.launchConfetti('rank');
         A.showCelebration(MILESTONES[tier(c.rank)], { rank: c.rank, note: milestoneNote(c) });
     }
 

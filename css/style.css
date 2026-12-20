@@ -1770,6 +1770,9 @@ button.stats-bar-row {
     top: 50%;
     left: 50%;
     z-index: 10000;
+    /* As wide as its words: placed from the middle of the window, it would
+       otherwise stop at half the window's width and wrap early on a phone */
+    width: max-content;
     max-width: calc(100vw - 2rem);
     padding: var(--s5) var(--s6);
     background: var(--surface-card);
@@ -1800,7 +1803,6 @@ button.stats-bar-row {
     display: grid;
     justify-items: center;
     gap: var(--s3);
-    width: max-content;
     max-width: min(440px, calc(100vw - 2rem));
     border-color: var(--gold-deep);
     box-shadow: 0 0 40px var(--gold-glow), var(--shadow-modal);
@@ -1832,25 +1834,76 @@ button.stats-bar-row {
     overflow: hidden;
 }
 
+/* One piece. launchConfetti (utils.js) gives each its colour, its size
+   (--size), its timing and its own path: --spin and --flip (it turns and
+   flutters), and --dx for a shower piece or --ax, --ay and --ex for a burst
+   piece. Invisible until its own animation starts. */
 .confetti-piece {
     position: absolute;
-    top: -10px;
+    width: var(--size);
+    height: calc(var(--size) * 0.6);
     border-radius: 2px;
     opacity: 0;
-    animation: confettiFall linear forwards;
+    animation-timing-function: linear;
+    animation-fill-mode: forwards;
+}
+
+.confetti-strip {
+    width: calc(var(--size) * 0.4);
+    height: calc(var(--size) * 1.5);
+}
+
+.confetti-dot {
+    width: calc(var(--size) * 0.7);
+    height: calc(var(--size) * 0.7);
+    border-radius: 50%;
+}
+
+/* The shower: from above the window to below it, drifting --dx sideways */
+.confetti-rain {
+    top: -24px;
+    animation-name: confettiFall;
 }
 
 @keyframes confettiFall {
     0% {
         opacity: 1;
-        transform: translateY(0) rotate(0deg);
+        transform: translate3d(0, 0, 0) rotateZ(0deg) rotateX(0deg);
     }
-    80% {
+    85% {
         opacity: 1;
     }
     100% {
         opacity: 0;
-        transform: translateY(100vh) rotate(720deg);
+        transform: translate3d(var(--dx), 106vh, 0) rotateZ(var(--spin)) rotateX(var(--flip));
+    }
+}
+
+/* A burst from a bottom corner: fast up to its peak (--ax, --ay), slowing
+   as it gets there, then falling faster and faster past the bottom edge at
+   --ex */
+.confetti-burst {
+    bottom: -24px;
+    animation-name: confettiBurst;
+}
+
+@keyframes confettiBurst {
+    0% {
+        opacity: 1;
+        transform: translate3d(0, 0, 0) rotateZ(0deg) rotateX(0deg);
+        animation-timing-function: cubic-bezier(0.1, 0.6, 0.3, 1);
+    }
+    30% {
+        opacity: 1;
+        transform: translate3d(var(--ax), var(--ay), 0) rotateZ(calc(var(--spin) * 0.3)) rotateX(calc(var(--flip) * 0.3));
+        animation-timing-function: cubic-bezier(0.45, 0, 0.85, 0.7);
+    }
+    90% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0;
+        transform: translate3d(var(--ex), 12vh, 0) rotateZ(var(--spin)) rotateX(var(--flip));
     }
 }
 
