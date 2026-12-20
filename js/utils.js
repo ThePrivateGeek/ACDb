@@ -110,14 +110,14 @@
 
     // kind: 'success' (green check), 'error' (red alert) or omitted (no icon).
     // The element is a polite live region in index.html, so screen readers
-    // read the message.
+    // read the message. `ms` keeps a longer message up for longer.
     const TOAST_ICONS = {
         success: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>',
         error: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v5"/><path d="M12 16.5h.01"/></svg>'
     };
     let toastTimer = null;
 
-    function showToast(message, kind) {
+    function showToast(message, kind, ms) {
         let toast = document.getElementById('acdb-toast');
         if (!toast) {
             toast = document.createElement('div');
@@ -131,19 +131,41 @@
         toast.appendChild(text);
         toast.className = 'visible' + (kind ? ' toast-' + kind : '');
         clearTimeout(toastTimer);
-        toastTimer = setTimeout(() => { toast.classList.remove('visible'); }, kind === 'error' ? 4000 : 2500);
+        toastTimer = setTimeout(() => { toast.classList.remove('visible'); }, ms || (kind === 'error' ? 4000 : 2500));
     }
 
-    function showCelebration(message) {
+    // The message in the middle of the screen, for a big moment. Completing
+    // a set is green, the owned colour. With `rank` it is a leaderboard
+    // milestone (js/rank.js) and gold: that place's medal, the message as
+    // its title and `note` as a line under it.
+    const MEDALS = ['', 'gold', 'silver', 'bronze'];
+    let celebrationTimer = null;
+
+    function showCelebration(message, { rank = null, note = '' } = {}) {
         let el = document.getElementById('acdb-celebration');
         if (!el) {
             el = document.createElement('div');
             el.id = 'acdb-celebration';
             document.body.appendChild(el);
         }
-        el.textContent = message;
+        el.textContent = rank === null ? message : '';
+        el.classList.toggle('celebration-rank', rank !== null);
+        if (rank !== null) {
+            const part = (className, text) => {
+                const span = document.createElement('span');
+                span.className = className;
+                span.textContent = text;
+                el.appendChild(span);
+                return span;
+            };
+            // The line under the title says the place in words
+            part(`medal medal-lg ${MEDALS[rank] || ''}`, rank).setAttribute('aria-hidden', 'true');
+            part('celebration-title', message);
+            if (note) part('celebration-note', note);
+        }
         el.classList.add('visible');
-        setTimeout(() => { el.classList.remove('visible'); }, 3000);
+        clearTimeout(celebrationTimer);
+        celebrationTimer = setTimeout(() => { el.classList.remove('visible'); }, rank === null ? 3000 : 4500);
     }
 
     function launchConfetti() {

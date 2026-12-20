@@ -249,6 +249,8 @@
         updateBtn.textContent = 'Updating...';
 
         try {
+            // The board as it stands before the update, to tell a climb by
+            const boardBefore = await fetchLeaderboard().catch(() => null);
             const res = await fetch(`${A.API_URL}/update`, {
                 method: 'PUT',
                 headers: {
@@ -261,7 +263,11 @@
 
             if (data.success) {
                 closeShareModal();
-                A.showToast(`Profile updated: ${data.ownedCount} items.`, 'success');
+                boardChanged = true;
+                // A climb up the leaderboard says so itself (js/rank.js)
+                if (!(boardBefore && A.rank.published(boardBefore, getShareName(), data.ownedCount))) {
+                    A.showToast(`Profile updated: ${data.ownedCount} items.`, 'success');
+                }
             } else {
                 A.showToast(data.error || 'Update failed', 'error');
                 updateBtn.disabled = false;
@@ -296,6 +302,7 @@
                     A.store.remove(A.SHARE_TOKEN_KEY);
                     A.store.remove(A.SHARE_NAME_KEY);
                 }
+                A.rank.forget();
                 updateShareButton();
                 closeShareModal();
                 A.showToast('Profile deleted.', 'success');
@@ -341,8 +348,13 @@
     // The top LEADERBOARD_SIZE profiles and how many profiles there are. The
     // Worker sends the total from version 2026-11-14; an older one sends only
     // the list, which is everyone while it is shorter than a full board.
+    // Browsers keep the answer for a minute; after this browser has updated
+    // its own profile by hand, the next read asks the Worker again.
+    let boardChanged = false;
+
     async function fetchLeaderboard() {
-        const res = await fetch(`${A.API_URL}/leaderboard`);
+        const res = await fetch(`${A.API_URL}/leaderboard`, boardChanged ? { cache: 'reload' } : undefined);
+        boardChanged = false;
         const data = await res.json();
         const profiles = data.profiles;
         let total = Number.isInteger(data.total) ? data.total : null;
@@ -470,6 +482,30 @@
     }
 
     // ---- Leaderboard View ----
+    // The visitor's row has climbed since the board was last drawn: it starts
+    // where it stood and slides up to its place, while the rows it passed
+    // move down one. Once per climb, and not at all under reduced motion.
+    function slideIntoPlace(list, index, places) {
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        const rows = [...list.children];
+        const row = rows[index];
+        const passed = rows.slice(index + 1, index + 1 + places);
+        if (!row || !row.animate || passed.length === 0) return;
+        const gap = parseFloat(getComputedStyle(list).rowGap) || 0;
+        const down = row.offsetHeight + gap;
+        const up = passed.reduce((sum, other) => sum + other.offsetHeight + gap, 0);
+        const timing = {
+            duration: Math.min(1200, 500 + 100 * passed.length),
+            delay: 300,
+            easing: getComputedStyle(document.documentElement).getPropertyValue('--ease').trim() || 'ease',
+            fill: 'backwards'
+        };
+        row.classList.add('lb-moving');
+        row.animate([{ transform: `translateY(${up}px)` }, { transform: 'none' }], timing)
+            .addEventListener('finish', () => row.classList.remove('lb-moving'));
+        passed.forEach(other => other.animate([{ transform: `translateY(${-down}px)` }, { transform: 'none' }], timing));
+    }
+
     async function showLeaderboard() {
         hideMainContent('leaderboard');
         document.getElementById('profileView').style.display = 'none';
@@ -511,30 +547,51 @@
                 totalEl.hidden = false;
             }
 
+            // A profile that follows the collection shows this browser's own
+            // count, in the place that gives it: the Worker's answer can be
+            // a minute or two behind a collection that has just changed.
+            const name = getShareName();
+            const profiles = name && hasLinkedProfile()
+                ? A.rank.placeOwn(data.profiles, name, getOwnedItemIds().length)
+                : data.profiles;
+
             // One card per collector, the whole card a link to the profile.
             // The list numbers the ranks for screen readers, so the medal is
             // decoration; hidden words give the bare figures their meaning.
-            data.profiles.forEach((profile, idx) => {
+            // The visitor's own card is marked "You", and says how far it
+            // has climbed since they last looked (js/rank.js).
+            let ownIndex = -1;
+            let climbed = null;
+            profiles.forEach((profile, idx) => {
                 const rank = idx + 1;
                 const pct = completion(profile.ownedCount);
                 const updated = A.formatDate(profile.lastUpdated);
                 const rankClass = rank === 1 ? 'gold' : rank === 2 ? 'silver' : rank === 3 ? 'bronze' : '';
+                const own = !!name && profile.displayName.toLowerCase() === name.toLowerCase();
+                if (own) {
+                    ownIndex = idx;
+                    climbed = A.rank.seenOnBoard(name, rank);
+                }
+                const note = !own ? '' : `<span class="lb-note"><span class="lb-you">You</span>${climbed.up
+                    ? ` · <span aria-hidden="true">↑ </span><span class="sr-only">up </span>${climbed.up} ${climbed.up === 1 ? 'place' : 'places'} since your last visit`
+                    : ''}</span>`;
 
                 const li = document.createElement('li');
                 li.innerHTML = `
-                    <a class="lb-card" href="#profile/${profile.displayName.toLowerCase()}">
+                    <a class="lb-card${own ? ' is-you' : ''}" href="#profile/${profile.displayName.toLowerCase()}">
                         <span class="medal ${rankClass}" aria-hidden="true">${rank}</span>
                         <span class="lb-name">${A.escapeHTML(profile.displayName)}</span>
                         <span class="lb-date">Updated ${updated}</span>
                         <span class="lb-count">${Number(profile.ownedCount)}<span class="sr-only"> items owned,</span></span>
                         <span class="lb-pct">${pct}%<span class="sr-only"> complete</span></span>
                         <span class="progress lb-bar" aria-hidden="true"><span class="progress-fill" style="width:${pct}%"></span></span>
+                        ${note}
                     </a>`;
                 list.appendChild(li);
             });
+            if (climbed && climbed.slide) slideIntoPlace(list, ownIndex, climbed.slide);
 
             // The Worker sends the top 100 only
-            const name = getShareName();
             if (name && data.profiles.length >= LEADERBOARD_SIZE
                 && !data.profiles.some(profile => profile.displayName.toLowerCase() === name.toLowerCase())) {
                 ctaEl.innerHTML = `${totalHTML(totalText)}The board shows the top ${LEADERBOARD_SIZE}. Your profile: <a class="link" href="#profile/${name.toLowerCase()}">${A.escapeHTML(name)}</a>`;
@@ -579,6 +636,8 @@
     // Expose on namespace
     A.claimLegacyProfile = claimLegacyProfile;
     A.getShareName = getShareName;
+    A.hasLinkedProfile = hasLinkedProfile;
+    A.fetchLeaderboard = fetchLeaderboard;
     A.getOwnedItemIds = getOwnedItemIds;
     A.isShared = isShared;
     A.updateShareButton = updateShareButton;

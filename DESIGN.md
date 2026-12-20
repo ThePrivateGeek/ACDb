@@ -104,7 +104,7 @@ Fonts load from Google Fonts with `display=swap` (in `index.html` and `privacy.h
 **Motion:**
 - Use `transition: var(--transition)`. It covers colour, background, border, shadow, opacity and transform with the right durations. Never use `transition: all`.
 - Durations: `--t-fast` 120 ms (colour), `--t` 200 ms (most things), `--t-slow` 320 ms (toasts, dialogs). Easing: `--ease`.
-- Hover lifts are subtle: a grid card moves −3 px, a list row +3 px sideways. Nothing bounces. View changes fade (200 ms); they don't slide.
+- Hover lifts are subtle: a grid card moves −3 px, a list row +3 px sideways. Nothing bounces. View changes fade (200 ms); they don't slide. (One list does reorder in view: the visitor's own leaderboard row after a climb, see Climbing the leaderboard in [section 6](#6-components).)
 - Reduced motion is handled once, globally (`prefers-reduced-motion` in `style.css`). A JS scroll must use `behavior: ACDB.scrollBehavior()`, never a hard-coded `'smooth'`. A new looping or decorative animation must also stop under reduced motion; add it to that block if the global rule doesn't cover it. A new hover lift goes in that block's `transform: none !important` list (`.item-card:hover`, `.game-tile:hover`, `.character-card:hover`); the `!important` is needed because the hover rules come later in the file.
 
 ## 5. Layout and widths
@@ -477,7 +477,8 @@ From 1 December to 5 January, by the visitor's own calendar, `init()` puts `.fes
 - `ACDB.showToast(message, 'success' | 'error')` shows a short message at the bottom of the screen. It is announced through a polite live region. Use it after an action finishes ("Link copied", "Collection restored") or fails.
 - A new error message also says what to do next ("Couldn't publish. Check your connection and try again.").
 - Don't use toasts for information the visitor must act on; use a dialog or inline text.
-- `ACDB.showCelebration()` and the confetti are only for completing a set.
+- `ACDB.showToast(message, kind, ms)` keeps a longer message up for `ms` (the leaderboard climb's two sentences get 5 seconds). Leave it out for anything short.
+- `ACDB.showCelebration()` and the confetti are only for completing a set and for a leaderboard milestone (see **Climbing the leaderboard** below). The set message is green, the owned colour; the milestone is gold.
 
 ### Empty state (a search or filter that finds nothing)
 
@@ -574,6 +575,38 @@ Anonymous counts from the Worker's `/item-stats`, read once per page load by `js
 - **The Collectors line** is the last row of the item modal's facts: `<span class="modal-collectors-row" hidden><span class="modal-meta-label">Collectors</span><span class="modal-meta-value">In 8 collections</span></span>`. Plain text, nothing to click.
 - **Both are extras**, like the top collectors line: no loading, empty or error text. They are hidden until the counts arrive, and stay hidden when the request fails, the Worker doesn't have the address yet, or an item is under the minimum.
 - **Wishlist counts** come in the same answer (`wished`) but aren't shown. When they are, "Most wished for" is a second list beside Most owned (two columns above 768 px, stacked below) with "Wishlists" in its head, and the line reads "In 8 collections and on 3 wishlists": "and" rather than a "·", which was left hanging at the end of a line on phones.
+
+### Climbing the leaderboard
+
+When a published collector owns more and moves up the board, the site says so (`js/rank.js`). The place is worked out in the browser from the leaderboard's own answer, so nothing new is asked of the Worker. Three strengths, quiet inside the collection and bolder on the board itself:
+
+- **An ordinary climb is a success toast**, up for 5 seconds: "You passed Bayek_Fan. You're #7 on the Leaderboard!" for one collector passed, "You climbed 4 places to #12 on the Leaderboard!" for several, and "You climbed to #7 on the Leaderboard!" when nobody can be named (a tie the board's alphabetical order settled, or a climb onto the board from below it).
+- **A milestone is the celebration**, in gold: entering the top 10, reaching the podium, taking first place. The medal of the new place (`medal medal-lg`, 56 px, with the leaderboard's metal for the first three), the title in Cinzel and the toast's sentence under it in `--text-2`. It stays 4.5 seconds. Confetti falls for first place only.
+  ```html
+  <div id="acdb-celebration" class="celebration-rank visible" role="status" aria-live="polite">
+    <span class="medal medal-lg bronze" aria-hidden="true">3</span>
+    <span class="celebration-title">On the podium!</span>
+    <span class="celebration-note">You passed ConnorKenway. You're #3 on the Leaderboard!</span>
+  </div>
+  ```
+  The titles are "Into the top 10!", "On the podium!" and "Top of the Leaderboard!" (whose line ends "You're #1!"). Call `ACDB.showCelebration(title, { rank, note })`; don't build the markup.
+- **The visitor's own row on the leaderboard** is `lb-card is-you`: a `--gold-deep` edge on the gold tint (selected, like the current person in a family tree) and a third line, `.lb-note`, that says "You" in words, so the row isn't marked by colour alone. After a climb the line reads "You · ↑ 3 places since your last visit" for the rest of that page load.
+  ```html
+  <a class="lb-card is-you" href="#profile/me_myself">
+    … medal, name, date, count, %, bar …
+    <span class="lb-note"><span class="lb-you">You</span> · <span aria-hidden="true">↑ </span><span class="sr-only">up </span>3 places since your last visit</span>
+  </a>
+  ```
+- **The row slides into place**, once per climb: it starts where it stood and moves up while the rows it passed move down one (`slideIntoPlace` in `js/sharing.js`, 0.6 to 1.2 seconds by distance). It is the one place a list reorders in front of the visitor, on the page the climb is about. Under reduced motion the rows are simply in their new order.
+- **Rules:**
+  - **Never bad news.** Being overtaken, or dropping a place by taking an item off, says nothing anywhere.
+  - **A run of changes is one climb.** The site waits 1.5 seconds after the last tick, so a few items ticked in a row get one message for the whole climb, and off-and-on-again gets none.
+  - **A milestone is celebrated once.** The browser keeps the best place reached; winning a place back gets the toast. The first climb seen in a browser starts from where the visitor already stood.
+  - **The number always matches the board.** Places follow the Worker's order (most items, then the name), and the visitor's own row on the leaderboard shows this browser's own count in the place that gives it, since the Worker's answer can be a minute or two behind a collection that has just changed.
+  - **Who gets it:** a profile that follows the collection (signed in) on each change, and a profile updated by hand when **Update Profile** succeeds, in place of "Profile updated: N items." Nothing for a visitor with no profile.
+  - **The top 100 only:** a climb that starts and ends below the board can't be seen, so it says nothing.
+  - It is an extra: when the leaderboard can't be read, nothing is said and nothing breaks.
+- **Stored:** `acdb_rank` in the browser (the display name, the best place celebrated, the place last seen on the board), never sent, removed on sign-out and when the profile is deleted. `privacy.html` says so.
 
 ### Icons
 
@@ -706,7 +739,7 @@ These keep literal values on purpose. Don't "fix" them, and don't copy them else
 
 - The **logo** (and its festive hat), the **header meter's numbers**, the **Google sign-in button** (Google's brand colours), the **lightbox**.
 - The **NEW sticker** (`.badge-new`): a red gradient, rotated and poking outside the card.
-- **Leaderboard medals** (`.medal.gold/.silver/.bronze`): metal colours, and their sizes in px (28, or 20 for `.medal-sm`).
+- **Leaderboard medals** (`.medal.gold/.silver/.bronze`): metal colours, and their sizes in px (28, 20 for `.medal-sm`, or 56 for `.medal-lg` in a milestone's celebration).
 - The **empty-state line** (`.no-results p`, on every tab that has the empty state): `#666`, italic, 1.1rem. The owner chose to keep the original look (3.4:1 contrast).
 - The **footer emblem watermark**: gold at 5 % opacity.
 - `#fff` as text on `-solid` status fills and on hover of `.btn-danger`.
@@ -880,4 +913,9 @@ Owner decisions this book rests on, so they aren't reopened:
   - The validator rejects a maker's name as a type, so a brand can't come back. A product line that isn't a maker's name (Nendoroid, TUBBZ) gets past it; it is a brand all the same.
   - The search reads "busts", "plushies", "bobbleheads", "vinyl figures" and "scale statues" as kinds, like "art books". Brands stay plain words.
   - A visitor's saved Type filter naming a brand is dropped without a message when the page opens: nothing to tell them that they could act on.
+- **20 Dec 2026, climbing the leaderboard:** the owner's idea: a celebration for a collector who adds to their collection and moves up the board. Built as a preview in three strengths, for the owner to look at: a toast for an ordinary climb; the centre-screen celebration with the place's medal for the top 10, the podium and first place (confetti for first place only); and the visitor's own row marked on the leaderboard, sliding up to its new place.
+  - The celebration and the confetti had been for completing a set only; a milestone now shares them, in gold rather than the owned green.
+  - Being overtaken is never mentioned, and a milestone is celebrated once per browser.
+  - Worked out in the browser from the leaderboard's answer: no Worker change, and one new stored value (`acdb_rank`), named on the privacy page.
+  - Floated and not built: "2 more to pass …" beside the row (it nudges people to compete) and Brotherhood titles for the milestones.
 - **11 Nov 2026, DLC cards:** a game's page shows its DLCs as cover cards rather than rows with a 36 px cover, which made the art hard to see. Elsewhere the DLC rows keep their shape with bigger covers: 64 px in the Games tab's story order (smaller than the game cards' 88 px) and 48 px in Complete Lore (a book cover's width; the gold stripe, kind line and missing number still keep them from passing for books). A DLC without a cover of its own (32 of 72 at the time) shows its game's art, blurred and darkened, under the controller icon, so a page like Shadows' isn't a wall of empty boxes.

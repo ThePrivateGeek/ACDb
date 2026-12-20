@@ -247,6 +247,7 @@
         // and the next person on a shared computer shouldn't see it.
         clearSignedInState();
         A.resetSync();
+        A.rank.forget();                   // the places on the leaderboard this browser remembers
         store.remove('acdb_collection');   // pre-id backup (see app.js), already in the account
         A.setCollection({});
         A.saveCollection();

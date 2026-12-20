@@ -18,7 +18,8 @@ A fan-made collection tracker for official Assassin's Creed collectibles. Browse
 - **Item card** — full details, photos, your collection fields and, for books, reading status and reading order position. Items that show a character link to that character's page; a long cast (a novel's, say) shows the first six with "Show all". A Maker line names who made it ("Publisher" on books and comics, "Label" on music) and how many items the catalog has by them. The category, type, game, maker and series in the card are one-click filters (Tab reaches them, and Enter works too); opened from the Reading Order, Games or Characters tabs, the game links to its page and the series to its page in By Series instead, and the category, type and maker open the collection filtered to them. The share and close buttons stay in reach while you scroll
 - **Cloud sync (optional)** — sign in with Google to keep your collection in your account and see it on every device you use. Changes sync within seconds, work offline and catch up later, and signing out clears the browser you used
 - **Publish your collection** — get a public profile page (unique URL and display name) and a spot on the leaderboard. When you're signed in, your profile updates automatically
-- **Collector's Leaderboard** — see how your collection stacks up against the top 100 collectors, ranked by items owned, and open anyone's public profile to browse what they own. Each collector is a card with their rank, item count, completion and a progress bar, in one centred column. The top three are named above the collection grid, with a link to all of them, and the leaderboard says how many collectors have joined
+- **Collector's Leaderboard** — see how your collection stacks up against the top 100 collectors, ranked by items owned, and open anyone's public profile to browse what they own. Each collector is a card with their rank, item count, completion and a progress bar, in one centred column. The top three are named above the collection grid, with a link to all of them, and the leaderboard says how many collectors have joined. Your own card is marked "You"
+- **Climbing the leaderboard** — when you own more and move up the board, the site tells you who you passed and your new place. Entering the top 10, reaching the podium and taking first place get a medal in the middle of the screen (and confetti for first place). On the leaderboard your card slides up to its new place and says how far you have climbed since your last visit. Being overtaken is never mentioned
 - **Most owned** — under the collectors on the leaderboard, the five items in the most signed-in collections, and in each item's window "In 8 collections". Anonymous totals: no names, and a count only shows once at least 3 collectors own the item
 - **Cascading filters** — multi-select by game, category, type, maker, series and character. Filters cascade: selecting a game narrows categories, selecting a category narrows types, selecting a type narrows makers, selecting a maker narrows series, and the Characters list only offers the characters shown by the items above it (pick Valhalla and it lists Valhalla's). Its search ignores accents and knows other names ("connor" finds Ratonhnhaké:ton), and picking two characters shows the items with either. A character's page has a "Show in the collection" link that opens the grid filtered to them. Filters persist across page reloads, and any filter you've set is outlined in gold so you can see at a glance what's narrowing the list
 - **Makers and publishers** — nearly every item names its manufacturer or publisher (`maker`: PureArts, Funko, Titan Comics, Penguin Books… 90 in all). The Makers dropdown gathers a maker's items across categories (PureArts' statues, figurines, replicas and board games in one list), and the search finds an item by its maker even where the name doesn't say it. An item whose maker can't be confirmed has none. A type, in turn, says what a thing is and never who made it (Scale Statue, Bust, Vinyl Figure, Plush, Building Set…), so "PureArts" is a maker to filter by and "Scale Statue" a type. The allowed names and the rules for choosing one are in `tools/makers.txt`
@@ -159,6 +160,8 @@ js/
   game-progress.js — played games and DLCs: storage, edits, cross-tab merge
   auth.js        — Google sign-in, account menu, sign-in banner
   sharing.js     — sharing, profile view, leaderboard
+  rank.js        — climbing the leaderboard: the place worked out in the browser,
+                   the toast, the milestone celebration, the visitor's own row
   reading.js     — reading order view and the item modal's reading order line
   games-view.js  — Games tab: release grid, story timeline, game pages
   family-tree.js — a character's family tree: reads the family links, lays them out, draws them
@@ -238,6 +241,8 @@ tools/
                    (node tools/test-worker.mjs)
   test-family-tree.mjs — tests for the family trees on character pages, against
                    the real characters (node tools/test-family-tree.mjs)
+  test-rank.mjs  — tests for the leaderboard climbs: places, passes, ties,
+                   milestones (node tools/test-rank.mjs)
   make-portrait.py — crops a character image to a 300x400 WebP portrait in
                    images/characters/ (python3 tools/make-portrait.py <image> <slug> --box L,T,W)
 .githooks/

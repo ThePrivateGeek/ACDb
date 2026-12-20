@@ -534,6 +534,8 @@
         if (data.hasRead && !before.hasRead) changed.push(...creditCollectedParts(currentItemId, data.readDate));
         A.refreshItems(changed);
         if (data.owned && !before.owned) A.checkCompletionCelebration();
+        // A published collector may have moved up the leaderboard (js/rank.js)
+        if (data.owned !== before.owned) A.rank.ownedChanged(data.owned ? 1 : -1);
     }
 
     // Marks the parts of a collected edition (its "collects" list) as read.

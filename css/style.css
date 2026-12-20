@@ -1793,6 +1793,33 @@ button.stats-bar-row {
     transform: translate(-50%, -50%) scale(1);
 }
 
+/* A leaderboard milestone (the top 10, the podium, first place): the medal,
+   a title and a line under it. Gold, not the owned green: nothing was
+   completed. */
+#acdb-celebration.celebration-rank {
+    display: grid;
+    justify-items: center;
+    gap: var(--s3);
+    width: max-content;
+    max-width: min(440px, calc(100vw - 2rem));
+    border-color: var(--gold-deep);
+    box-shadow: 0 0 40px var(--gold-glow), var(--shadow-modal);
+    color: var(--gold);
+}
+
+.celebration-title {
+    text-wrap: balance;
+}
+
+.celebration-note {
+    color: var(--text-2);
+    font-family: var(--font-body);
+    font-size: var(--fs-md);
+    font-weight: 500;
+    letter-spacing: 0;
+    text-wrap: balance;
+}
+
 /* ---- Confetti ---- */
 .confetti-container {
     position: fixed;
@@ -5261,6 +5288,46 @@ a.ftree-node:hover .ftree-name {
     width: 20px;
     height: 20px;
     font-size: var(--fs-label);
+}
+
+/* In a milestone's celebration. A place below the podium has no metal: gold
+   on the gold tint, since the whole message is gold. */
+.medal-lg {
+    width: 56px;
+    height: 56px;
+    background: var(--gold-tint-2);
+    color: var(--gold);
+    font-size: var(--fs-xl);
+}
+
+/* The visitor's own row: selected, so gold-edged on the gold tint (laid over
+   the card's surface, so the row stays opaque while it slides over others) */
+.lb-card.is-you {
+    border-color: var(--gold-deep);
+    background: linear-gradient(var(--gold-tint), var(--gold-tint)), var(--surface-card);
+}
+
+.lb-card.is-you:hover {
+    background: linear-gradient(var(--gold-tint-2), var(--gold-tint-2)), var(--surface-card);
+}
+
+.lb-you {
+    color: var(--text);
+    font-weight: 600;
+}
+
+/* "You · ↑ 3 places since your last visit": a third line, on the visitor's
+   row only */
+.lb-note {
+    grid-column: 2 / -1;
+    color: var(--text-2);
+    font-size: var(--fs-xs);
+}
+
+/* The visitor's row while it slides up to its new place (sharing.js) */
+.leaderboard-list li.lb-moving {
+    position: relative;
+    z-index: 1;
 }
 
 .leaderboard-cta {
