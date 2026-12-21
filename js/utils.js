@@ -137,21 +137,23 @@
     // The message in the middle of the screen, for a big moment. Completing
     // a set is green, the owned colour. With `rank` it is a leaderboard
     // milestone (js/rank.js) and gold: that place's medal, the message as
-    // its title and `note` as a line under it. It stays 5 seconds, most of
-    // the confetti's run.
+    // its title and `note` as a line under it. With `mark` it is the same
+    // gold message with the brand mark in the medal's place (Assassin's
+    // Creed Day, js/app.js). It stays 5 seconds, most of the confetti's run.
     const MEDALS = ['', 'gold', 'silver', 'bronze'];
     let celebrationTimer = null;
 
-    function showCelebration(message, { rank = null, note = '' } = {}) {
+    function showCelebration(message, { rank = null, note = '', mark = false } = {}) {
         let el = document.getElementById('acdb-celebration');
         if (!el) {
             el = document.createElement('div');
             el.id = 'acdb-celebration';
             document.body.appendChild(el);
         }
-        el.textContent = rank === null ? message : '';
-        el.classList.toggle('celebration-rank', rank !== null);
-        if (rank !== null) {
+        const gold = rank !== null || mark;
+        el.textContent = gold ? '' : message;
+        el.classList.toggle('celebration-rank', gold);
+        if (gold) {
             const part = (className, text) => {
                 const span = document.createElement('span');
                 span.className = className;
@@ -159,8 +161,12 @@
                 el.appendChild(span);
                 return span;
             };
-            // The line under the title says the place in words
-            part(`medal medal-lg ${MEDALS[rank] || ''}`, rank).setAttribute('aria-hidden', 'true');
+            if (rank !== null) {
+                // The line under the title says the place in words
+                part(`medal medal-lg ${MEDALS[rank] || ''}`, rank).setAttribute('aria-hidden', 'true');
+            } else {
+                el.insertAdjacentHTML('beforeend', `<svg class="celebration-mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use href="${EMBLEM_HREF}"/><use href="${EMBLEM_DB_HREF}"/></svg>`);
+            }
             part('celebration-title', message);
             if (note) part('celebration-note', note);
         }

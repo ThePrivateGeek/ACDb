@@ -1996,6 +1996,20 @@ window.ACDB = window.ACDB || {};
         return lines.join(' ');
     }
 
+    // ---- Assassin's Creed Day: 21 December, by the visitor's own calendar ----
+    // The fans' day for the series, on the date of Desmond's line above. A
+    // bar under the header names it all day, on every view (#dayBanner in
+    // index.html), and a gold greeting with confetti opens the page: once
+    // per page load, like the festive flurry, so nothing is stored.
+    function isACDay(now) {
+        return now.getMonth() === 11 && now.getDate() === 21;
+    }
+
+    function greetACDay() {
+        ACDB.launchConfetti('rank');
+        ACDB.showCelebration("Happy Assassin's Creed Day!", { mark: true, note: 'Nothing is true, everything is permitted.' });
+    }
+
     // ---- The festive season: a hat on the logo and snow in the header ----
     // 1 December to 5 January, by the visitor's own calendar. The look is
     // in css/style.css, under .festive; the browser tab's icon can't be
@@ -2042,6 +2056,11 @@ window.ACDB = window.ACDB || {};
         const footerToday = document.getElementById('footerToday');
         footerToday.hidden = !today;
         footerToday.textContent = today;
+        if (isACDay(new Date())) {
+            document.getElementById('dayBanner').hidden = false;
+            // Once the page has drawn, so the greeting opens over the collection
+            setTimeout(greetACDay, 800);
+        }
         console.log('%cNothing is true, everything is permitted.', 'color: #c9a84c; font: 600 16px Georgia, serif');
         console.log(`Looking under the hood? ACDb is plain HTML, CSS and JavaScript: https://github.com/ThePrivateGeek/ACDb\nKnow an item it lacks? ${SUGGEST_FORM}`);
 

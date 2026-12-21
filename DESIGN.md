@@ -56,7 +56,7 @@ Contents: [1. Principles](#1-principles) · [2. Colour](#2-colour) · [3. Type](
 
 | Token | Font | Use |
 |---|---|---|
-| `--font-display` | **Cinzel** | Page titles (`.page-title`), section heads (`.section-head`), dialog titles, card titles, the series name, the celebration message, the footer brand. Never for body text or buttons. |
+| `--font-display` | **Cinzel** | Page titles (`.page-title`), section heads (`.section-head`), dialog titles, card titles, the series name, the celebration message, the Assassin's Creed Day bar's name, the footer brand. Never for body text or buttons. |
 | `--font-body` | **Raleway** with lining numerals (set on `body`) | Everything else: text, buttons, labels, inputs |
 | `--font-data` | **JetBrains Mono** | Counts, fractions and percentages that line up (`12 / 674`, `61%`, `.chip-count`, `.section-head-count`, `.progress-count`, profile stats, leaderboard figures). Add `font-variant-numeric: tabular-nums` where numbers stack in a column. |
 
@@ -119,7 +119,7 @@ Fonts load from Google Fonts with `display=swap` (in `index.html` and `privacy.h
 
 On a single-column page, put the **whole view** (title, intro line and list) in the centred column, so the title lines up with the content. Don't centre only the list.
 
-**A full-width bar** (the header, the collection toolbar, the sign-in banner) has its padding on the bar and its content in an inner box. That box is `max-width: calc(1600px - 4rem)`, the wide container less its padding, so on a screen wider than the container the bar's edges still line up with the content under it. A new bar copies `.header-inner`.
+**A full-width bar** (the header, the collection toolbar, the sign-in banner, the Assassin's Creed Day bar) has its padding on the bar and its content in an inner box. That box is `max-width: calc(1600px - 4rem)`, the wide container less its padding, so on a screen wider than the container the bar's edges still line up with the content under it. A new bar copies `.header-inner`.
 
 ### Grids
 
@@ -409,6 +409,28 @@ From 1 December to 5 January, by the visitor's own calendar, `init()` puts `.fes
 - **The drifts:** while the flurry falls, low drifts of snow fade in along the header's bottom edge (`.main-header::after`), and the edge itself turns frosty (`--snow` mixed into `--line`). They stay for the visit. Wide and low on purpose: small bumps on a white line looked like a rendering fault.
 - **Nothing moves or takes room:** the header's height is the same in and out of the season, so the toolbar and the grid stay where they are.
 
+### Assassin's Creed Day
+
+21 December, by the visitor's own calendar (`isACDay` in `js/app.js`): the fans' day for the series, on the date of Desmond's "On this day" line. Unlike the Easter eggs it is meant to be seen, so it names the day in plain words. It switches itself on and off, stores nothing, and stays out of the feature list and the changelog. Only the app does it.
+
+```html
+<aside class="day-banner" id="dayBanner" aria-labelledby="dayBannerTitle" hidden>
+  <div class="day-banner-inner">
+    <p class="day-banner-title" id="dayBannerTitle">
+      <svg class="day-banner-mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use href="images/emblem.svg#mark"/></svg>
+      <span>Assassin's Creed Day</span>
+    </p>
+    <p class="day-banner-text">Fans celebrate the series every 21 December, the day in 2012 the world was due to end. Desmond Miles had other plans.</p>
+    <a class="link" href="#characters/desmond-miles">Meet Desmond Miles →</a>
+  </div>
+</aside>
+```
+
+- **The bar** (`.day-banner`) sits under the header, above the sign-in banner, on every view, all day. It is a full-width bar ([section 5](#5-layout-and-widths)) with its content centred: the mark (22 px, no database) and the day's name in Cinzel (`--fs-lg`, gold; `--fs-base` on phones), one sentence in `--text` that says what the day is, and a `.link` to Desmond's page. One row from about 1360 px up; below that the name, the sentence and the link take a line each. It scrolls away with the page, nothing in it moves, and it has no close button (a dismissal would have to be stored, and it is gone the next day).
+- **The greeting:** as the page opens, the centre-screen celebration in gold with the brand mark in the medal's place, "Happy Assassin's Creed Day!" over the Creed's first line, and the milestone's gold confetti: `ACDB.showCelebration(title, { mark: true, note })` and `ACDB.launchConfetti('rank')` from `greetACDay()`. Once per page load, like the festive flurry: a reload plays it again, changing tab doesn't. Under reduced motion the message shows and nothing falls.
+- **The footer's "On this day" line** is there too, as on any anniversary.
+- Wording stays spoiler-free: the day is named for what fans do, and Desmond's line says no more than the footer's.
+
 ### Dialogs
 
 ```html
@@ -478,10 +500,10 @@ From 1 December to 5 January, by the visitor's own calendar, `init()` puts `.fes
 - A new error message also says what to do next ("Couldn't publish. Check your connection and try again.").
 - Don't use toasts for information the visitor must act on; use a dialog or inline text.
 - `ACDB.showToast(message, kind, ms)` keeps a longer message up for `ms` (the leaderboard climb's two sentences get 5 seconds). Leave it out for anything short.
-- `ACDB.showCelebration()` and the confetti are only for completing a set and for a leaderboard milestone (see **Climbing the leaderboard** below). The set message is green, the owned colour; the milestone is gold.
+- `ACDB.showCelebration()` and the confetti are only for completing a set, for a leaderboard milestone (see **Climbing the leaderboard** below) and for the greeting on Assassin's Creed Day (above). The set message is green, the owned colour; the milestone and the greeting are gold.
 - **The confetti** (`ACDB.launchConfetti(kind)`, one function for both): three volleys about a second apart (`CONFETTI_VOLLEYS` in `js/utils.js`), each a burst from both bottom corners that rises, spreads and falls; a shower falls from the top all the while. The two corners never fire together and no two runs are timed alike: in each volley one corner, picked by chance, goes first and the other answers 0.3 to 0.5 seconds later, the second and third volleys come up to 0.12 seconds early or late, the middle volley reaches a little lower, and each corner's shot a little higher or lower than its volley's. All of it passes behind the message, which stays 5 seconds. 400 pieces (about 200 at 768 px and below) in three shapes, 9 to 16 px (7 to 13 on phones), each turning and fluttering on a path of its own.
-  - Its colours are tokens, by what is celebrated: gold, green (owned) and `--text` for a set; gold and `--text` only for a leaderboard milestone (`'rank'`), where nothing was owned or completed.
-  - **It lasts about 6 seconds**, the owner's call (it was first built to end inside 5), and the container is removed at 6.5. That is a second past the five after which the accessibility guidelines ask for a way to pause movement; it is accepted here, as with the festive flurry, because it ends by itself, only follows something the visitor has just done, and is left out under reduced motion. Don't lengthen or loop it without adding a way to stop it.
+  - Its colours are tokens, by what is celebrated: gold, green (owned) and `--text` for a set; gold and `--text` only for a leaderboard milestone and the Assassin's Creed Day greeting (`'rank'`), where nothing was owned or completed.
+  - **It lasts about 6 seconds**, the owner's call (it was first built to end inside 5), and the container is removed at 6.5. That is a second past the five after which the accessibility guidelines ask for a way to pause movement; it is accepted here, as with the festive flurry, because it ends by itself, only follows something the visitor has just done (or, on Assassin's Creed Day, plays once as the page opens, like the flurry), and is left out under reduced motion. Don't lengthen or loop it without adding a way to stop it.
   - Left out under reduced motion.
 
 ### Empty state (a search or filter that finds nothing)
@@ -923,4 +945,7 @@ Owner decisions this book rests on, so they aren't reopened:
   - Worked out in the browser from the leaderboard's answer: no Worker change, and one new stored value (`acdb_rank`), named on the privacy page.
   - The owner, on seeing it: the confetti should be more substantial and last longer, for sets and places alike. It went from 60 pieces falling for at most 3.5 seconds to corner bursts and a shower. Built first to end inside 5 seconds; the owner then asked for about 6 seconds and more than one firing, so it is three volleys, 400 pieces, about 6 seconds (see The confetti in [section 6](#6-components)). Then, to give it some life, the corners stopped firing together: one leads by chance and the other answers a moment later, differently every time. The messages stay 5 seconds (a set's was 3) so they don't leave long before the confetti does. A place's confetti also lost its green.
   - Floated and not built: "2 more to pass …" beside the row (it nudges people to compete) and Brotherhood titles for the milestones.
+- **21 Dec 2026, Assassin's Creed Day:** the footer's line for 21 December never named the day, and the owner wanted it prominent, special and clear. Built as a preview for the owner to look at: a bar under the header that names the day all day, and a gold greeting with confetti as the page opens.
+  - Once per page load and no close button on the bar, so nothing is stored and `privacy.html` is unchanged. Once a day per browser, or a bar that can be dismissed, would each need a stored value and a line there.
+  - The celebration and the confetti now have a third use, and the only one that doesn't follow something the visitor did.
 - **11 Nov 2026, DLC cards:** a game's page shows its DLCs as cover cards rather than rows with a 36 px cover, which made the art hard to see. Elsewhere the DLC rows keep their shape with bigger covers: 64 px in the Games tab's story order (smaller than the game cards' 88 px) and 48 px in Complete Lore (a book cover's width; the gold stripe, kind line and missing number still keep them from passing for books). A DLC without a cover of its own (32 of 72 at the time) shows its game's art, blurred and darkened, under the controller icon, so a page like Shadows' isn't a wall of empty boxes.
