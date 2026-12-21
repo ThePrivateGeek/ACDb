@@ -1999,15 +1999,16 @@ window.ACDB = window.ACDB || {};
     // ---- Assassin's Creed Day: 21 December, by the visitor's own calendar ----
     // The fans' day for the series, on the date of Desmond's line above. A
     // bar under the header names it all day, on every view (#dayBanner in
-    // index.html), and a gold greeting with confetti opens the page: once
-    // per page load, like the festive flurry, so nothing is stored.
+    // index.html), the logo glows bright (.ac-day in css/style.css), and a
+    // gold greeting with confetti opens the page: once per page load, like
+    // the festive flurry, so nothing is stored.
     function isACDay(now) {
         return now.getMonth() === 11 && now.getDate() === 21;
     }
 
     function greetACDay() {
         ACDB.launchConfetti('rank');
-        ACDB.showCelebration("Happy Assassin's Creed Day!", { mark: true, note: 'Nothing is true, everything is permitted.' });
+        ACDB.showCelebration("Happy Assassin's Creed Day!", { mark: true, note: 'Thank you, Desmond.' });
     }
 
     // ---- The festive season: a hat on the logo and snow in the header ----
@@ -2057,6 +2058,7 @@ window.ACDB = window.ACDB || {};
         footerToday.hidden = !today;
         footerToday.textContent = today;
         if (isACDay(new Date())) {
+            document.documentElement.classList.add('ac-day');   // the logo's brighter glow
             document.getElementById('dayBanner').hidden = false;
             // Once the page has drawn, so the greeting opens over the collection
             setTimeout(greetACDay, 800);

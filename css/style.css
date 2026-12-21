@@ -6120,7 +6120,19 @@ a.ftree-node:hover .ftree-name {
    21 December only (isACDay in js/app.js): a bar under the header, on every
    view, that names the day. A full-width bar like the sign-in banner under
    it, but centred, with the day's name in the title font. It scrolls away
-   with the page and nothing in it moves. */
+   with the page and nothing in it moves. The logo's emblem, which always
+   has a faint gold glow that breathes (symbolPulse), glows bright for the
+   day, on the same four-second rhythm (.ac-day on <html>). */
+.ac-day .ac-symbol {
+    filter: drop-shadow(0 0 3px var(--gold)) drop-shadow(0 0 16px var(--gold));
+    animation-name: dayGlow;
+}
+
+@keyframes dayGlow {
+    0%, 100% { filter: drop-shadow(0 0 3px var(--gold)) drop-shadow(0 0 16px var(--gold)); }
+    50% { filter: drop-shadow(0 0 6px var(--gold-strong)) drop-shadow(0 0 28px var(--gold-strong)); }
+}
+
 .day-banner {
     padding: var(--s3) 2rem;
     background: linear-gradient(90deg, transparent, var(--gold-tint-2) 30%, var(--gold-tint-2) 70%, transparent);
@@ -6163,6 +6175,12 @@ a.ftree-node:hover .ftree-name {
 .day-banner-text {
     color: var(--text);
     font-size: var(--fs-md);
+}
+
+/* Ezio's farewell, for Desmond: the sentence's last words, kept whole */
+.day-banner-farewell {
+    font-style: italic;
+    white-space: nowrap;
 }
 
 .day-banner .link {
