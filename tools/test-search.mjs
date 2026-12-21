@@ -367,6 +367,10 @@ check(S.reply('nothing is true') === 'Everything is permitted.', '"nothing is tr
 check(S.reply('  Nothing is true, everything is permitted. ') === 'We work in the dark to serve the light. We are Assassins.', 'case and punctuation don\'t matter to a reply');
 check(S.reply('Requiescat in pace') === 'Rest in peace.', '"requiescat in pace" gets its reply');
 check(S.reply("Assassin's Creed Day") === '21 December. Thank you, Desmond.' && S.reply('assassin’s creed day?') === S.reply('AC Day'), '"assassin\'s creed day" and "ac day" get the day\'s reply, with either apostrophe', S.reply("Assassin's Creed Day"));
+check(S.isACDay("Assassin's Creed Day") && S.isACDay(' Ac day ') && S.isACDay('AC-Day!'), 'the day\'s phrases are known as such, whatever their case and punctuation');
+for (const text of ['', 'day', "assassin's creed", 'ac day statue', 'acday', 'nothing is true']) {
+    check(!S.isACDay(text), `"${text}" is not the day's phrase`);
+}
 for (const text of ['', 'ezio', 'nothing', 'nothing is true statue', 'is nothing true', "assassin's creed", 'day', "assassin's creed day statue"]) {
     check(S.reply(text) === null, `"${text}" gets no reply`, S.reply(text));
 }

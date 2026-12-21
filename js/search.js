@@ -631,6 +631,13 @@
         return REPLIES[wordsOf(searchKey(text)).trim()] || null;
     }
 
+    // The day's own phrases: app.js also answers them in the middle of the
+    // screen, since the line above the results is easy to miss and sits
+    // behind a phone's keyboard
+    function isACDay(text) {
+        return ['assassins creed day', 'ac day'].includes(wordsOf(searchKey(text)).trim());
+    }
+
     // ---- Another: Eagle Vision ----
     // "eagle vision", typed as the whole search (case and punctuation
     // aside), switches Eagle Vision on or off in app.js. It is searched as
@@ -639,5 +646,5 @@
         return wordsOf(searchKey(text)).trim() === 'eagle vision';
     }
 
-    A.search = { key: searchKey, parse, reply, isEagleVision, words: { kinds: KIND_WORDS, games: GAME_NAMES } };
+    A.search = { key: searchKey, parse, reply, isACDay, isEagleVision, words: { kinds: KIND_WORDS, games: GAME_NAMES } };
 })();

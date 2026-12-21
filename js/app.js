@@ -725,6 +725,7 @@ window.ACDB = window.ACDB || {};
     function renderItems() {
         if (!searchIsWide()) wideSearchText = null;
         eagleTyped = ACDB.search.isEagleVision(dom.searchInput.value);
+        dayTyped = ACDB.search.isACDay(dom.searchInput.value);
         const items = getFilteredItems();
         dom.itemsContainer.innerHTML = '';
         updateResultsCount(items);
@@ -1227,6 +1228,9 @@ window.ACDB = window.ACDB || {};
             // An Easter egg: typing "eagle vision" switches Eagle Vision
             // on, and typing it again switches it off
             if (!eagleTyped && ACDB.search.isEagleVision(dom.searchInput.value)) setEagleVision(!eagleVisionOn());
+            // Another: "assassin's creed day" is answered in the middle of
+            // the screen too, once each time it is typed
+            if (!dayTyped && ACDB.search.isACDay(dom.searchInput.value)) (isACDay(new Date()) ? greetACDay : thankDesmond)();
             renderItems();
         }, 200));
 
@@ -2004,6 +2008,18 @@ window.ACDB = window.ACDB || {};
     // the festive flurry, so nothing is stored.
     function isACDay(now) {
         return now.getMonth() === 11 && now.getDate() === 21;
+    }
+
+    // "assassin's creed day" or "ac day" typed as the whole search, on any
+    // day of the year: the reply above the results (REPLIES in
+    // js/search.js) is small and sits behind a phone's keyboard, so a gold
+    // message also shows in the middle of the screen. On the day itself it
+    // is the day's greeting again, confetti and all; on any other day this
+    // one, which says when the day is, with no confetti.
+    let dayTyped = false;   // the search text is the phrase (renderItems keeps it)
+
+    function thankDesmond() {
+        ACDB.showCelebration('Thank you, Desmond.', { mark: true, note: "Assassin's Creed Day, 21 December." });
     }
 
     function greetACDay() {
