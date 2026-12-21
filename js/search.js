@@ -621,6 +621,10 @@
         'we work in the dark': 'To serve the light.',
         'we work in the dark to serve the light': 'We are Assassins.',
         'requiescat in pace': 'Rest in peace.',
+        // Not the Creed: the fans' day for the series, whose date this
+        // names on any day of the year (the day itself is in app.js)
+        'assassins creed day': '21 December. Thank you, Desmond.',
+        'ac day': '21 December. Thank you, Desmond.',
     };
 
     function reply(text) {
