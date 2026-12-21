@@ -2009,8 +2009,12 @@ window.ACDB = window.ACDB || {};
     // index.html), the logo glows bright (.ac-day in css/style.css), and a
     // gold greeting with confetti opens the page: once per page load, like
     // the festive flurry, so nothing is stored.
+    // In 2026, its first year, it runs through 22 December as well (the
+    // owner's call: it went live late on the 21st). The footer's "On this
+    // day" line keeps to the 21st.
     function isACDay(now) {
-        return now.getMonth() === 11 && now.getDate() === 21;
+        if (now.getMonth() !== 11) return false;
+        return now.getDate() === 21 || (now.getDate() === 22 && now.getFullYear() === 2026);
     }
 
     // "assassin's creed day" or "ac day" typed as the whole search, on any
