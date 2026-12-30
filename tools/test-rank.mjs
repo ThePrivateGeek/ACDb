@@ -110,5 +110,34 @@ check([1, 2, 3, 4, 10, 11, 100, null].map(R.tier).join() === '3,2,2,1,1,0,0,0', 
     check(names(tie).endsWith('Ezio_A:50 Me_Myself:50'), 'a tie keeps the order of the names', names(tie));
 }
 
+// ---- wouldPlace: the invitation to publish ----
+{
+    check(R.wouldPlace(SMALL, 250) === 3, 'a collector not on the board takes the place their count gives');
+    check(R.wouldPlace(SMALL, 500) === 1, 'more than everyone is first place');
+    check(R.wouldPlace(SMALL, 1) === 7, 'fewer than everyone is the place after the last');
+    check(R.wouldPlace(SMALL, 0) === null && R.wouldPlace(SMALL, -1) === null, 'nothing owned has no place');
+    // Before a name is chosen a tie counts against the collector...
+    check(R.wouldPlace(SMALL, 100) === 5, 'a tie without a name is the place behind it');
+    // ... and with one it is the board's order: most items, then the name
+    check(R.wouldPlace(SMALL, 100, 'Aaa_First') === 4, 'a tie won by the name');
+    check(R.wouldPlace(SMALL, 100, 'Zzz_Last') === 5, 'a tie lost by the name');
+    check(R.wouldPlace(SMALL, 250, 'ANYONE') === 3, "without a tie the name doesn't matter");
+    // A name already on the board is left out, as its own row is in a climb
+    check(R.wouldPlace(SMALL, 250, 'connor') === 3, "a name on the board doesn't count against itself");
+
+    // Only a place in the top 10 is an invitation
+    const twelve = board(Array.from({ length: 12 }, (_, i) => profile(`Collector_${String(i).padStart(2, '0')}`, 120 - i * 10)));
+    check(R.wouldPlace(twelve, 35) === 10, 'tenth place is said');     // nine have more
+    check(R.wouldPlace(twelve, 25) === null, 'eleventh place is not said');
+    check(R.wouldPlace(twelve, 1) === null, 'last place is not said');
+
+    // A full board that isn't everyone: below it, the place can't be told
+    const hundred = Array.from({ length: 100 }, (_, i) => profile(`Collector_${String(i).padStart(3, '0')}`, 1000 - i * 5));
+    check(R.wouldPlace(board(hundred, 250), 100) === null, 'below a full board nothing can be told');
+    check(R.wouldPlace(board(hundred, 250), 972) === 7, 'a place inside a full board');
+    check(R.wouldPlace({ profiles: hundred, total: null }, 100) === null, 'no total on a full board: nothing can be told');
+    check(R.wouldPlace(board([]), 5) === 1, 'an empty board: first place');
+}
+
 console.log(`${passed} passed${failed ? `, ${failed} failed` : ''}`);
 process.exit(failed ? 1 : 0);

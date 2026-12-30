@@ -131,6 +131,8 @@
                             <div class="account-menu-header" id="accountMenuHeader" hidden>
                                 <div class="account-menu-email" id="accountMenuEmail"></div>
                                 <div class="account-menu-status" id="accountMenuStatus"></div>
+                                <!-- Signing in publishes nothing: whether the collection is public, and the way to publish it (sharing.js) -->
+                                <div class="account-menu-status" id="accountMenuVisibility" hidden></div>
                             </div>
                             <div class="account-menu-signin" id="accountSignInRow" hidden>
                                 <button role="menuitem" class="google-signin-btn" id="accountSignIn">
@@ -618,6 +620,10 @@
                             <span class="stat-label">Completion</span>
                         </div>
                     </div>
+                    <!-- Where the collection would stand; only a place in the top 10 is said (sharing.js, rank.js) -->
+                    <p class="share-place" id="sharePlace" hidden>You'd be <strong class="place-figure" id="sharePlaceRank"></strong> on the Leaderboard.</p>
+                    <!-- Only when the window opened by itself, after signing in (sharing.js) -->
+                    <p class="form-hint share-signin-hint" id="shareInviteHint" hidden>You can publish at any time with <strong>Publish collection</strong>, at the top of the page.</p>
                     <!-- Signed out: the profile is owned by a token kept in this browser (sharing.js) -->
                     <p class="form-hint share-signin-hint" id="sharePublishHint" hidden>Without signing in, only this browser can update or delete your profile, and clearing its data takes that away.<span id="sharePublishSignIn"> <a href="#" id="sharePublishSignInLink" class="link">Sign in with Google</a> first to manage it from any device.</span></p>
                     <div class="form-actions">

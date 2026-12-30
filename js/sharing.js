@@ -47,7 +47,30 @@
         const shared = isShared();
         document.getElementById('shareBtn').hidden = shared;
         document.getElementById('accountProfile').hidden = !shared;
+        renderVisibility();
         if (document.getElementById('leaderboardView').style.display !== 'none') showLeaderboard();
+    }
+
+    // This browser holds the edit token of a profile published without
+    // signing in. Signed in, the account takes such a profile over
+    // (claimLegacyProfile); until it has, the profile is public all the same.
+    function hasUnclaimedProfile() {
+        return !!A.store.get(A.SHARE_TOKEN_KEY);
+    }
+
+    // Signing in publishes nothing, so the account menu says, under the
+    // sync line, whether the signed-in collection is public, with the way to
+    // publish it. Signed out there is no such line: the menu's header is
+    // hidden, and the collection is in this browser only.
+    function renderVisibility() {
+        const line = document.getElementById('accountMenuVisibility');
+        const name = A.isSignedIn() ? getShareName() : null;
+        const show = A.isSignedIn() && (!!name || !hasUnclaimedProfile());
+        line.hidden = !show;
+        if (!show) return;
+        line.innerHTML = name
+            ? `Public as <a class="link" role="menuitem" href="#profile/${A.escapeHTML(name.toLowerCase())}">${A.escapeHTML(name)}</a>`
+            : 'Your collection is private. <button type="button" class="link" role="menuitem" id="accountPublish">Publish collection</button>';
     }
 
     // The dialog takes focus when it opens and keeps Tab inside; closing it
@@ -66,7 +89,31 @@
         first.focus();
     }
 
+    // Where the collection would stand on the leaderboard, said where
+    // publishing is offered: "You'd be #7 on the Leaderboard." (the sums and
+    // the top-10 rule are in js/rank.js). `name` is the display name once
+    // one is known to be free; a tie turns on it.
+    let lastBoard = null;       // the leaderboard as last read (fetchLeaderboard)
+    let availableName = '';     // the name typed in the dialog, once it is free
+
+    function showSharePlace() {
+        const rank = lastBoard ? A.rank.wouldPlace(lastBoard, getOwnedItemIds().length, availableName) : null;
+        document.getElementById('sharePlace').hidden = rank === null;
+        if (rank !== null) document.getElementById('sharePlaceRank').textContent = `#${rank}`;
+    }
+
+    function publishFormShowing() {
+        return document.getElementById('shareModalOverlay').classList.contains('active')
+            && document.getElementById('shareFormSection').style.display !== 'none';
+    }
+
     function openShareModal() {
+        openShareDialog(false);
+    }
+
+    // `invite`: the dialog opened by itself to ask a signed-in collector
+    // whether to publish (invitePublish below), not from a button
+    function openShareDialog(invite) {
         const formSection = document.getElementById('shareFormSection');
         const manageSection = document.getElementById('shareManageSection');
         const successSection = document.getElementById('shareSuccessSection');
@@ -112,10 +159,14 @@
         }
 
         // Publish mode — show form
-        title.textContent = 'Publish Your Collection';
-        subtitle.textContent = A.isSignedIn()
-            ? 'Get a public page to show friends, and a spot on the Leaderboard. It updates automatically as your collection changes.'
-            : 'Get a public page to show friends, and a spot on the Leaderboard';
+        title.textContent = invite ? 'Publish your collection?' : 'Publish Your Collection';
+        subtitle.textContent = invite
+            ? 'Your collection is private: only you can see it. Publishing gives it a public page to show friends and a spot on the Leaderboard, and keeps both up to date as your collection changes.'
+            : A.isSignedIn()
+                ? 'Get a public page to show friends, and a spot on the Leaderboard. It updates automatically as your collection changes.'
+                : 'Get a public page to show friends, and a spot on the Leaderboard';
+        document.getElementById('shareCancel').textContent = invite ? 'Not now' : 'Cancel';
+        document.getElementById('shareInviteHint').hidden = !invite;
         document.getElementById('sharePreviewOwned').textContent = owned.length;
         document.getElementById('sharePreviewPct').textContent = pct;
         formSection.style.display = '';
@@ -130,7 +181,43 @@
         document.getElementById('sharePublishHint').hidden = A.isSignedIn();
         document.getElementById('sharePublishSignIn').hidden = !A.isSyncEnabled();
 
-        showShareModal(nameInput);
+        // The place from the board last read, so the line is there as the
+        // dialog opens, then from a fresh one (the browser keeps the
+        // leaderboard's answer for a minute). An extra: when the board can't
+        // be read, the line stays as it is.
+        availableName = '';
+        showSharePlace();
+        fetchLeaderboard().then(() => { if (publishFormShowing()) showSharePlace(); }).catch(() => {});
+
+        // Opened by a button, the cursor goes to the name. Opened by itself
+        // it doesn't: on a phone that would bring the keyboard up unasked.
+        showShareModal(invite ? document.getElementById('shareModalClose') : nameInput);
+    }
+
+    // ---- Asking once, after signing in ----
+    // Signing in publishes nothing, and a collector who expects otherwise
+    // only finds an empty spot on the leaderboard. So a signed-in collector
+    // with items and no profile is asked once whether to publish, in the
+    // publish dialog itself: as the first sync finishes after signing in, or
+    // on the next visit of someone who was signed in already. Only when
+    // nothing else is open and the visitor isn't typing; otherwise it waits
+    // for the next page load. This browser remembers that it has asked (and
+    // a collector who has published needs no asking).
+    const INVITED_KEY = 'acdb_publish_invited';
+
+    function invitePublish() {
+        if (!A.isSignedIn() || isShared() || hasUnclaimedProfile()) return;
+        if (A.store.get(INVITED_KEY) === '1') return;
+        // Until this device's first sync has finished, the collection here
+        // isn't the account's yet
+        if (A.getSyncOwner() !== A.getAccount().id || getOwnedItemIds().length === 0) return;
+        const focused = document.activeElement;
+        const busy = document.querySelector('.modal-overlay.active, .lightbox-overlay.active, .multi-select.open, #acdb-celebration.visible')
+            || A.isAccountMenuOpen()
+            || (focused && /^(INPUT|TEXTAREA|SELECT)$/.test(focused.tagName));
+        if (busy) return;
+        A.store.set(INVITED_KEY, '1');
+        openShareDialog(true);
     }
 
     function closeShareModal() {
@@ -148,6 +235,11 @@
     async function checkNameAvailability(name) {
         const status = document.getElementById('shareNameStatus');
         const submitBtn = document.getElementById('shareSubmit');
+
+        // The place said goes back to the one that needs no name, until
+        // this name is known to be free
+        availableName = '';
+        showSharePlace();
 
         if (name.length < 5) {
             status.textContent = name.length > 0 ? 'Minimum 5 characters' : '';
@@ -173,6 +265,8 @@
                 status.textContent = 'Available!';
                 status.style.color = 'var(--owned)';
                 submitBtn.disabled = false;
+                availableName = name;
+                showSharePlace();
             } else {
                 status.textContent = 'Already taken';
                 status.style.color = 'var(--danger-solid)';
@@ -213,6 +307,7 @@
             const data = await res.json();
 
             if (data.success) {
+                A.store.set(INVITED_KEY, '1');
                 if (signedIn) {
                     A.setShareName(data.displayName);
                 } else {
@@ -359,7 +454,8 @@
         const profiles = data.profiles;
         let total = Number.isInteger(data.total) ? data.total : null;
         if (total === null && profiles.length < LEADERBOARD_SIZE) total = profiles.length;
-        return { profiles, total };
+        lastBoard = { profiles, total };
+        return lastBoard;
     }
 
     // The leaderboard's top three beside "Showing all N items", read once per
@@ -555,6 +651,21 @@
         passed.forEach(other => other.animate([{ transform: `translateY(${-down}px)` }, { transform: 'none' }], timing));
     }
 
+    // The invitation above the leaderboard, for a visitor who isn't on it.
+    // A signed-in collector is told why they aren't: signing in publishes
+    // nothing. With the board read, it says where their items would put
+    // them, when that is a place worth saying (wouldPlace in js/rank.js).
+    function inviteHTML(board) {
+        const owned = getOwnedItemIds().length;
+        const rank = board ? A.rank.wouldPlace(board, owned) : null;
+        const place = rank === null ? ''
+            : `With your ${owned} ${owned === 1 ? 'item' : 'items'} you'd be <strong class="place-figure">#${rank}</strong>.`;
+        if (owned > 0 && A.isSignedIn() && !hasUnclaimedProfile()) {
+            return `Your collection is private, so you're not on here.${place ? ' ' + place : ''}`;
+        }
+        return place || 'Want to be on here?';
+    }
+
     async function showLeaderboard() {
         hideMainContent('leaderboard');
         document.getElementById('profileView').style.display = 'none';
@@ -575,7 +686,7 @@
             const name = getShareName();
             ctaEl.innerHTML = `${totalHTML('')}You're on the board as <a class="link" href="#profile/${name.toLowerCase()}">${A.escapeHTML(name)}</a>`;
         } else {
-            ctaEl.innerHTML = `${totalHTML('')}<span>Want to be on here?</span><button class="btn btn-sm btn-publish" id="leaderboardShareLink">Join the Leaderboard</button>`;
+            ctaEl.innerHTML = `${totalHTML('')}<span id="leaderboardInvite">${inviteHTML(null)}</span><button class="btn btn-sm btn-publish" id="leaderboardShareLink">Join the Leaderboard</button>`;
             document.getElementById('leaderboardShareLink').addEventListener('click', openShareModal);
         }
 
@@ -583,6 +694,10 @@
             const data = await fetchLeaderboard();
             const list = document.getElementById('leaderboardBody');
             list.innerHTML = '';
+
+            // The invitation can now say where the visitor would stand
+            const inviteEl = document.getElementById('leaderboardInvite');
+            if (inviteEl) inviteEl.innerHTML = inviteHTML(data);
 
             if (data.profiles.length === 0) {
                 list.innerHTML = '<li class="leaderboard-loading">No collectors yet. Be the first!</li>';
@@ -691,6 +806,7 @@
     A.isShared = isShared;
     A.updateShareButton = updateShareButton;
     A.openShareModal = openShareModal;
+    A.invitePublish = invitePublish;
     A.closeShareModal = closeShareModal;
     A.checkNameAvailability = checkNameAvailability;
     A.performShare = performShare;

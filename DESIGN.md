@@ -470,7 +470,7 @@ From 1 December to 5 January, by the visitor's own calendar, `init()` puts `.fes
     - opened from its address with nothing focused before it (a shared link, a reload), it leaves focus alone, like a page opened from a pasted link, so no ring shows on arrival; the first Tab lands on Close;
     - "Next" in a reading order line keeps focus on Next, so Enter walks the order;
     - a link in it that leads to another view (a game, a character, a reading order) closes it without returning focus (`closeModal({ leaveFocus: true })` from `handleHash()`), so the view it leads to can put focus on its page title.
-  - **The publish dialog** (`showShareModal` and `closeShareModal` in `js/sharing.js`) opens on the name field, moves focus to Copy once published, and returns it to the account button when its opener has gone (the header's Publish button after publishing).
+  - **The publish dialog** (`showShareModal` and `closeShareModal` in `js/sharing.js`) opens on the name field, moves focus to Copy once published, and returns it to the account button when its opener has gone (the header's Publish button after publishing). It is also the one dialog that can open by itself, once, to ask a signed-in collector whether to publish; then focus goes to Close (see **Inviting to publish** below).
   A dialog with an address pushes it on open and pushes the view's address on close, like the item modal. Opened over another view, it pushes a duplicate history entry instead, so Back closes it (`ACDB.pushReadOnlyHistoryState` for the item modal).
 - Esc is handled in one place, the `keydown` listener in `initEvents()` in `js/app.js`, in priority order (account menu, lightbox, dropdown, then dialogs). **Add a new dialog there**; don't add a second Esc listener.
 - Esc, the overlay and the close button all close it, **unless a choice is required** (the first sign-in merge dialog has no close button and ignores Esc and overlay clicks).
@@ -642,6 +642,29 @@ When a published collector owns more and moves up the board, the site says so (`
   - It is an extra: when the leaderboard can't be read, nothing is said and nothing breaks.
 - **Stored:** `acdb_rank` in the browser (the display name, the best place celebrated, the place last seen on the board), never sent, removed on sign-out and when the profile is deleted. `privacy.html` says so.
 
+### Inviting to publish
+
+Signing in publishes nothing: a signed-in collection is private until its owner publishes it. Collectors expected otherwise ("I'm signed in, why can't I see my collection publicly?"), so the site says so in the three places they would ask, and each has the way to publish beside it (`js/sharing.js`).
+
+- **Once, after signing in:** the publish dialog opens by itself and asks (`invitePublish`). Its title is "Publish your collection?", its first line "Your collection is private: only you can see it. …", its Cancel reads **Not now**, and a hint under the counts says "You can publish at any time with **Publish collection**, at the top of the page."
+  - Who: a signed-in collector with at least one item and no profile, as their first sync finishes: straight after signing in, or on the next visit of someone signed in already.
+  - Never over something else: not while a dialog, the lightbox, a dropdown, the account menu or a celebration is open, and not while the visitor is typing in a field. It then waits for the next page load.
+  - Focus goes to Close, not the name field (a dialog nobody asked for mustn't bring a phone's keyboard up). Opened from a button, the same dialog still opens on the name.
+  - Once per browser (`acdb_publish_invited`, never sent, named in `privacy.html`). Publishing also sets it, so deleting a profile later doesn't bring the question back.
+  - It only asks. Nothing is published unless the collector types a name and presses Publish.
+- **The account menu**, signed in, has a line under the sync line (`renderVisibility`):
+  ```html
+  <div class="account-menu-status" id="accountMenuVisibility">Your collection is private. <button type="button" class="link" role="menuitem" id="accountPublish">Publish collection</button></div>
+  ```
+  Published, it reads "Public as <a class="link" role="menuitem" href="#profile/name">Name</a>", a link to the profile. Both carry `role="menuitem"`, so a click closes the menu like any other entry. Signed out there is no line (the menu's header is hidden).
+- **The line above the leaderboard**, for a visitor who isn't on it (`inviteHTML`): "Your collection is private, so you're not on here." for a signed-in collector with items, then **Join the Leaderboard**. A visitor who is signed out, or owns nothing, still reads "Want to be on here?".
+- **"You'd be #7"** (`ACDB.rank.wouldPlace` in `js/rank.js`): where publishing is offered, the site says where the collection would stand, worked out in the browser from the leaderboard's answer and the visitor's own count.
+  - In the publish dialog, under the counts: `<p class="share-place">You'd be <strong class="place-figure">#7</strong> on the Leaderboard.</p>`. Above the leaderboard: "With your 45 items you'd be **#7**." in place of "Want to be on here?", signed in or out. `.place-figure` is the gold mono figure of a profile's counts.
+  - **Only a place in the top 10 is said**, the board's first milestone. Anything lower is no invitation, and last place is bad news; the line is then left out, and the rest stays as it is.
+  - **Never better than the place they get.** Before a display name is chosen a tie counts against the collector; once the dialog knows the typed name is free, the place is the board's own order (most items, then the name).
+  - Not in the account menu or on the header's button: the place is said where the board or the publish dialog is already on screen.
+  - It is an extra: when the leaderboard can't be read, or the place can't be told (below a full top 100), nothing is said.
+
 ### Icons
 
 - Icons are inline SVG, `viewBox="0 0 24 24"`, `fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"`. They take their colour from the text.
@@ -691,6 +714,7 @@ When a published collector owns more and moves up the board, the site says so (`
   - A new word goes in the lists at the top of `js/search.js`, with a test in `tools/test-search.mjs`. Don't add a word collectors search for on its own to the filler list ("display", "new", "first", "pieces"): a filler word typed alone finds every item. Don't read a bare "read", "want" or "need" as a status ("mary read" is a character).
   - The Games and Characters tabs keep their plain search boxes.
 - **Sign-in is optional everywhere.** Every feature must work signed out, from this browser's own copy of the collection. Signed-in-only extras say so with a `.link` to sign in, never a wall.
+- **Signing in publishes nothing.** A collection becomes public only when its owner types a display name and presses Publish. The site may ask and may invite (Inviting to publish in [section 6](#6-components)); it never publishes for anyone.
 - **Anything public** (profiles, the leaderboard, the collection's top collectors) shows the display name and counts only. A profile also lists the items owned, and one that follows a signed-in collection can be sorted by the order they were added in; the dates and times behind that order never leave the Worker.
 - **Numbers about everyone's collections** (Most owned, the Collectors line) are totals with no names, and a total under 3 never leaves the Worker: with a few dozen collectors, "on 1 wishlist" could point at someone. The minimum is applied where the data is, never only in the page.
 - **How many collectors:** the number of public profiles is said in words where it invites ("All 10 collectors →" on the collection, "10 collectors so far." above the leaderboard), never as a number on a header tab: there it reads as a notification, and on phones the Leaderboard tab is off the edge of the row.
@@ -959,3 +983,7 @@ Owner decisions this book rests on, so they aren't reopened:
   - It went live late on the 21st, and the owner's Reddit post about it sat in a moderation queue, so in 2026 it runs to the end of 22 December (the owner's call). That one year only: built so, without asking, because the reason was this year's; make it both days every year if the owner prefers.
   - Desmond gives his life on this day in the story, so the owner asked whether confetti fits. It stays: fans and Ubisoft keep the day as a celebration of the series, and the confetti is gold and white only. The greeting's second line became "Thank you, Desmond." (it was the Creed's first line), and the bar's sentence ends with Ezio's farewell, "Requiescat in pace, fratello mio.", the owner's addition. The owner's call with it: don't worry about spoilers on this day.
 - **11 Nov 2026, DLC cards:** a game's page shows its DLCs as cover cards rather than rows with a 36 px cover, which made the art hard to see. Elsewhere the DLC rows keep their shape with bigger covers: 64 px in the Games tab's story order (smaller than the game cards' 88 px) and 48 px in Complete Lore (a book cover's width; the gold stripe, kind line and missing number still keep them from passing for books). A DLC without a cover of its own (32 of 72 at the time) shows its game's art, blurred and darkened, under the controller icon, so a page like Shadows' isn't a wall of empty boxes.
+- **30 Dec 2026, signing in publishes nothing, and the site says so:** the owner proposed publishing every collection at sign-in, since few collectors seemed to know about publishing (4 of the 15 syncing collections were public) and a signed-in collector expects to be visible. Not done: a profile needs a name the collector picks (the only automatic one is the Google name, often a real name), the collectors already signed in had been promised a private collection, and what someone owns is theirs to show. Built in its place, with the owner's yes: the site asks once after signing in, the account menu says "Your collection is private" with the way to publish, and the line above the leaderboard tells a signed-in collector why they aren't on it (Inviting to publish in [section 6](#6-components)).
+  - The asking is the publish dialog opening by itself, for collectors already signed in too, on their next visit. One mechanism for both, and once per browser.
+  - "You'd be #7 on the Leaderboard." is the owner's idea of an incentive, reworded. It is said in the publish dialog and above the leaderboard, and only for a place in the top 10: on the day it was built, eight of the eleven unpublished collections would have stood there, and the two with one item each would have been told they were last.
+  - Publishing stays a choice, so the privacy page only gained a sentence saying that signing in doesn't publish, and one about the question being asked once.

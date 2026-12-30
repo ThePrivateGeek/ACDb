@@ -196,7 +196,10 @@
         } else {
             A.showToast(`Signed in as ${email}. Your collection is synced.`, 'success');
         }
-        if (A.claimLegacyProfile) A.claimLegacyProfile();
+        // A profile published from this browser before signing in becomes the
+        // account's; a collector with none is asked once whether to publish
+        await A.claimLegacyProfile();
+        A.invitePublish();
     }
 
     // The server no longer accepts the session (expired or revoked). Keep
@@ -406,6 +409,10 @@
         });
         el('accountSignIn').addEventListener('click', beginSignIn);
         el('accountProfile').addEventListener('click', () => A.openShareModal());
+        // "Your collection is private. Publish collection" (drawn by sharing.js)
+        el('accountMenuVisibility').addEventListener('click', (e) => {
+            if (e.target.closest('#accountPublish')) A.openShareModal();
+        });
         el('syncBannerSignIn').addEventListener('click', beginSignIn);
         ['shareSignInLink', 'sharePublishSignInLink'].forEach(id => {
             el(id).addEventListener('click', (e) => {
@@ -441,7 +448,9 @@
         if (redirectMessage) A.showToast(redirectMessage);
         if (!isSyncEnabled()) return;
         if (pendingCode) completeSignIn();
-        else if (isSignedIn()) A.startSync();
+        // Signed in already: once this visit's sync is through, a collector
+        // with no profile is asked once whether to publish (sharing.js)
+        else if (isSignedIn()) A.startSync().then(() => A.invitePublish());
     }
 
     // Expose on namespace

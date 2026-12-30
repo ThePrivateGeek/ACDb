@@ -10,6 +10,9 @@
 // Nothing here asks the Worker for anything new: the place is worked out in
 // the browser from the leaderboard's own answer (the top 100 and their
 // counts). Being overtaken is never mentioned.
+//
+// The same sums tell a collector who hasn't published where they would
+// stand (wouldPlace), for the invitations to publish in js/sharing.js.
 
 (function () {
     'use strict';
@@ -94,6 +97,21 @@
     function milestoneNote(c) {
         if (c.rank !== 1) return climbText(c);
         return c.passed ? `You passed ${c.passed}. You're #1!` : "You're #1!";
+    }
+
+    // The place a collector who isn't on the board would take with `count`
+    // items, for the invitation to publish ("You'd be #7 on the
+    // Leaderboard."). Before a display name is chosen a tie counts against
+    // them, so the place said is never better than the one they get; with
+    // the name it is the board's own order. Null when it can't be told, and
+    // when it isn't an invitation: only a place in the top 10 is said.
+    function wouldPlace(board, count, name = '') {
+        if (!(count > 0)) return null;
+        const all = field(board, name);
+        const me = entry(name, count);
+        const ahead = all.others.filter(p => (name ? sortsBefore(p, me) : p.ownedCount >= me.ownedCount)).length;
+        if (!all.whole && ahead === all.others.length) return null;
+        return tier(ahead + 1) > 0 ? ahead + 1 : null;
     }
 
     // The board with the visitor's own row at `count` items, moved to where
@@ -229,8 +247,8 @@
     }
 
     // Expose on namespace
-    A.rank = { ownedChanged, published, placeOwn, seenOnBoard, forget };
+    A.rank = { ownedChanged, published, placeOwn, wouldPlace, seenOnBoard, forget };
     // For tools/test-rank.mjs
-    A.rankInternals = { climb, climbText, tier, milestoneNote, placeOwn };
+    A.rankInternals = { climb, climbText, tier, milestoneNote, placeOwn, wouldPlace };
 
 })();

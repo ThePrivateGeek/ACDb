@@ -3495,6 +3495,14 @@ button.stats-bar-row {
     font-size: var(--fs-xl);
 }
 
+/* "You'd be #7 on the Leaderboard.", under the counts */
+.share-place {
+    margin: calc(-1 * var(--s2)) 0 var(--s4);
+    color: var(--text-2);
+    font-size: var(--fs-md);
+    text-align: center;
+}
+
 .share-success {
     text-align: center;
     padding: 1rem 0;
@@ -5260,7 +5268,10 @@ a.ftree-node:hover .ftree-name {
     color: var(--text-2);
 }
 
-.profile-stat {
+/* A figure in a sentence: a profile's counts, and the place a collection
+   would take on the leaderboard */
+.profile-stat,
+.place-figure {
     color: var(--gold);
     font-family: var(--font-data);
     font-weight: 700;
@@ -6069,12 +6080,22 @@ a.ftree-node:hover .ftree-name {
     word-break: break-all;
 }
 
-.account-menu-status {
-    padding: 0 0.9rem 0.5rem;
+/* Signed in: the email, then one line each for syncing and for whether the
+   collection is public */
+.account-menu-header {
+    padding-bottom: 0.5rem;
     margin-bottom: 0.3rem;
     border-bottom: 1px solid var(--line);
+}
+
+.account-menu-status {
+    padding: 0 0.9rem;
     color: var(--text-3);
     font-size: var(--fs-xs);
+}
+
+.account-menu-status + .account-menu-status {
+    margin-top: var(--s1);
 }
 
 .account-menu-item {
