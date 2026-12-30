@@ -9,7 +9,6 @@ Workers **Free** plan; no payment method is needed. If a screen asks for a card,
 | Kind | Name | Value |
 |---|---|---|
 | D1 binding | `DB` | database `acdb` |
-| KV binding | `ACDB` | the pre-D1 profile store; no longer read, kept as a frozen backup (see Cleanup) |
 | Variable | `GOOGLE_CLIENT_ID` | OAuth client id (see Google Cloud below) |
 | Secret | `GOOGLE_CLIENT_SECRET` | that client's secret |
 | Cron trigger | — | `0 3 * * *` (daily cleanup of expired sessions and rate-limit rows) |
@@ -279,7 +278,7 @@ Done 2026-10-13, one week after the switch:
 2. The `PROFILES_BACKEND` variable and the `ADMIN_KEY` secret were removed from the Worker settings
    (after the new code was deployed: the old code fell back to KV when the variable was missing).
 
-Still to do, a few weeks later (around mid-November 2026): delete the KV backup. It is a frozen copy of the
-profiles as of 2026-10-06 and its keys are the raw edit tokens of signed-out profiles, so it should not be
-kept indefinitely. Worker → Settings → **Bindings** → remove `ACDB` → Deploy, then Storage & Databases →
-KV → the namespace → **Delete**. Deleting it cannot be undone.
+Done 2026-12-30: the KV backup is gone. It was a frozen copy of the profiles as of 2026-10-06, and its
+keys were the raw edit tokens of signed-out profiles, so it was not to be kept. The `ACDB` binding was
+removed from the Worker (Settings → **Bindings**), then the `ACDB` namespace was deleted. All nine of its
+profiles were checked to be in D1 first. Nothing of the pre-D1 store is left in Cloudflare.

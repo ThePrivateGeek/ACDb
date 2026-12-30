@@ -4,8 +4,6 @@
 //
 // Bindings (dashboard → Worker → Settings → Bindings):
 //   DB    D1 database "acdb" (schema: worker/migrations/, applied in order)
-//   ACDB  KV namespace: the pre-D1 profile store, no longer read. Kept for now
-//         as a frozen backup; it holds raw edit tokens, so delete it in time.
 // Variables and secrets (dashboard → Worker → Settings → Variables and Secrets):
 //   GOOGLE_CLIENT_ID      text: OAuth client id (Google Cloud → Credentials)
 //   GOOGLE_CLIENT_SECRET  secret: that client's secret
