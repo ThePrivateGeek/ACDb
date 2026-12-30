@@ -312,6 +312,70 @@ const change = (id, data, updatedAt = Date.now()) => ({ id, data: { owned: true,
     check('token profile delete works', r.status === 200 && !profileRow(env, 'DeleteMe1'));
 }
 
+// ---------------------------------------------------------------- the order items were added in
+{
+    const env = { DB: makeD1() };
+    const w = await freshWorker();
+    addSession(env, 'sub-o', 'tok-o');
+    const auth = { Authorization: 'Bearer tok-o' };
+    const put = changes => call(w, env, req('/collection', { method: 'PUT', body: { changes }, headers: auth }));
+    const page = async () => (await call(w, env, req('/profile/orderone'))).data;
+    const ownedAt = id => env.DB.db.prepare("SELECT owned_at FROM items WHERE sub = 'sub-o' AND item_id = ?").get(id).owned_at;
+    const t = Date.now() - 100000;
+
+    await put([change(1, {}, t + 1), change(2, {}, t + 3), change(3, {}, t + 2), change(4, { owned: false, wishlist: true }, t + 4)]);
+    await call(w, env, req('/share', { method: 'POST', body: { displayName: 'OrderOne' }, headers: auth }));
+    let p = await page();
+    check('a linked profile lists its items newest added first', JSON.stringify(p.addedOrder) === '["2","3","1"]', JSON.stringify(p.addedOrder));
+    check('ownedItems is still in id order', JSON.stringify(p.ownedItems) === '["1","2","3"]', JSON.stringify(p.ownedItems));
+    check('a profile answers the order, never a time', Object.keys(p).sort().join() === 'addedOrder,displayName,lastUpdated,ownedCount,ownedItems' && !/owned_?at/i.test(JSON.stringify(p)), Object.keys(p).join());
+    check('an item that isn\'t owned has no added time', ownedAt(4) === null, ownedAt(4));
+
+    await put([change(1, { notes: 'a note' }, t + 10)]);
+    p = await page();
+    check('a later edit to an owned item doesn\'t move it', ownedAt(1) === t + 1 && JSON.stringify(p.addedOrder) === '["2","3","1"]', `${ownedAt(1) - t} ${JSON.stringify(p.addedOrder)}`);
+
+    await put([change(4, {}, t + 20)]);
+    p = await page();
+    check('a wishlist item that becomes owned is added then', ownedAt(4) === t + 20 && JSON.stringify(p.addedOrder) === '["4","2","3","1"]', JSON.stringify(p.addedOrder));
+
+    await put([change(2, { owned: false }, t + 30)]);
+    p = await page();
+    check('an item no longer owned leaves the order and loses its time', ownedAt(2) === null && JSON.stringify(p.addedOrder) === '["4","3","1"]', JSON.stringify(p.addedOrder));
+    await put([change(2, {}, t + 40)]);
+    p = await page();
+    check('owned again counts as added again', ownedAt(2) === t + 40 && JSON.stringify(p.addedOrder) === '["2","4","3","1"]', JSON.stringify(p.addedOrder));
+
+    await put([change(3, { owned: false }, t + 1)]);
+    check('an edit older than the stored one changes nothing', ownedAt(3) === t + 2, ownedAt(3));
+
+    await put([change(7, {}, t + 50), change(8, {}, t + 50)]);
+    p = await page();
+    check('items added at the same moment: the higher id first', p.addedOrder.slice(0, 2).join() === '8,7', JSON.stringify(p.addedOrder));
+
+    // Rows from before the column existed (0003's second statement fills them in)
+    env.DB.db.exec("UPDATE items SET owned_at = NULL WHERE sub = 'sub-o' AND item_id IN (4, 8)");
+    p = await page();
+    check('items with no added time come last', p.addedOrder.slice(-2).join() === '8,4' && p.addedOrder.length === 6, JSON.stringify(p.addedOrder));
+    await put([change(8, { notes: 'x' }, t + 60)]);
+    check('an owned item with no time takes its next edit\'s', ownedAt(8) === t + 60, ownedAt(8));
+    const backfill = readFileSync(join(migrations, '0003_owned_at.sql'), 'utf8').match(/^UPDATE items SET owned_at[^;]+;/m);
+    env.DB.db.exec(backfill[0]);
+    const updatedAt4 = env.DB.db.prepare("SELECT updated_at FROM items WHERE sub = 'sub-o' AND item_id = 4").get().updated_at;
+    check('the migration gives older owned items their last edit\'s time', ownedAt(4) === updatedAt4 && ownedAt(1) === t + 1, `${ownedAt(4)} ${updatedAt4}`);
+    await put([change(9, { owned: false, wishlist: true }, t + 70)]);
+    env.DB.db.exec(backfill[0]);
+    check('and leaves items that aren\'t owned without one', ownedAt(9) === null, ownedAt(9));
+
+    let r = await call(w, env, req('/account/export', { headers: auth }));
+    const exported = Object.fromEntries(r.data.items.map(i => [i.id, i]));
+    check('the account export has each owned item\'s added time', exported[1].ownedAt === new Date(t + 1).toISOString() && !('ownedAt' in exported[9]), JSON.stringify(exported[1]));
+
+    r = await call(w, env, req('/share', { method: 'POST', body: { displayName: 'PlainList1', ownedItems: ['3', '1', '2'] }, ip: '6.6.6.6' }));
+    r = await call(w, env, req('/profile/plainlist1'));
+    check('a profile published without signing in has no order', r.status === 200 && !('addedOrder' in r.data) && r.data.ownedItems.length === 3, JSON.stringify(r.data));
+}
+
 // ---------------------------------------------------------------- played games
 {
     const env = { DB: makeD1() };

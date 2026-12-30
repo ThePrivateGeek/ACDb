@@ -14,7 +14,7 @@
 
 // Sent on every response as the ACDb-Worker header, so the live version can
 // be checked with curl. Change it with every deploy.
-const WORKER_VERSION = '2026-12-01';
+const WORKER_VERSION = '2026-12-29';
 
 const SITE_URL = 'https://acdb.theprivategeek.com';
 const ALLOWED_ORIGINS = [
@@ -297,18 +297,24 @@ const d1Profiles = {
     ).bind(nameLower).first();
     if (!row) return null;
     let ownedItems;
+    let addedOrder;
     if (row.sub === null) {
       ownedItems = JSON.parse(row.owned_items || '[]');
     } else {
-      // Linked to an account: read straight from the synced collection.
+      // Linked to an account: read straight from the synced collection, the
+      // item that became owned last first (ties, and any without a time, by
+      // the higher id). Only that order is public, never the times.
       const { results } = await env.DB.prepare(
-        'SELECT item_id FROM items WHERE sub = ? AND owned = 1 ORDER BY item_id'
+        'SELECT item_id FROM items WHERE sub = ? AND owned = 1 ORDER BY owned_at DESC, item_id DESC'
       ).bind(row.sub).all();
-      ownedItems = results.map(r => String(r.item_id));
+      addedOrder = results.map(r => String(r.item_id));
+      ownedItems = results.map(r => r.item_id).sort((a, b) => a - b).map(String);
     }
     return {
       displayName: row.display_name,
       ownedItems,
+      // A profile published without signing in is a plain list: no order
+      ...(addedOrder ? { addedOrder } : {}),
       ownedCount: row.owned_count,
       lastUpdated: new Date(row.last_updated).toISOString()
     };
@@ -741,14 +747,21 @@ async function handlePutCollection(request, env) {
     }
   }
 
+  // owned_at is the edit that made an item owned: set when it becomes owned,
+  // kept through later edits (a note, a price), cleared when it stops being
+  // owned. A profile's "recently added" order reads it (getByName).
   const statements = [env.DB.prepare('UPDATE users SET seq = seq + 1 WHERE sub = ?').bind(user.sub)];
   for (const [id, { data, updatedAt }] of latest) {
     statements.push(env.DB.prepare(
-      `INSERT INTO items (sub, item_id, data, owned, updated_at, seq)
-       VALUES (?1, ?2, ?3, ?4, ?5, (SELECT seq FROM users WHERE sub = ?1))
+      `INSERT INTO items (sub, item_id, data, owned, updated_at, seq, owned_at)
+       VALUES (?1, ?2, ?3, ?4, ?5, (SELECT seq FROM users WHERE sub = ?1), CASE WHEN ?4 = 1 THEN ?5 END)
        ON CONFLICT (sub, item_id) DO UPDATE SET
          data = excluded.data, owned = excluded.owned,
-         updated_at = excluded.updated_at, seq = excluded.seq
+         updated_at = excluded.updated_at, seq = excluded.seq,
+         owned_at = CASE
+           WHEN excluded.owned = 0 THEN NULL
+           WHEN items.owned = 1 AND items.owned_at IS NOT NULL THEN items.owned_at
+           ELSE excluded.updated_at END
        WHERE excluded.updated_at > items.updated_at`
     ).bind(user.sub, id, JSON.stringify(data), data.owned ? 1 : 0, updatedAt));
   }
@@ -787,7 +800,7 @@ async function handleAccountExport(request, env) {
 
   const [account, items, games] = await env.DB.batch([
     env.DB.prepare('SELECT email, created_at FROM users WHERE sub = ?').bind(user.sub),
-    env.DB.prepare('SELECT item_id, data, updated_at FROM items WHERE sub = ? ORDER BY item_id').bind(user.sub),
+    env.DB.prepare('SELECT item_id, data, updated_at, owned_at FROM items WHERE sub = ? ORDER BY item_id').bind(user.sub),
     env.DB.prepare('SELECT game_id, data, updated_at FROM game_progress WHERE sub = ? ORDER BY game_id').bind(user.sub)
   ]);
   const row = account.results[0];
@@ -798,7 +811,8 @@ async function handleAccountExport(request, env) {
     items: items.results.map(item => ({
       id: item.item_id,
       ...JSON.parse(item.data),
-      updatedAt: new Date(item.updated_at).toISOString()
+      updatedAt: new Date(item.updated_at).toISOString(),
+      ...(item.owned_at === null ? {} : { ownedAt: new Date(item.owned_at).toISOString() })
     })),
     games: games.results.map(game => ({
       id: game.game_id,

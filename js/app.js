@@ -682,18 +682,20 @@ window.ACDB = window.ACDB || {};
         });
     }
 
+    // Put a list of items, given in catalog order, in the order a Sort pick
+    // asks for (the collection's, and a profile's in js/sharing.js). Sorts
+    // the list itself; any other value leaves it in catalog order.
+    function sortItems(items, sortValue) {
+        if (sortValue === 'year-asc') items.sort((a, b) => a.year - b.year);
+        else if (sortValue === 'year-desc') items.sort((a, b) => (b.year - a.year) || (AC_DATABASE.indexOf(b) - AC_DATABASE.indexOf(a)));
+        else if (sortValue === 'name-asc') items.sort((a, b) => a.name.localeCompare(b.name));
+        else if (sortValue === 'name-desc') items.sort((a, b) => b.name.localeCompare(a.name));
+        else if (sortValue === 'recent') items.sort((a, b) => AC_DATABASE.indexOf(b) - AC_DATABASE.indexOf(a));
+        return items;
+    }
+
     function getFilteredItems() {
-        const results = filterItems(searchIsWide());
-        const sortValue = dom.sortBy.value;
-
-        // Sort
-        if (sortValue === 'year-asc') results.sort((a, b) => a.year - b.year);
-        else if (sortValue === 'year-desc') results.sort((a, b) => (b.year - a.year) || (AC_DATABASE.indexOf(b) - AC_DATABASE.indexOf(a)));
-        else if (sortValue === 'name-asc') results.sort((a, b) => a.name.localeCompare(b.name));
-        else if (sortValue === 'name-desc') results.sort((a, b) => b.name.localeCompare(a.name));
-        else if (sortValue === 'recent') results.sort((a, b) => AC_DATABASE.indexOf(b) - AC_DATABASE.indexOf(a));
-
-        return results;
+        return sortItems(filterItems(searchIsWide()), dom.sortBy.value);
     }
 
     // "Suggest a missing item" in the empty state: only for a search, since an
@@ -1854,6 +1856,9 @@ window.ACDB = window.ACDB || {};
             ACDB.nameCheckTimer = setTimeout(() => ACDB.checkNameAvailability(e.target.value.trim()), 400);
         });
 
+        // A profile's Sort pick
+        document.getElementById('profileSort').addEventListener('change', ACDB.sortProfile);
+
         // Profile back button
         document.getElementById('profileBackBtn').addEventListener('click', (e) => {
             e.preventDefault();
@@ -2143,6 +2148,7 @@ window.ACDB = window.ACDB || {};
     A.createItemCard = createCard;   // a character's items (js/characters-view.js)
     A.createCard = createCard;
     A.getFilteredItems = getFilteredItems;
+    A.sortItems = sortItems;
     A.initFilters = initFilters;
     A.populateCategoryFilter = populateCategoryFilter;
     A.populateTypeFilter = populateTypeFilter;

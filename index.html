@@ -729,10 +729,25 @@
                 </ol>
             </nav>
             <h2 class="page-title" id="profileName"></h2>
-            <div class="profile-stats">
-                <span id="profileOwned"></span>
-                <span id="profilePct"></span>
-                <span id="profileUpdated"></span>
+            <div class="profile-meta">
+                <div class="profile-stats">
+                    <span id="profileOwned"></span>
+                    <span id="profilePct"></span>
+                    <span id="profileUpdated"></span>
+                </div>
+                <!-- Shown once the profile has loaded with two or more items. The last
+                     option is taken out for a profile that doesn't know the order its
+                     items were added in (sharing.js) -->
+                <div class="profile-sort" id="profileSortRow" hidden>
+                    <label class="label" for="profileSort">Sort</label>
+                    <select id="profileSort" class="modal-select">
+                        <option value="year-desc" selected>Year (Newest First)</option>
+                        <option value="year-asc">Year (Oldest First)</option>
+                        <option value="name-asc">Name (A-Z)</option>
+                        <option value="name-desc">Name (Z-A)</option>
+                        <option value="added">Recently Added to Collection</option>
+                    </select>
+                </div>
             </div>
         </div>
         <div class="items-grid" id="profileItemsGrid"></div>

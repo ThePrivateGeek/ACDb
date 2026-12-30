@@ -5230,6 +5230,28 @@ a.ftree-node:hover .ftree-name {
     border-bottom: 1px solid var(--line);
 }
 
+/* A display name is one word of up to 25 characters: wider than a 360px
+   phone at the title's size, so there it breaks instead of widening the page */
+.profile-header .page-title {
+    overflow-wrap: anywhere;
+}
+
+/* The figures, with the Sort pick at the right; it drops under them where
+   the row is too narrow for both (phones) */
+.profile-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--s3) var(--s5);
+}
+
+.profile-sort {
+    display: flex;
+    align-items: center;
+    gap: var(--s2);
+}
+
 .profile-stats {
     display: flex;
     flex-wrap: wrap;

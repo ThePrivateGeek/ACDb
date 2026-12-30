@@ -14,7 +14,9 @@ Workers **Free** plan; no payment method is needed. If a screen asks for a card,
 | Secret | `GOOGLE_CLIENT_SECRET` | that client's secret |
 | Cron trigger | — | `0 3 * * *` (daily cleanup of expired sessions and rate-limit rows) |
 
-Schema files live in `migrations/` and are applied in order in the D1 console. Each one is safe to re-run.
+Schema files live in `migrations/` and are applied in order in the D1 console. Each one is safe to re-run,
+except the `ALTER TABLE` line of `0003_owned_at.sql` (a second run stops there with "duplicate column
+name" and changes nothing).
 
 ## Deploying code
 
@@ -232,6 +234,42 @@ No order: until this is deployed the address answers 404 and the site leaves bot
    curl.exe -s https://api.acdb.workers.dev/item-stats
    ```
    → starts with `{"collectors":` and lists items with an `owned` count of 3 or more.
+
+## Added order (29 Dec 2026)
+
+What changed: `items` has a new column, `owned_at`, the edit that made an item owned. A push sets it when
+an item becomes owned, keeps it through later edits (a note, a price) and clears it when the item stops
+being owned; owning it again counts as adding it again. `GET /profile/:name` for a profile linked to an
+account also answers `addedOrder`, the owned ids with the latest addition first (same moment: the higher
+id first), so the site can offer "Recently Added to Collection" on a profile. Only the order is public,
+never a time. `ownedItems` is unchanged (id order); a profile published without signing in has no
+`addedOrder`. `/account/export` lists `ownedAt` for each owned item.
+
+Items owned before the column existed get their last edit's time (the migration's second statement). For
+most that was the tick that made them owned; an item whose note or price was edited later sits higher
+than it should until it is unticked and ticked again.
+
+Order matters: column first, then the Worker, then the site. A Worker deployed before the column exists
+fails every sync push and every linked profile (500), so run step 1 first.
+
+1. D1 console: run the two statements of `migrations/0003_owned_at.sql`, one at a time, in order. Check:
+   ```sql
+   SELECT COUNT(*) AS owned, COUNT(owned_at) AS with_time FROM items WHERE owned = 1;
+   ```
+   → the two numbers are equal.
+2. Deploy `acdb-worker.js` as above, then:
+   ```
+   curl.exe -sI https://api.acdb.workers.dev/leaderboard
+   ```
+   → `acdb-worker: 2026-12-29`
+   ```
+   curl.exe -s https://api.acdb.workers.dev/profile/<a signed-in collector's name>
+   ```
+   → has `"addedOrder":[` and no time for any item.
+3. Push the site. On a signed-in collector's profile, Sort offers "Recently Added to Collection".
+
+If the site goes live before the Worker, nothing breaks: the answer has no `addedOrder`, so the site
+leaves that option out and the other orders work.
 
 ## Cleanup after the move to D1
 

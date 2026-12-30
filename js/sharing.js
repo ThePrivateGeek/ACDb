@@ -427,6 +427,50 @@
         A.renderSyncBanner();
     }
 
+    // The items of the profile on screen, in catalog order, and its grid in
+    // the order the Sort pick asks for.
+    //
+    // "Recently Added to Collection" is the order the collector's items
+    // became owned in, newest first. Only a profile that follows a signed-in
+    // collection knows it (the Worker's `addedOrder`, from 2026-12-29); for
+    // any other the option is taken out of the list.
+    //
+    // The pick isn't a saved setting: it is kept from one profile to the next
+    // until the page is reloaded. A profile without the order shows the
+    // default instead, and the pick is back on the next one that has it.
+    const PROFILE_SORT_DEFAULT = 'year-desc';
+    let profileItems = [];
+    let profileAdded = null;
+    let profileSortPick = PROFILE_SORT_DEFAULT;
+    let addedOption = null;
+
+    function renderProfileItems() {
+        const grid = document.getElementById('profileItemsGrid');
+        const sort = document.getElementById('profileSort').value;
+        const sorted = sort === 'added' && profileAdded ? profileAdded : A.sortItems([...profileItems], sort);
+        const fragment = document.createDocumentFragment();
+        sorted.forEach(item => fragment.appendChild(A.createCard(item)));
+        grid.innerHTML = '';
+        grid.appendChild(fragment);
+    }
+
+    // The visitor picked an order
+    function sortProfile() {
+        profileSortPick = document.getElementById('profileSort').value;
+        renderProfileItems();
+    }
+
+    // A profile has loaded: offer the orders it has, and show the visitor's
+    // pick when it is one of them
+    function setProfileSort() {
+        const select = document.getElementById('profileSort');
+        addedOption = addedOption || select.querySelector('option[value="added"]');
+        if (profileAdded) select.appendChild(addedOption);
+        else addedOption.remove();
+        select.value = profileSortPick === 'added' && !profileAdded ? PROFILE_SORT_DEFAULT : profileSortPick;
+        document.getElementById('profileSortRow').hidden = profileItems.length < 2;
+    }
+
     async function showProfile(name, fromLeaderboard = false) {
         hideMainContent();
         document.getElementById('leaderboardView').style.display = 'none';
@@ -446,6 +490,9 @@
         document.getElementById('profilePct').textContent = '';
         document.getElementById('profileUpdated').textContent = '';
         document.getElementById('profileItemsGrid').innerHTML = '';
+        profileItems = [];
+        profileAdded = null;
+        document.getElementById('profileSortRow').hidden = true;
 
         try {
             const res = await fetch(`${A.API_URL}/profile/${encodeURIComponent(name)}`);
@@ -465,17 +512,19 @@
             document.getElementById('profileUpdated').textContent = `Updated ${updated}`;
 
             // Render owned items as cards (once each: profiles saved before the
-            // Worker dropped duplicates may list an item more than once)
-            const grid = document.getElementById('profileItemsGrid');
-            const fragment = document.createDocumentFragment();
-            new Set(data.ownedItems).forEach(ref => {
-                const item = A.findItemByRef(ref);
-                if (item) {
-                    const card = A.createCard(item);
-                    fragment.appendChild(card);
-                }
-            });
-            grid.appendChild(fragment);
+            // Worker dropped duplicates may list an item more than once, and
+            // an old profile's item name can lead to an id it also lists).
+            // Kept in catalog order, which the sort's ties rely on.
+            const items = new Set(data.ownedItems.map(ref => A.findItemByRef(ref)).filter(Boolean));
+            profileItems = AC_DATABASE.filter(item => items.has(item));
+            // The same items, newest added first; any the order leaves out
+            // go last, so every order shows the same cards
+            if (Array.isArray(data.addedOrder)) {
+                const added = new Set(data.addedOrder.map(ref => A.findItemByRef(ref)).filter(item => items.has(item)));
+                profileAdded = [...added, ...profileItems.filter(item => !added.has(item))];
+            }
+            setProfileSort();
+            renderProfileItems();
         } catch {
             document.getElementById('profileName').textContent = 'Error loading profile';
         }
@@ -650,6 +699,7 @@
     A.showMainContent = showMainContent;
     A.hideMainContent = hideMainContent;
     A.showProfile = showProfile;
+    A.sortProfile = sortProfile;
     A.showLeaderboard = showLeaderboard;
     A.nameCheckTimer = nameCheckTimer;
     A.getProfileFromLeaderboard = () => profileFromLeaderboard;
