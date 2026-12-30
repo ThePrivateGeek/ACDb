@@ -9372,4 +9372,16 @@ const AC_DATABASE = [
     "type": "Puzzle",
     "characters": [1]
   },
+  {
+    "id": 770,
+    "name": "Unlock! Short Adventures: Assassin's Creed - Trial of the Initiate",
+    "game": "Assassin's Creed Brotherhood",
+    "year": 2026,
+    "category": "Board & Card Games",
+    "description": "Escape-room card game from Space Cowboys, officially licensed by Ubisoft: number 15 in the Unlock! Short Adventures series. Pisa, 1503: Gabriella, an initiate at the end of her training, gets a letter from Ezio that sends her to Nicolaus Copernicus at the university for one final challenge, which will prove her worthy of her Hidden Blade. A cooperative game for 1 to 6 players aged 10 and up that takes about 40 minutes, at difficulty level 2 of 3. It needs the free Unlock! app, which works without an internet connection once downloaded. Design by Cyril Demaegd, scenario by Juliette Brulon, artwork by Paul Vérité. Released in November 2026 at US$9.99.",
+    "contents": "30 cards",
+    "maker": "Space Cowboys",
+    "type": "Card Game",
+    "characters": [1]
+  },
 ];

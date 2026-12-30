@@ -1700,6 +1700,11 @@ const AC_IMAGES = {
         "images/other/unsolved-gold-and-crystal_02.webp",
         "images/other/unsolved-gold-and-crystal_03.webp",
     ],
+    "Unlock! Short Adventures: Assassin's Creed - Trial of the Initiate": [
+        "images/other/unlock-ac-trial-of-the-initiate.webp",
+        "images/other/unlock-ac-trial-of-the-initiate_01.webp",
+        "images/other/unlock-ac-trial-of-the-initiate_02.webp",
+    ],
 
     // ── Puzzles ──
     "Good Loot Gaming Puzzle: Assassin's Creed Legacy (1000 pieces)": [

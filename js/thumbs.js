@@ -302,6 +302,7 @@ const AC_THUMBS = new Set([
     "images/other/ubisoft-gear-shop-bf-resynced-pin.webp",
     "images/other/ubisoft-star-player-mentors-guild-medal.webp",
     "images/other/unity-arno-pocket-watch.webp",
+    "images/other/unlock-ac-trial-of-the-initiate.webp",
     "images/other/unsolved-gold-and-crystal.webp",
     "images/other/valhalla-bundle-eivor-blade-dice.webp",
     "images/other/valhalla-hidden-blade-replica.webp",
