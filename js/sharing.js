@@ -321,6 +321,7 @@
                 document.getElementById('shareUrl').value = data.shareUrl;
                 // The Publish button has just been hidden with the form
                 document.getElementById('shareCopyUrl').focus();
+                boardChanged = true;
                 updateShareButton();
                 A.showToast('Collection published!', 'success');
             } else {
@@ -398,6 +399,7 @@
                     A.store.remove(A.SHARE_NAME_KEY);
                 }
                 A.rank.forget();
+                boardChanged = true;
                 updateShareButton();
                 closeShareModal();
                 A.showToast('Profile deleted.', 'success');
@@ -443,8 +445,9 @@
     // The top LEADERBOARD_SIZE profiles and how many profiles there are. The
     // Worker sends the total from version 2026-11-14; an older one sends only
     // the list, which is everyone while it is shorter than a full board.
-    // Browsers keep the answer for a minute; after this browser has updated
-    // its own profile by hand, the next read asks the Worker again.
+    // Browsers keep the answer for a minute; after this browser has changed
+    // its own profile (published, updated by hand, taken over by the account
+    // or deleted), the next read asks the Worker again.
     let boardChanged = false;
 
     async function fetchLeaderboard() {
@@ -783,6 +786,8 @@
                 A.store.remove(A.SHARE_TOKEN_KEY);
                 A.store.remove(A.SHARE_NAME_KEY);
                 A.setShareName(data.displayName);
+                // It now counts the synced collection
+                boardChanged = true;
                 A.showToast(`Your public profile ${data.displayName} now updates automatically.`, 'success');
             } else if (res.status === 404) {
                 // The profile was deleted elsewhere; the token is useless now.
