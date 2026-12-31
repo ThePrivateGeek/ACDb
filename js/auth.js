@@ -239,7 +239,11 @@
         }
 
         const unsent = await A.flushSync({ timeoutMs: 5000 });
-        if (unsent > 0 && !confirm(`${unsent} change${unsent === 1 ? '' : 's'} haven't reached your account yet (you seem to be offline).\n\nSign out anyway and lose ${unsent === 1 ? 'it' : 'them'}?`)) {
+        if (unsent > 0 && !(await A.confirmDialog({
+            title: `Sign out and lose ${unsent} change${unsent === 1 ? '' : 's'}?`,
+            message: `${unsent === 1 ? "It hasn't" : "They haven't"} reached your account yet (you seem to be offline).`,
+            confirmLabel: 'Sign out anyway'
+        }))) {
             return;
         }
         try {
@@ -266,9 +270,17 @@
         const account = getAccount();
         if (!account) return;
         const profileNote = account.shareName ? ` and your public profile "${account.shareName}"` : '';
-        if (!confirm(`Delete your ACDb account?\n\nYour collection${profileNote} will be removed from ACDb's servers for good. This browser keeps its copy of your collection.`)) {
+        if (!(await A.confirmDialog({
+            title: 'Delete your ACDb account?',
+            message: `Your collection${profileNote} will be removed from ACDb's servers for good. This browser keeps its copy of your collection.`,
+            confirmLabel: 'Delete account'
+        }))) {
             return;
         }
+        // The question doesn't stop the page: if another tab signed out or
+        // into another account meanwhile, the answer wasn't about this one
+        const now = getAccount();
+        if (!now || now.id !== account.id) return;
         try {
             const res = await authFetch('/account', { method: 'DELETE' });
             if (!res.ok) throw new Error('HTTP ' + res.status);

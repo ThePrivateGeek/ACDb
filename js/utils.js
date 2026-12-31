@@ -371,6 +371,80 @@
         };
     }
 
+    // ---- Confirm dialog (DESIGN.md, "Confirming") ----
+    // The site's "are you sure?", in place of the browser's own confirm():
+    //   if (!(await ACDB.confirmDialog({ title, message, confirmLabel }))) return;
+    // Resolves true for the named action, and false for Cancel, Close, Esc
+    // and a click outside. The action is a danger button unless
+    // `danger: false` makes it the gold primary one (something that changes
+    // data without destroying any). Focus starts on Cancel, so a stray
+    // Enter changes nothing, and goes back to `opener` (what had focus,
+    // when not given). It opens over any other dialog, and a second
+    // question waits until the first is answered. Unlike confirm() it
+    // doesn't stop the page: sync and the other tabs carry on while it is
+    // open, so a caller checks again whatever the answer depends on.
+    let confirmQueue = Promise.resolve();
+    let answerConfirm = null;       // answers the question on screen
+
+    function isConfirmOpen() {
+        return answerConfirm !== null;
+    }
+
+    function cancelConfirm() {
+        if (answerConfirm) answerConfirm(false);
+    }
+
+    function confirmDialog(options) {
+        const asked = confirmQueue.then(() => askConfirm(options));
+        confirmQueue = asked.catch(() => {});
+        return asked;
+    }
+
+    function askConfirm({ title, message, confirmLabel, danger = true, opener = null }) {
+        const overlay = document.getElementById('confirmModalOverlay');
+        const ok = document.getElementById('confirmModalOk');
+        const cancel = document.getElementById('confirmModalCancel');
+        document.getElementById('confirmModalTitle').textContent = title;
+        document.getElementById('confirmModalText').textContent = message;
+        ok.textContent = confirmLabel;
+        ok.className = danger ? 'btn btn-danger' : 'btn btn-primary';
+        // A danger button sits on the far left, a primary one comes last
+        ok.parentNode.append(...(danger ? [ok, cancel] : [cancel, ok]));
+
+        const focused = document.activeElement;
+        const before = opener || (focused !== document.body ? focused : null);
+        overlay.classList.add('active');
+        document.body.style.overflow = 'hidden';
+        cancel.focus();
+        const release = trapFocus(document.getElementById('confirmModal'));
+
+        return new Promise(resolve => {
+            const onClick = (e) => {
+                if (e.target.closest('#confirmModalOk')) answer(true);
+                else if (e.target === overlay || e.target.closest('#confirmModalCancel, #confirmModalClose')) answer(false);
+            };
+            // Focus goes back to what opened it; when that has gone (an
+            // account menu item: the menu has closed), to the Close button
+            // of a dialog still open behind, or else to the account button
+            function answer(yes) {
+                overlay.removeEventListener('click', onClick);
+                answerConfirm = null;
+                overlay.classList.remove('active');
+                const behind = document.querySelector('.modal-overlay.active');
+                document.body.style.overflow = behind ? 'hidden' : '';
+                release();
+                const onScreen = before && before.isConnected && before.getClientRects().length > 0;
+                const back = onScreen ? before
+                    : behind ? behind.querySelector('.modal-close')
+                        : document.getElementById('accountBtn');
+                if (back) back.focus({ preventScroll: true });
+                resolve(yes);
+            }
+            answerConfirm = answer;
+            overlay.addEventListener('click', onClick);
+        });
+    }
+
     // ---- Share links ----
     // Touch devices with the Web Share API get the native share sheet;
     // everywhere else the link is copied to the clipboard.
@@ -455,6 +529,9 @@
     A.gameUrlSlug = gameUrlSlug;
     A.findGameBySlug = findGameBySlug;
     A.trapFocus = trapFocus;
+    A.confirmDialog = confirmDialog;
+    A.isConfirmOpen = isConfirmOpen;
+    A.cancelConfirm = cancelConfirm;
     A.canWebShare = canWebShare;
     A.shareLink = shareLink;
     A.headShareHTML = headShareHTML;

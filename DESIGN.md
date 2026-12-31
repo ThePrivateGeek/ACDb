@@ -472,7 +472,7 @@ From 1 December to 5 January, by the visitor's own calendar, `init()` puts `.fes
     - a link in it that leads to another view (a game, a character, a reading order) closes it without returning focus (`closeModal({ leaveFocus: true })` from `handleHash()`), so the view it leads to can put focus on its page title.
   - **The publish dialog** (`showShareModal` and `closeShareModal` in `js/sharing.js`) opens on the name field, moves focus to Copy once published, and returns it to the account button when its opener has gone (the header's Publish button after publishing). It is also the one dialog that can open by itself, once, to ask a signed-in collector whether to publish; then focus goes to Close (see **Inviting to publish** below).
   A dialog with an address pushes it on open and pushes the view's address on close, like the item modal. Opened over another view, it pushes a duplicate history entry instead, so Back closes it (`ACDB.pushReadOnlyHistoryState` for the item modal).
-- Esc is handled in one place, the `keydown` listener in `initEvents()` in `js/app.js`, in priority order (account menu, lightbox, dropdown, then dialogs). **Add a new dialog there**; don't add a second Esc listener.
+- Esc is handled in one place, the `keydown` listener in `initEvents()` in `js/app.js`, in priority order (a confirm question, the account menu, lightbox, dropdown, then dialogs). **Add a new dialog there**; don't add a second Esc listener.
 - Esc, the overlay and the close button all close it, **unless a choice is required** (the first sign-in merge dialog has no close button and ignores Esc and overlay clicks).
 - Sizes: `.share-modal` is 480 px, for small dialogs. The item modal is 980 px; the item modal grows to 1300 px for a landscape image.
 - **The item window's photo stays on screen.** In the two-column window (above 1024 px) the gallery (`.modal-gallery`) is at most as tall as the part of the window on screen and sticks to its top, so in a window taller than the screen (a book with reading orders) the photo is centred in what the visitor sees and stays there while the details scroll. A column beside a longer scrolling one does the same; don't centre it in the full scrolling height. In the one-column window the photo scrolls away with the rest.
@@ -483,6 +483,33 @@ From 1 December to 5 January, by the visitor's own calendar, `init()` puts `.fes
   - `.head-card-share` places it inside the `position: relative` card, 8 px into the card's padding (`--s4` from the corner, `--s2` at 768 px and below), which centres it on the badge line. The badge row stops short of it, and nothing else in the card may start beside it: a card with no badge keeps the empty row on phones.
 - In a long scrolling dialog, keep close (and share) reachable with the sticky `.modal-actions` bar.
 - Actions go bottom right in `.form-actions`, with the primary last and danger on the far left.
+
+### Confirming (before something that can't be undone)
+
+One dialog asks every "are you sure?": `ACDB.confirmDialog` in `js/utils.js`, drawn in `#confirmModalOverlay` in `index.html`. **Never use the browser's own `confirm()`, `alert()` or `prompt()`**: they sit outside the site's look, say "OK", and can't name the action.
+
+```js
+if (!(await ACDB.confirmDialog({
+    title: 'Delete your ACDb account?',
+    message: "Your collection will be removed from ACDb's servers for good. This browser keeps its copy of your collection.",
+    confirmLabel: 'Delete account'
+}))) return;
+```
+
+- **When:** before an action that removes or writes over something the visitor can't get back by doing the opposite. Today there are four: Delete account, Delete Profile, signing out while changes haven't reached the account, and Restore from file while signed in. Not for anything a second click undoes (un-ticking Owned, clearing filters): just do it.
+- **It answers `true` or `false`.** The named action is `true`. Cancel, Close, Esc and a click outside are all `false`.
+- **Words:**
+  - The title is the question and names what happens ("Delete your public profile?", "Sign out and lose 3 changes?").
+  - The message is one or two sentences: what goes, and what stays ("Your collection stays as it is.").
+  - The action button repeats the title's verb and object ("Delete profile"), never "OK" or "Yes". The other button is always "Cancel".
+  - Both buttons share one row on a 360 px phone, where they have 264 px between them: "Sign out anyway" and "Cancel" fit, "Sign out anyway" and "Stay signed in" didn't.
+- **Buttons:** an action that destroys is `btn btn-danger` on the far left, with Cancel on the right (the default). One that changes a lot but destroys nothing a backup doesn't hold (Restore) passes `danger: false` and is `btn btn-primary`, last, after Cancel. The dialog puts them in that order itself, so Tab follows what the eye sees.
+- **Focus and keys:**
+  - The frame is `role="alertdialog"` with `aria-describedby` on the message, so a screen reader reads the consequence with the question.
+  - Focus starts on **Cancel**, so a stray Enter changes nothing. Tab stays inside (`ACDB.trapFocus`).
+  - On closing, focus goes back to what opened it (pass `opener` when the opener is a button inside another dialog: a click doesn't focus a button in every browser). When that has gone (an account menu item: the menu has closed), it goes to the Close button of a dialog still open behind, or else to the account button.
+- **It opens over anything** except the merge dialog: over the profile dialog for Delete Profile, and over an item window if one is open. Esc closes it first and leaves what is behind open. A second question waits until the first is answered.
+- **It doesn't stop the page**, as `confirm()` did: sync and the other tabs carry on while it is open. After the `await`, check again whatever the answer depends on. Delete account checks that the same account is still signed in; Restore works out the file's changes again, so an edit that arrived meanwhile isn't written over.
 
 ### Forms
 
@@ -987,3 +1014,8 @@ Owner decisions this book rests on, so they aren't reopened:
   - The asking is the publish dialog opening by itself, for collectors already signed in too, on their next visit. One mechanism for both, and once per browser.
   - "You'd be #7 on the Leaderboard." is the owner's idea of an incentive, reworded. It is said in the publish dialog and above the leaderboard, and only for a place in the top 10: on the day it was built, eight of the eleven unpublished collections would have stood there, and the two with one item each would have been told they were last.
   - Publishing stays a choice, so the privacy page only gained a sentence saying that signing in doesn't publish, and one about the question being asked once.
+- **31 Dec 2026, the site's own confirm dialog:** the owner noticed that Delete account asked in the browser's own pop-up. Four questions did (delete account, delete profile, sign out with unsent changes, restore a file over an account), the only UI outside the site's look. All four now use one dialog built from `.share-modal` (Confirming in [section 6](#6-components)); no new CSS.
+  - The action button names the action, and the other is "Cancel" on all four. "Stay signed in" was tried for the sign-out question and dropped: the two buttons didn't fit one row at 360 px.
+  - Restore is gold, not red: it changes the account's items, and red is for deleting.
+  - Focus starts on Cancel, where the browser's box started on OK.
+  - The wording was split into a title and a sentence, and tightened on the way: "Delete your shared profile? This cannot be undone." became a question about the "public profile" (what the menu and its window call it) with what stays; "1 change haven't reached" is now "It hasn't"; the restore question says "Restore", the menu's word, where it said "Import".

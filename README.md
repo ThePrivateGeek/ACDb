@@ -47,7 +47,7 @@ A fan-made collection tracker for official Assassin's Creed collectibles. Browse
 - **Static site** — the database and collection tracking run entirely in the browser (LocalStorage); a small Cloudflare Worker handles sign-in, sync and sharing
 - **Responsive** — works on desktop, tablet, and mobile with touch swipe support. On phones the filters fold behind a **Filters** button that shows how many are active
 - **One design language** — the dark Animus-inspired look with gold for actions and progress, green for owned, purple for read and blue for wishlist, the same on every screen (see [Design system](#design-system))
-- **Accessible** — every control works from the keyboard with one visible focus ring, dialogs keep Tab inside and hand focus back when they close, text meets WCAG AA contrast, toasts are announced to screen readers, and animations stop when the system asks for reduced motion
+- **Accessible** — every control works from the keyboard with one visible focus ring, dialogs keep Tab inside and hand focus back when they close, the questions before deleting something are the site's own dialogs and open on Cancel, text meets WCAG AA contrast, toasts are announced to screen readers, and animations stop when the system asks for reduced motion
 
 ## Screenshots
 

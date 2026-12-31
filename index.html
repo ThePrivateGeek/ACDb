@@ -693,6 +693,23 @@
         </div>
     </div>
 
+    <!-- Confirm dialog (ACDB.confirmDialog in utils.js): the question before
+         something that can't be undone. It comes after the dialogs it opens
+         over, and before the merge dialog, which opens over anything. -->
+    <div class="modal-overlay" id="confirmModalOverlay">
+        <div class="modal share-modal" id="confirmModal" role="alertdialog" aria-modal="true" aria-labelledby="confirmModalTitle" aria-describedby="confirmModalText" tabindex="-1">
+            <button class="icon-btn modal-close" id="confirmModalClose" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+            <div class="share-modal-content">
+                <h2 class="add-modal-title" id="confirmModalTitle"></h2>
+                <p class="add-modal-subtitle" id="confirmModalText"></p>
+                <div class="form-actions">
+                    <button class="btn btn-danger" id="confirmModalOk"></button>
+                    <button class="btn btn-quiet" id="confirmModalCancel">Cancel</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <!-- First sign-in merge dialog (sync.js). A choice is required, so it has
          no close button and ignores Esc / overlay clicks. -->
     <div class="modal-overlay" id="mergeModalOverlay">

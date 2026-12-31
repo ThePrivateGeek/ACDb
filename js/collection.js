@@ -358,27 +358,41 @@
         return { changes, matched };
     }
 
+    // What a file would change, against the collection as it is now
+    function planFile(entries) {
+        const { changes, matched } = planImport(entries.items);
+        const games = planGamesImport(entries.games);
+        const changed = Object.keys(changes).length;
+        const gamesChanged = Object.keys(games.changes).length;
+        const what = [
+            changed ? countText(changed, 'item', 'items') : '',
+            gamesChanged ? countText(gamesChanged, 'game', 'games') : ''
+        ].filter(Boolean).join(' and ');
+        return { changes, matched, games, changed, gamesChanged, what };
+    }
+
     function importCollection(file) {
         const reader = new FileReader();
-        reader.onload = function (e) {
+        reader.onload = async function (e) {
             const entries = importEntries(e.target.result);
             if (!entries) {
                 A.showToast('Import failed — invalid file', 'error');
                 return;
             }
-            const { changes, matched } = planImport(entries.items);
-            const games = planGamesImport(entries.games);
-            const changed = Object.keys(changes).length;
-            const gamesChanged = Object.keys(games.changes).length;
-            const what = [
-                changed ? countText(changed, 'item', 'items') : '',
-                gamesChanged ? countText(gamesChanged, 'game', 'games') : ''
-            ].filter(Boolean).join(' and ');
-            if (what && A.isSignedIn() && !confirm(`This file changes ${what} in your account, on every device you're signed in on.
-
-Import it?`)) {
-                return;
+            let plan = planFile(entries);
+            if (plan.what && A.isSignedIn()) {
+                const sure = await A.confirmDialog({
+                    title: 'Restore from this file?',
+                    message: `It changes ${plan.what} in your account, on every device you're signed in on.`,
+                    confirmLabel: 'Restore',
+                    danger: false
+                });
+                if (!sure) return;
+                // Sync carried on while the question was open: plan again,
+                // so nothing that came in meanwhile is written over
+                plan = planFile(entries);
             }
+            const { changes, matched, games, changed, gamesChanged } = plan;
             if (changed > 0) A.setItemsData(changes);
             if (gamesChanged > 0) A.setGameProgressBatch(games.changes);
             A.renderItems();

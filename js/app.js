@@ -1663,6 +1663,12 @@ window.ACDB = window.ACDB || {};
             if (e.key === 'Escape') {
                 // The merge dialog needs an answer; leave everything as is.
                 if (document.getElementById('mergeModalOverlay').classList.contains('active')) return;
+                // A question (ACDB.confirmDialog) is on top of whatever else
+                // is open: Esc answers Cancel and closes nothing behind it
+                if (ACDB.isConfirmOpen()) {
+                    ACDB.cancelConfirm();
+                    return;
+                }
                 if (ACDB.isAccountMenuOpen()) {
                     ACDB.closeAccountMenu();
                     return;
@@ -1844,10 +1850,14 @@ window.ACDB = window.ACDB || {};
             const owned = getOwnedItemIds();
             ACDB.performUpdate(owned);
         });
-        document.getElementById('shareDeleteBtn').addEventListener('click', () => {
-            if (confirm('Are you sure you want to delete your shared profile? This cannot be undone.')) {
-                ACDB.deleteProfile();
-            }
+        document.getElementById('shareDeleteBtn').addEventListener('click', async (e) => {
+            const sure = await ACDB.confirmDialog({
+                title: 'Delete your public profile?',
+                message: 'Your public page and your spot on the Leaderboard will be removed for good. Your collection stays as it is.',
+                confirmLabel: 'Delete profile',
+                opener: e.currentTarget
+            });
+            if (sure) ACDB.deleteProfile();
         });
 
         // Name availability check with debounce
